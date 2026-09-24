@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>赛罗单词助记 · 候选音色盲测与选拔</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --card-bg: rgba(255, 255, 255, 0.94);
+      --border: rgba(255, 255, 255, 0.12);
+      --primary: #0071e3;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: radial-gradient(circle at 50% 20%, #1e293b 0%, #0b0f19 80%);
+      color: #f1f5f9;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 16px;
+    }
+    .header-box {
+      max-width: 760px;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .header-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 14px;
+      border-radius: 999px;
+      background: rgba(245, 158, 11, 0.15);
+      border: 1px solid rgba(245, 158, 11, 0.4);
+      color: #fbbf24;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: 2.1rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+      background: linear-gradient(135deg, #ffffff 40%, #94a3b8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    p.desc {
+      font-size: 1rem;
+      color: #94a3b8;
+      line-height: 1.6;
+    }
+    .script-box {
+      max-width: 760px;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 16px;
+      padding: 16px 20px;
+      margin-bottom: 32px;
+    }
+    .script-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #38bdf8;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .script-content {
+      font-size: 1.05rem;
+      font-weight: 500;
+      color: #e2e8f0;
+      line-height: 1.5;
+    }
+    .grid {
+      max-width: 760px;
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    .sample-card {
+      background: rgba(255, 255, 255, 0.94);
+      border-radius: 20px;
+      padding: 18px 22px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      color: #0f172a;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+    }
+    .sample-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 38px rgba(0, 0, 0, 0.45);
+      border-color: #38bdf8;
+    }
+    .sample-card.is-active {
+      border: 2px solid #0284c7;
+      background: #ffffff;
+    }
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .card-title-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .card-letter {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #0284c7, #0369a1);
+      color: white;
+      font-size: 1.2rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 3px 10px rgba(2, 132, 199, 0.35);
+    }
+    .card-names {
+      display: flex;
+      flex-direction: column;
+    }
+    .card-main-name {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .card-voice-id {
+      font-size: 0.76rem;
+      font-family: monospace;
+      color: #64748b;
+    }
+    .tag-pill {
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #e0f2fe;
+      color: #0369a1;
+    }
+    .tag-pill.rec {
+      background: #fef3c7;
+      color: #b45309;
+      border: 1px solid rgba(245, 158, 11, 0.4);
+    }
+    .audio-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 4px;
+    }
+    .play-btn {
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 700;
+      padding: 10px 20px;
+      border-radius: 999px;
+      border: none;
+      background: linear-gradient(135deg, #0284c7, #0369a1);
+      color: white;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.15s;
+      flex-shrink: 0;
+      box-shadow: 0 4px 14px rgba(2, 132, 199, 0.35);
+    }
+    .play-btn:hover {
+      transform: scale(1.03);
+      background: linear-gradient(135deg, #0369a1, #075985);
+    }
+    .play-btn.playing {
+      background: linear-gradient(135deg, #10b981, #059669);
+      box-shadow: 0 4px 14px rgba(16, 185, 129, 0.35);
+    }
+    audio {
+      flex: 1;
+      height: 38px;
+      outline: none;
+    }
+    .footer-nav {
+      margin-top: 40px;
+      text-align: center;
+    }
+    .back-btn {
+      color: #94a3b8;
+      text-decoration: none;
+      font-size: 0.92rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: color 0.15s;
+    }
+    .back-btn:hover {
+      color: #38bdf8;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header-box">
+    <div class="header-badge">⚡ 助记体验优化 · 音色选拔台</div>
+    <h1>赛罗助记音色多选一对一试听</h1>
+    <p class="desc">
+      已彻底剔除重复机械的“我是赛罗！”，文案直接切入单词趣味象形与动作挑战。<br>
+      请逐个试听以下 6 种不同气质的音色，选出你觉得最适合、最自然的一个方案：
+    </p>
+  </div>
+
+  <div class="script-box">
+    <div class="script-title">📝 本轮盲测文案（以 look 为例，自然生动切入）：</div>
+    <div class="script-content">
+      “仔细看！look 中间两个圆圆的 oo，就像两只探索宇宙的大眼睛。看到好东西就 look look look！快用小手比出望远镜，跟我大声念：look！”
+    </div>
+  </div>
+
+  <div class="grid">
+    <!-- 方案 A -->
+    <div class="sample-card" id="card_A">
+      <div class="card-top">
+        <div class="card-title-group">
+          <div class="card-letter">A</div>
+          <div class="card-names">
+            <span class="card-main-name">云扬 · 阳光英气青年</span>
+            <span class="card-voice-id">zh-CN-YunyangNeural</span>
+          </div>
+        </div>
+        <span class="tag-pill rec">🌟 推荐 · 播音级质感 · 磁性英气不幼稚</span>
+      </div>
+      <div class="audio-row">
+        <button class="play-btn" onclick="togglePlay('audio_A', 'card_A', this)">▶ 试听 A</button>
+        <audio id="audio_A" controls src="audio/voice_samples/A_yunyang.mp3"></audio>
+      </div>
+    </div>
+
+    <!-- 方案 B -->
+    <div class="sample-card" id="card_B">
+      <div class="card-top">
+        <div class="card-title-group">
+          <div class="card-letter" style="background: linear-gradient(135deg, #10b981, #059669);">B</div>
+          <div class="card-names">
+            <span class="card-main-name">云健 · 沉稳暖心解说</span>
+            <span class="card-voice-id">zh-CN-YunjianNeural</span>
+          </div>
+        </div>
+        <span class="tag-pill">🎙️ 磁性成熟 · 影视大片/纪录片讲解质感</span>
+      </div>
+      <div class="audio-row">
+        <button class="play-btn" style="background: linear-gradient(135deg, #10b981, #059669);" onclick="togglePlay('audio_B', 'card_B', this)">▶ 试听 B</button>
+        <audio id="audio_B" controls src="audio/voice_samples/B_yunjian.mp3"></audio>
+      </div>
+    </div>
+
+    <!-- 方案 C -->
+    <div class="sample-card" id="card_C">
+      <div class="card-top">
+        <div class="card-title-group">
+          <div class="card-letter" style="background: linear-gradient(135deg, #f59e0b, #d97706);">C</div>
+          <div class="card-names">
+            <span class="card-main-name">云哲 · 温和亲切大哥哥</span>
+            <span class="card-voice-id">zh-TW-YunJheNeural</span>
+          </div>
+        </div>
+        <span class="tag-pill">🌱 阳光温润 · 零距离感 · 耐心邻家哥哥</span>
+      </div>
+      <div class="audio-row">
+        <button class="play-btn" style="background: linear-gradient(135deg, #f59e0b, #d97706);" onclick="togglePlay('audio_C', 'card_C', this)">▶ 试听 C</button>
+        <audio id="audio_C" controls src="audio/voice_samples/C_yunjhe.mp3"></audio>
+      </div>
+    </div>
+
+    <!-- 方案 D -->
+    <div class="sample-card" id="card_D">
+      <div class="card-top">
+        <div class="card-title-group">
+          <div class="card-letter" style="background: linear-gradient(135deg, #8b5cf6, #7c3aed);">D</div>
+          <div class="card-names">
+            <span class="card-main-name">云夏 · 活泼灵动少年</span>
+            <span class="card-voice-id">zh-CN-YunxiaNeural</span>
+          </div>
+        </div>
+        <span class="tag-pill">⚡ 同龄玩伴 · 清脆元气小少年</span>
+      </div>
+      <div class="audio-row">
+        <button class="play-btn" style="background: linear-gradient(135deg, #8b5cf6, #7c3aed);" onclick="togglePlay('audio_D', 'card_D', this)">▶ 试听 D</button>
+        <audio id="audio_D" controls src="audio/voice_samples/D_yunxia.mp3"></audio>
+      </div>
+    </div>
+
+    <!-- 方案 E -->
+    <div class="sample-card" id="card_E">
+      <div class="card-top">
+        <div class="card-title-group">
+          <div class="card-letter" style="background: linear-gradient(135deg, #ec4899, #db2777);">E</div>
+          <div class="card-names">
+            <span class="card-main-name">晓晓 · 生动温柔名师姐</span>
+            <span class="card-voice-id">zh-CN-XiaoxiaoNeural</span>
+          </div>
+        </div>
+        <span class="tag-pill">🌸 微软王牌 · 抑扬顿挫细腻 · 极具亲和力</span>
+      </div>
+      <div class="audio-row">
+        <button class="play-btn" style="background: linear-gradient(135deg, #ec4899, #db2777);" onclick="togglePlay('audio_E', 'card_E', this)">▶ 试听 E</button>
+        <audio id="audio_E" controls src="audio/voice_samples/E_xiaoxiao.mp3"></audio>
+      </div>
+    </div>
+
+    <!-- 方案 F -->
+    <div class="sample-card" id="card_F">
+      <div class="card-top">
+        <div class="card-title-group">
+          <div class="card-letter" style="background: linear-gradient(135deg, #64748b, #475569);">F</div>
+          <div class="card-names">
+            <span class="card-main-name">云希 · 自然原速平调版</span>
+            <span class="card-voice-id">zh-CN-YunxiNeural (原调)</span>
+          </div>
+        </div>
+        <span class="tag-pill">🕊️ 去除升调与加速 · 恢复平稳日常</span>
+      </div>
+      <div class="audio-row">
+        <button class="play-btn" style="background: linear-gradient(135deg, #64748b, #475569);" onclick="togglePlay('audio_F', 'card_F', this)">▶ 试听 F</button>
+        <audio id="audio_F" controls src="audio/voice_samples/F_yunxi_natural.mp3"></audio>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-nav">
+    <a href="index.html" class="back-btn">← 返回英语课本点读机</a>
+  </div>
+
+  <script>
+    let currentActiveAudio = null;
+    let currentActiveBtn = null;
+    let currentActiveCard = null;
+
+    function togglePlay(audioId, cardId, btn) {
+      const audio = document.getElementById(audioId);
+      const card = document.getElementById(cardId);
+
+      if (currentActiveAudio && currentActiveAudio !== audio) {
+        currentActiveAudio.pause();
+        currentActiveAudio.currentTime = 0;
+        if (currentActiveBtn) {
+          currentActiveBtn.innerText = currentActiveBtn.innerText.replace('⏸ 暂停', '▶ 试听');
+          currentActiveBtn.classList.remove('playing');
+        }
+        if (currentActiveCard) currentActiveCard.classList.remove('is-active');
+      }
+
+      if (audio.paused) {
+        audio.play();
+        btn.innerText = '⏸ 暂停';
+        btn.classList.add('playing');
+        card.classList.add('is-active');
+        currentActiveAudio = audio;
+        currentActiveBtn = btn;
+        currentActiveCard = card;
+
+        audio.onended = () => {
+          btn.innerText = btn.innerText.replace('⏸ 暂停', '▶ 试听');
+          btn.classList.remove('playing');
+          card.classList.remove('is-active');
+        };
+      } else {
+        audio.pause();
+        btn.innerText = btn.innerText.replace('⏸ 暂停', '▶ 试听');
+        btn.classList.remove('playing');
+        card.classList.remove('is-active');
+      }
+    }
+  </script>
+</body>
+</html>
