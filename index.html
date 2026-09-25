@@ -1040,6 +1040,85 @@
       transition: width 0.4s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
+    /* 能量收集飞行动画、命中脉冲与防刷过快提示 */
+    .energy-fly-orb {
+      position: fixed;
+      pointer-events: none;
+      z-index: 999999;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #ffffff 15%, #38bdf8 60%, #0284c7 100%);
+      box-shadow: 0 0 12px #38bdf8, 0 0 22px #facc15;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      color: #fff;
+      will-change: transform, opacity;
+      transform: translate(-50%, -50%);
+    }
+
+    .energy-card.energy-charge-pulse {
+      animation: energyCardPulse 0.5s cubic-bezier(0.16, 1, 0.3, 1) !important;
+    }
+    @keyframes energyCardPulse {
+      0% { transform: scale(1); }
+      35% { transform: scale(1.035); box-shadow: 0 16px 42px rgba(56, 189, 248, 0.55), 0 0 25px rgba(251, 191, 36, 0.45); }
+      100% { transform: scale(1); }
+    }
+
+    .energy-gain-float-badge {
+      position: fixed;
+      pointer-events: none;
+      z-index: 1000001;
+      font-size: 0.82rem;
+      font-weight: 850;
+      color: #047857;
+      background: rgba(255, 255, 255, 0.96);
+      border: 1px solid #34d399;
+      border-radius: 999px;
+      padding: 2px 9px;
+      box-shadow: 0 4px 14px rgba(16, 185, 129, 0.3);
+      animation: energyFloatFade 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      white-space: nowrap;
+    }
+    @keyframes energyFloatFade {
+      0% { opacity: 0; transform: translate(-50%, 0) scale(0.7); }
+      25% { opacity: 1; transform: translate(-50%, -10px) scale(1.15); }
+      100% { opacity: 0; transform: translate(-50%, -36px) scale(0.95); }
+    }
+
+    .too-fast-tip-badge {
+      position: fixed;
+      pointer-events: none;
+      z-index: 1000001;
+      font-size: 0.72rem;
+      font-weight: 750;
+      color: #b45309;
+      background: rgba(254, 243, 199, 0.96);
+      border: 1px solid #f59e0b;
+      border-radius: 999px;
+      padding: 3px 10px;
+      box-shadow: 0 4px 14px rgba(245, 158, 11, 0.3);
+      animation: tooFastFloat 0.95s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      white-space: nowrap;
+    }
+    @keyframes tooFastFloat {
+      0% { opacity: 0; transform: translate(-50%, 0) scale(0.8); }
+      20% { opacity: 1; transform: translate(-50%, -8px) scale(1.05); }
+      100% { opacity: 0; transform: translate(-50%, -28px) scale(0.95); }
+    }
+
+    .word-fast-shake {
+      animation: fastShake 0.35s ease-in-out !important;
+    }
+    @keyframes fastShake {
+      0%, 100% { transform: translateX(0); }
+      20%, 60% { transform: translateX(-4px); }
+      40%, 80% { transform: translateX(4px); }
+    }
+
     /* Stats Grid */
     .stats-grid {
       display: grid;
@@ -3320,10 +3399,10 @@
         <div class="energy-meter-box">
           <div class="energy-meter-label">
             <span id="energyLabel">奥特光能</span>
-            <span id="energyPercent" class="energy-val">10%</span>
+            <span id="energyPercent" class="energy-val">0%</span>
           </div>
           <div class="energy-track">
-            <div class="energy-fill" id="energyFill" style="width: 10%;"></div>
+            <div class="energy-fill" id="energyFill" style="width: 0%;"></div>
           </div>
         </div>
 
@@ -3668,8 +3747,8 @@
     let stats = {
       wordsLearned: 0,
       sentencesLearned: 0,
-      energy: 10,
-      totalEnergyEarned: 10,
+      energy: 0,
+      totalEnergyEarned: 0,
       monstersDefeated: 0,
       currentCombo: 0,
       maxCombo: 0
@@ -5191,18 +5270,10 @@
         pet.classList.add('jump-action');
       }
 
-      // 点击伴读英雄时，随机触发招牌特技或热情鼓励！
+      setZeroAction('stand', 2000);
       const comp = getCompanionData(currentCompanionId);
-      const r = Math.random();
-      if (r < 0.35) {
-        triggerCompanionAction(1);
-      } else if (r < 0.7) {
-        triggerCompanionAction(2);
-      } else {
-        setZeroAction('stand', 2000);
-        const quotes = (comp.quotes && comp.quotes.word) || [comp.defaultQuote];
-        setZeroQuote(quotes[Math.floor(Math.random() * quotes.length)]);
-      }
+      const quotes = (comp.quotes && comp.quotes.word) || [comp.defaultQuote];
+      setZeroQuote(quotes[Math.floor(Math.random() * quotes.length)]);
       flashZeroTimer();
     }
 
@@ -5232,26 +5303,172 @@
       }
     }
 
-    function updateZeroInteraction(type) {
+    // =========================================================
+    // 能量搜集与防刷流控系统 (Anti-Spam Energy Collection Engine)
+    // =========================================================
+    let lastWordEnergyTime = 0;
+    const WORD_ENERGY_COOLDOWN_MS = 1350; // 单词点读至少间隔 1.35s 才能搜集能量，防止疯狂狂点刷能量
+    let wordSpamClickCount = 0;
+
+    function canEarnWordEnergy() {
+      const now = Date.now();
+      if (now - lastWordEnergyTime < WORD_ENERGY_COOLDOWN_MS) {
+        wordSpamClickCount++;
+        return false;
+      }
+      lastWordEnergyTime = now;
+      wordSpamClickCount = 0;
+      return true;
+    }
+
+    function showTooFastHint(sourceEl) {
+      playSynthTooFast();
+      if (sourceEl) {
+        sourceEl.classList.remove('word-fast-shake');
+        void sourceEl.offsetWidth;
+        sourceEl.classList.add('word-fast-shake');
+      }
+      // 弹出轻量提醒气泡
+      const rect = sourceEl ? sourceEl.getBoundingClientRect() : { left: window.innerWidth / 2, top: window.innerHeight / 2, width: 0, height: 0 };
+      const badge = document.createElement('div');
+      badge.className = 'too-fast-tip-badge';
+      badge.innerText = '⚡ 点太快啦！用心听读才能搜集能量哦';
+      badge.style.left = `${rect.left + rect.width / 2}px`;
+      badge.style.top = `${rect.top - 8}px`;
+      document.body.appendChild(badge);
+      setTimeout(() => badge.remove(), 950);
+
+      if (wordSpamClickCount >= 3) {
+        const comp = getCompanionData(currentCompanionId);
+        setZeroQuote(`“伙伴慢一点~ 仔细听纯正发音，大声读出来才能凝聚奥特光能哦！”`);
+        flashZeroTimer();
+      }
+    }
+
+    function flyEnergyParticles(sourceEl, amount, onComplete) {
+      const targetEl = document.getElementById('energyStationCard') || document.querySelector('.energy-card') || document.getElementById('energyFill');
+      if (!targetEl) {
+        if (typeof onComplete === 'function') onComplete();
+        return;
+      }
+
+      const targetRect = targetEl.getBoundingClientRect();
+      const endX = targetRect.left + targetRect.width * 0.5;
+      const endY = targetRect.top + Math.min(80, targetRect.height * 0.35);
+
+      let startX = window.innerWidth * 0.45;
+      let startY = window.innerHeight * 0.55;
+
+      if (sourceEl && typeof sourceEl.getBoundingClientRect === 'function') {
+        const srcRect = sourceEl.getBoundingClientRect();
+        if (srcRect.width > 0 && srcRect.height > 0) {
+          startX = srcRect.left + srcRect.width * 0.5;
+          startY = srcRect.top + srcRect.height * 0.5;
+        }
+      }
+
+      const count = Math.min(6, Math.max(3, Math.round(amount / 2.5)));
+      let arrivedCount = 0;
+
+      for (let i = 0; i < count; i++) {
+        setTimeout(() => {
+          const orb = document.createElement('div');
+          orb.className = 'energy-fly-orb';
+          orb.innerHTML = '⚡';
+          document.body.appendChild(orb);
+
+          const startTime = performance.now();
+          const duration = 520 + Math.random() * 100; // 520-620ms
+
+          const midX = (startX + endX) * 0.5;
+          const arcHeight = 50 + Math.random() * 60;
+          const cpX = midX + (Math.random() - 0.5) * 80;
+          const cpY = Math.min(startY, endY) - arcHeight;
+
+          function animateOrb(now) {
+            const elapsed = now - startTime;
+            const t = Math.min(1, elapsed / duration);
+            const ease = t < 0.5 ? 2 * t * t : -1 + (4 - 2 * t) * t;
+
+            const oneMinusT = 1 - ease;
+            const x = oneMinusT * oneMinusT * startX + 2 * oneMinusT * ease * cpX + ease * ease * endX;
+            const y = oneMinusT * oneMinusT * startY + 2 * oneMinusT * ease * cpY + ease * ease * endY;
+
+            orb.style.left = `${x}px`;
+            orb.style.top = `${y}px`;
+            orb.style.opacity = `${t < 0.1 ? t * 10 : (t > 0.85 ? (1 - t) * 6.6 : 1)}`;
+            orb.style.transform = `translate(-50%, -50%) scale(${0.8 + Math.sin(t * Math.PI) * 0.45})`;
+
+            if (t < 1) {
+              requestAnimationFrame(animateOrb);
+            } else {
+              orb.remove();
+              arrivedCount++;
+              if (arrivedCount === 1) {
+                playSynthEnergyCollect();
+                targetEl.classList.remove('energy-charge-pulse');
+                void targetEl.offsetWidth;
+                targetEl.classList.add('energy-charge-pulse');
+
+                const badge = document.createElement('div');
+                badge.className = 'energy-gain-float-badge';
+                badge.innerText = `+${amount}⚡ 光能`;
+                badge.style.left = `${endX}px`;
+                badge.style.top = `${endY - 15}px`;
+                document.body.appendChild(badge);
+                setTimeout(() => badge.remove(), 950);
+
+                if (typeof onComplete === 'function') onComplete();
+              }
+            }
+          }
+
+          requestAnimationFrame(animateOrb);
+        }, i * 65);
+      }
+    }
+
+    function gainEnergyWithFlight(amount, sourceEl, reason = 'word') {
+      if (!amount || amount <= 0) return;
+      const oldEnergy = stats.energy || 0;
+      stats.energy = Math.min(100, oldEnergy + amount);
+      stats.totalEnergyEarned = (stats.totalEnergyEarned || 0) + amount;
+
+      flyEnergyParticles(sourceEl, amount, () => {
+        renderStats();
+        updateSkillButtonsState();
+        checkFormEvolution();
+      });
+    }
+
+    function updateZeroInteraction(type, sourceEl) {
       const comp = getCompanionData(currentCompanionId);
       if (type === 'word') {
-        // 单击单词：英雄跳跃欢呼 + 点赞姿态
-        setZeroAction('stand', 1800);
-        stats.wordsLearned++;
-        stats.energy = Math.min(100, stats.energy + 8);
-        stats.totalEnergyEarned = (stats.totalEnergyEarned || 0) + 8;
-        const wordQuotes = (comp.quotes && comp.quotes.word) || ['太棒了！发音很标准！'];
-        const q = wordQuotes[Math.floor(Math.random() * wordQuotes.length)];
-        setZeroQuote(q);
+        // 单击单词：检查防刷频率，正常节奏才奖励能量与飞行动画
+        if (canEarnWordEnergy()) {
+          setZeroAction('stand', 1800);
+          stats.wordsLearned++;
+          gainEnergyWithFlight(2, sourceEl, 'word');
+          const wordQuotes = (comp.quotes && comp.quotes.word) || ['太棒了！发音很标准！'];
+          const q = wordQuotes[Math.floor(Math.random() * wordQuotes.length)];
+          setZeroQuote(q);
+        } else {
+          // 点击过快不给能量，并弹出贴心提醒
+          showTooFastHint(sourceEl);
+        }
       } else {
-        // 双击整句：整句通关鼓励
-        setZeroAction('stand', 2000);
-        stats.sentencesLearned++;
-        stats.energy = Math.min(100, stats.energy + 10);
-        stats.totalEnergyEarned = (stats.totalEnergyEarned || 0) + 10;
-        const sentenceQuotes = (comp.quotes && comp.quotes.sentence) || ['整句读得太帅了！'];
-        const q = sentenceQuotes[Math.floor(Math.random() * sentenceQuotes.length)];
-        setZeroQuote(q);
+        // 双击整句：同样做防刷保护，合规给 5 点能量并造成怪兽伤害
+        if (canEarnWordEnergy()) {
+          setZeroAction('stand', 2000);
+          stats.sentencesLearned++;
+          gainEnergyWithFlight(5, sourceEl, 'sentence');
+          damageMonster(10);
+          const sentenceQuotes = (comp.quotes && comp.quotes.sentence) || ['整句读得太帅了！'];
+          const q = sentenceQuotes[Math.floor(Math.random() * sentenceQuotes.length)];
+          setZeroQuote(q);
+        } else {
+          showTooFastHint(sourceEl);
+        }
       }
       flashZeroTimer();
       renderStats();
@@ -5438,6 +5655,42 @@
         osc.start(now + i * 0.08);
         osc.stop(now + i * 0.08 + 0.35);
       });
+    }
+
+    function playSynthEnergyCollect() {
+      const ctx = getAudioContext();
+      if (!ctx) return;
+      const now = ctx.currentTime;
+      // 轻脆双音阶灵动水晶充能音效
+      [880, 1318.5].forEach((freq, i) => {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, now + i * 0.07);
+        gain.gain.setValueAtTime(0.14, now + i * 0.07);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.07 + 0.28);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now + i * 0.07);
+        osc.stop(now + i * 0.07 + 0.28);
+      });
+    }
+
+    function playSynthTooFast() {
+      const ctx = getAudioContext();
+      if (!ctx) return;
+      const now = ctx.currentTime;
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = 'triangle';
+      osc.frequency.setValueAtTime(260, now);
+      osc.frequency.exponentialRampToValueAtTime(170, now + 0.12);
+      gain.gain.setValueAtTime(0.09, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.12);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + 0.12);
     }
 
     function playSynthVictory() {
@@ -5945,9 +6198,9 @@
       }
 
       if (currentMonster.hp <= 0) {
-        stats.energy = 100;
+        currentMonster.hp = 0;
         renderStats();
-        setZeroQuote('怪兽已陷入虚弱！快点击【发射终极广域射线】给予正义裁决！');
+        setZeroQuote('怪兽已陷入虚弱！继续蓄力光能，蓄满 100% 即可发射终极必杀！');
         flashZeroTimer();
       }
     }
@@ -6534,12 +6787,9 @@
         if (comboEl) comboEl.style.display = 'none';
       }
 
-      stats.energy = Math.min(100, stats.energy + baseEnergy);
-      stats.totalEnergyEarned = (stats.totalEnergyEarned || 0) + baseEnergy;
-
+      const recordSourceEl = document.getElementById('stationRecordBtn') || document.getElementById('hudRecordBtn');
+      gainEnergyWithFlight(baseEnergy, recordSourceEl, 'speech');
       damageMonster(baseDamage);
-      renderStats();
-      checkFormEvolution();
 
       const tipEl = document.getElementById('scoreTip');
       if (tipEl) tipEl.innerText = tipText;
@@ -6821,8 +7071,9 @@
           isBeamFiring = false;
 
           stats.monstersDefeated = (stats.monstersDefeated || 0) + 1;
-          stats.energy = 10;
+          stats.energy = 0;
           renderStats();
+          updateSkillButtonsState();
 
           dropRandomCard();
           advanceMonsterNext();
@@ -7052,6 +7303,12 @@
 
       // 播放赛罗热血配音助记音频
       playMnemonicAudio(m.audio, cleanW);
+
+      // 学习词意解释搜集能量 (+5⚡) 并触发粒子飞行动画
+      setTimeout(() => {
+        const sourceEl = document.getElementById('mWordBanner') || document.querySelector('.mnemonic-card') || modal;
+        gainEnergyWithFlight(5, sourceEl, 'mnemonic');
+      }, 300);
     }
 
     function closeMnemonicModal() {
@@ -7123,6 +7380,10 @@
         playMnemonicAudio(m.audio, currentMnemonicWord.cleanText || currentMnemonicWord.text);
       } else {
         speakFallback(currentMnemonicWord.cleanText || currentMnemonicWord.text, 0.9);
+      }
+      if (canEarnWordEnergy()) {
+        const sourceEl = document.getElementById('mAudioBar') || document.querySelector('.mnemonic-audio-bar') || document.getElementById('mWordBanner');
+        gainEnergyWithFlight(3, sourceEl, 'mnemonic_replay');
       }
     }
 
@@ -7283,7 +7544,7 @@
         </div>
       `;
 
-      updateZeroInteraction('word');
+      updateZeroInteraction('word', wordDom);
       playAudioClip(wordObj.audioId, wordObj.cleanText);
     }
 
@@ -7305,7 +7566,7 @@
         </div>
       `;
 
-      updateZeroInteraction('sentence');
+      updateZeroInteraction('sentence', sentenceDom);
       playAudioClip(sentenceObj.audioId, sentenceObj.text);
     }
 
