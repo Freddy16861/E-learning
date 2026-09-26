@@ -1589,59 +1589,136 @@
         display: none !important;
       }
       header {
-        height: 38px !important;
-        min-height: 38px !important;
-        padding: 2px max(8px, env(safe-area-inset-left)) 2px max(8px, env(safe-area-inset-right)) !important;
+        height: 26px !important;
+        min-height: 26px !important;
+        max-height: 26px !important;
+        padding: 1px max(6px, env(safe-area-inset-left)) 1px max(6px, env(safe-area-inset-right)) !important;
         flex-wrap: nowrap !important;
-        gap: 4px !important;
+        gap: 3px !important;
+        align-items: center !important;
+        overflow-x: auto !important;
+        overflow-y: hidden !important;
+        scrollbar-width: none !important;
       }
-      .brand-group {
-        gap: 4px !important;
-      }
-      .book-title-icon {
-        width: 24px !important;
-        height: 24px !important;
-        font-size: 0.75rem !important;
-      }
-      .book-title {
-        font-size: 0.78rem !important;
-      }
-      .book-title .full-title,
-      .skin-current-name,
-      .flight-toggle-btn,
-      .book-opacity-pill,
-      #headerCompanionBtn span:last-child {
+      header::-webkit-scrollbar {
         display: none !important;
       }
-      .apple-btn {
-        padding: 3px 6px !important;
-        font-size: 0.72rem !important;
+      .brand-group {
+        gap: 3px !important;
+        flex-shrink: 0 !important;
+        align-items: center !important;
+      }
+      .brand-title-wrap {
+        display: flex !important;
+        align-items: center !important;
+        gap: 2px !important;
+        flex-shrink: 0 !important;
+      }
+      .book-title-icon {
+        width: 18px !important;
+        height: 18px !important;
+        font-size: 0.65rem !important;
+        line-height: 18px !important;
+      }
+      .book-title {
+        font-size: 0.68rem !important;
+      }
+      .book-title .full-title,
+      .skin-current-name {
+        display: none !important;
+      }
+      /* 加回奥特曼宇宙巡航按钮 */
+      .flight-toggle-btn {
+        display: inline-flex !important;
+        align-items: center !important;
+        padding: 1px 5px !important;
+        font-size: 0.62rem !important;
+        height: 19px !important;
+        border-radius: 999px !important;
         white-space: nowrap !important;
         gap: 2px !important;
+        flex-shrink: 0 !important;
+      }
+      #headerCompanionBtn {
+        display: inline-flex !important;
+        align-items: center !important;
+        padding: 1px 5px !important;
+        font-size: 0.62rem !important;
+        height: 19px !important;
+        border-radius: 999px !important;
+        white-space: nowrap !important;
+        gap: 2px !important;
+        flex-shrink: 0 !important;
+      }
+      #headerCompanionBtn span:last-child {
+        display: inline !important;
+      }
+      .apple-btn {
+        padding: 1px 5px !important;
+        font-size: 0.62rem !important;
+        height: 19px !important;
+        border-radius: 999px !important;
+        white-space: nowrap !important;
+        gap: 2px !important;
+        flex-shrink: 0 !important;
       }
       .apple-icon-btn {
-        width: 22px !important;
-        height: 22px !important;
-        font-size: 0.85rem !important;
+        width: 18px !important;
+        height: 18px !important;
+        font-size: 0.75rem !important;
+        flex-shrink: 0 !important;
       }
       #pageSelect {
-        max-width: 105px !important;
-        font-size: 0.72rem !important;
-        padding: 2px 16px 2px 4px !important;
+        max-width: 95px !important;
+        height: 19px !important;
+        font-size: 0.62rem !important;
+        padding: 1px 14px 1px 3px !important;
+        flex-shrink: 0 !important;
       }
       .controls-cluster {
         gap: 3px !important;
         flex-wrap: nowrap !important;
+        flex-shrink: 0 !important;
+        align-items: center !important;
+      }
+      /* 加回课本透明度调节滑动胶囊 */
+      .book-opacity-pill {
+        display: inline-flex !important;
+        align-items: center !important;
+        padding: 1px 5px !important;
+        gap: 3px !important;
+        height: 19px !important;
+        border-radius: 999px !important;
+        background: rgba(255, 255, 255, 0.75) !important;
+        border: 0.5px solid rgba(0, 0, 0, 0.08) !important;
+        white-space: nowrap !important;
+        flex-shrink: 0 !important;
+      }
+      .book-opacity-pill .opacity-pill-label {
+        font-size: 0.60rem !important;
+        white-space: nowrap !important;
+      }
+      .book-opacity-pill input[type="range"] {
+        width: 38px !important;
+        height: 10px !important;
+        margin: 0 !important;
+        cursor: pointer !important;
+      }
+      .book-opacity-pill .opacity-pill-val {
+        font-size: 0.58rem !important;
+        min-width: 20px !important;
       }
       #voiceSelector {
-        max-width: 80px !important;
-        font-size: 0.72rem !important;
-        padding: 2px 14px 2px 4px !important;
+        max-width: 75px !important;
+        height: 19px !important;
+        font-size: 0.62rem !important;
+        padding: 1px 12px 1px 3px !important;
+        flex-shrink: 0 !important;
       }
       .app-layout {
         position: relative !important;
         width: 100% !important;
-        height: calc(100dvh - 38px) !important;
+        height: calc(100dvh - 26px) !important;
         padding: 0 !important;
         margin: 0 !important;
         box-sizing: border-box !important;
@@ -1653,9 +1730,9 @@
       .side-area-left {
         position: absolute !important;
         left: max(4px, env(safe-area-inset-left)) !important;
-        top: 2px !important;
+        top: 3px !important;
         bottom: 30px !important;
-        height: calc(100dvh - 42px) !important;
+        height: calc(100dvh - 26px - 33px) !important;
         display: flex !important;
         flex-direction: column !important;
         align-items: center !important;
@@ -1730,16 +1807,16 @@
         object-fit: contain !important;
       }
 
-      /* 中间课本核心舞台 (利用绝对居中，确保书本100%位于视口绝对几何正中心) */
+      /* 中间课本核心舞台 (利用绝对居中，确保书本100%位于视口绝对几何正中心，尺寸放大适屏) */
       .main-book-stage {
         position: absolute !important;
         left: 50% !important;
-        top: 0 !important;
+        top: 3px !important;
         transform: translateX(-50%) !important;
-        height: 100% !important;
+        height: calc(100dvh - 26px - 33px) !important;
         width: auto !important;
         display: flex !important;
-        align-items: center !important;
+        align-items: flex-start !important;
         justify-content: center !important;
         padding: 0 !important;
         margin: 0 !important;
@@ -1748,36 +1825,36 @@
       }
       .book-wrapper {
         pointer-events: auto !important;
-        height: calc(100dvh - 72px) !important;
-        max-height: calc(100dvh - 72px) !important;
+        height: 100% !important;
+        max-height: 100% !important;
         width: auto !important;
         max-width: calc(50vw - 110px) !important;
         aspect-ratio: 1191 / 1684 !important;
         flex-shrink: 0 !important;
       }
       .page-image {
-        height: calc(100dvh - 72px) !important;
-        max-height: calc(100dvh - 72px) !important;
+        height: 100% !important;
+        max-height: 100% !important;
         width: auto !important;
         object-fit: contain !important;
       }
 
       /* 右侧复合双列战区：
-         第1列(靠书本右侧): 光之能量站缩小展示
-         第2列(屏幕最右侧无缝贴边): 动态怪兽 + 防御雷达 */
+         第1列(靠书本右侧): 顶部放置防御雷达(高度与书本齐平)，下方为光之能量站(能量站往下移)
+         第2列(屏幕最右侧无缝贴边): 动态怪兽纵向贯通展示 */
       .side-area-right {
         position: absolute !important;
         right: max(2px, env(safe-area-inset-right)) !important; /* 紧贴右侧页面，不留无谓大间距 */
-        top: 2px !important;
-        bottom: 2px !important;
-        height: calc(100dvh - 42px) !important;
+        top: 3px !important;
+        bottom: 30px !important;
+        height: calc(100dvh - 26px - 33px) !important;
         display: grid !important;
-        grid-template-columns: minmax(110px, 1.15fr) minmax(92px, 1fr) !important;
+        grid-template-columns: minmax(115px, 1.15fr) minmax(92px, 1fr) !important;
         grid-template-rows: auto auto !important;
         align-items: start !important;
-        width: clamp(210px, 29vw, 290px) !important;
-        max-width: 295px !important;
-        min-width: 210px !important;
+        width: clamp(215px, 29vw, 295px) !important;
+        max-width: 300px !important;
+        min-width: 215px !important;
         gap: 4px !important;
         padding: 0 !important;
         margin: 0 !important;
@@ -1794,15 +1871,62 @@
         border-radius: 999px;
       }
 
-      /* 1. 光之能量站缩小，放置在第1列 (紧邻书本右侧) */
+      /* 1. 防御雷达置于第1列第1行 (位于能量站上方，顶部高度与书本完全齐平) */
+      .side-area-right .battle-radar-card {
+        grid-column: 1 !important;
+        grid-row: 1 !important;
+        width: 100% !important;
+        padding: 2px 4px !important;
+        gap: 4px !important;
+        border-radius: 8px !important;
+        min-height: 36px !important;
+        height: auto !important;
+        align-self: start !important;
+        margin: 0 !important;
+      }
+      .side-area-right .radar-disc-wrap {
+        gap: 1px !important;
+      }
+      .side-area-right .radar-disc {
+        width: 28px !important;
+        height: 28px !important;
+        min-width: 28px !important;
+        min-height: 28px !important;
+        flex-shrink: 0 !important;
+      }
+      .side-area-right .radar-status-badge {
+        display: none !important;
+      }
+      .side-area-right .radar-brand-tag {
+        font-size: 0.52rem !important;
+      }
+      .side-area-right .radar-target-info {
+        font-size: 0.50rem !important;
+        padding: 1px 2px !important;
+      }
+      .side-area-right .radar-target-name-val {
+        font-size: 0.54rem !important;
+      }
+      .side-area-right .radar-stats-row {
+        font-size: 0.46rem !important;
+        gap: 2px !important;
+      }
+      .side-area-right .radar-kill-badge,
+      .side-area-right .radar-dist-tag {
+        font-size: 0.46rem !important;
+        padding: 1px 2px !important;
+      }
+
+      /* 2. 光之能量站置于第1列第2行 (能量站往下移，位于雷达正下方) */
       .side-area-right .energy-card {
         grid-column: 1 !important;
-        grid-row: 1 / span 2 !important;
+        grid-row: 2 !important;
         width: 100% !important;
         padding: 3px 5px !important;
         gap: 2px !important;
         border-radius: 10px !important;
         height: auto !important;
+        margin-top: 1px !important;
       }
       .side-area-right .card-header {
         margin-bottom: 1px !important;
@@ -1946,19 +2070,20 @@
         cursor: pointer !important;
       }
 
-      /* 2. 动态怪兽位于第2列第1行 (最右边贴边) */
+      /* 3. 动态怪兽位于第2列 (屏幕最右侧无缝贴边，纵向贯通) */
       .side-area-right .living-space-monster-wrap {
         grid-column: 2 !important;
-        grid-row: 1 !important;
+        grid-row: 1 / span 2 !important;
         position: relative !important;
-        top: auto !important;
+        top: 0 !important;
         right: auto !important;
         transform: none !important;
         width: 100% !important;
         display: flex !important;
         flex-direction: column !important;
         align-items: center !important;
-        margin-bottom: 2px !important;
+        margin: 0 !important;
+        align-self: start !important;
       }
       .side-area-right .monster-hud-plate {
         max-width: 100% !important;
@@ -1981,7 +2106,7 @@
         font-size: 0.48rem !important;
       }
       .side-area-right .living-monster-entity {
-        height: clamp(80px, 22vh, 110px) !important;
+        height: clamp(95px, 28vh, 135px) !important;
         max-width: 105px !important;
         margin: 1px 0 !important;
       }
@@ -2000,50 +2125,6 @@
         line-height: 1.15 !important;
         max-height: 24px !important;
         overflow: hidden !important;
-      }
-
-      /* 3. 防御雷达位于第2列第2行 (最右边贴边) */
-      .side-area-right .battle-radar-card {
-        grid-column: 2 !important;
-        grid-row: 2 !important;
-        width: 100% !important;
-        padding: 3px 5px !important;
-        gap: 5px !important;
-        border-radius: 8px !important;
-        min-height: 38px !important;
-        height: auto !important;
-      }
-      .side-area-right .radar-disc-wrap {
-        gap: 1px !important;
-      }
-      .side-area-right .radar-disc {
-        width: 30px !important;
-        height: 30px !important;
-        min-width: 30px !important;
-        min-height: 30px !important;
-        flex-shrink: 0 !important;
-      }
-      .side-area-right .radar-status-badge {
-        display: none !important;
-      }
-      .side-area-right .radar-brand-tag {
-        font-size: 0.52rem !important;
-      }
-      .side-area-right .radar-target-info {
-        font-size: 0.50rem !important;
-        padding: 1px 2px !important;
-      }
-      .side-area-right .radar-target-name-val {
-        font-size: 0.54rem !important;
-      }
-      .side-area-right .radar-stats-row {
-        font-size: 0.46rem !important;
-        gap: 2px !important;
-      }
-      .side-area-right .radar-kill-badge,
-      .side-area-right .radar-dist-tag {
-        font-size: 0.46rem !important;
-        padding: 1px 2px !important;
       }
 
       /* 底部音标/发音迷你胶囊栏 (高度缩减为原来的1/3，约26px单行极简胶囊) */
