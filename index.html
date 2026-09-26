@@ -124,6 +124,13 @@
       gap: 12px;
     }
 
+    .brand-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
     .book-title-icon {
       width: 32px;
       height: 32px;
@@ -145,6 +152,8 @@
       display: flex;
       align-items: center;
       gap: 6px;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .pill-group {
@@ -211,8 +220,8 @@
     .controls-cluster {
       display: flex;
       align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
+      gap: 8px;
+      flex-wrap: nowrap;
     }
 
     .apple-btn {
@@ -228,6 +237,8 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
+      white-space: nowrap !important;
+      flex-shrink: 0;
       transition: all 0.15s ease;
       user-select: none;
       -webkit-user-select: none;
@@ -1389,29 +1400,28 @@
       transform: scale(0.94);
     }
 
-    /* Responsive Design & iPad Dedicated Optimizations */
-    /* iPad / 平板横屏全功能自适应 (1024px ~ 1240px) */
-    @media (min-width: 901px) and (max-width: 1240px) {
+    /* 1. iPad / 平板横屏全功能自适应 (769px ~ 1240px 横屏，且高度 > 520px) */
+    @media (min-width: 769px) and (max-width: 1240px) and (min-height: 521px) and (orientation: landscape) {
       .app-layout {
         gap: 10px;
-        padding: 10px 8px 100px 8px;
+        padding: 8px 8px 90px 8px;
         padding-left: max(8px, env(safe-area-inset-left));
         padding-right: max(8px, env(safe-area-inset-right));
       }
       .side-area {
-        width: 215px;
+        width: 210px;
       }
       .side-area-left .zero-pet-wrapper {
         width: 100%;
       }
       .side-area-left .zero-pet-body {
-        width: 165px;
-        height: 220px;
+        width: 160px;
+        height: 215px;
       }
       .side-area-left .zero-pet-bubble {
-        max-width: 210px;
-        padding: 8px 10px;
-        font-size: 0.76rem;
+        max-width: 205px;
+        padding: 7px 9px;
+        font-size: 0.75rem;
       }
       .side-area-left .companion-skill-bar {
         gap: 4px;
@@ -1421,7 +1431,7 @@
         padding: 4px 6px;
       }
       .main-book-stage {
-        max-width: calc(100vw - 460px);
+        max-width: calc(100vw - 450px);
         display: flex;
         align-items: center;
         justify-content: center;
@@ -1429,110 +1439,130 @@
       .book-wrapper {
         width: auto !important;
         max-width: 100%;
-        max-height: calc(100vh - 165px);
+        max-height: calc(100dvh - 165px);
         aspect-ratio: 1191 / 1684;
       }
       .page-image {
-        max-height: calc(100vh - 165px);
+        max-height: calc(100dvh - 165px);
         width: auto;
         height: auto;
         object-fit: contain;
       }
       .hud-bar {
-        max-width: 520px;
-        padding: 8px 16px;
+        max-width: 480px;
+        padding: 6px 14px;
         bottom: max(10px, env(safe-area-inset-bottom));
         border-radius: 20px;
       }
       .side-area-right {
-        top: 68px;
-        gap: 6px;
+        top: 66px;
+        gap: 5px;
       }
       .living-monster-entity {
-        height: 130px;
-        max-width: 145px;
+        height: 110px;
+        max-width: 125px;
       }
       .monster-hud-plate {
-        max-width: 165px;
-        padding: 4px 8px;
+        max-width: 155px;
+        padding: 2px 6px;
         border-radius: 12px;
       }
       .monster-living-name {
-        font-size: 0.76rem;
+        font-size: 0.74rem;
       }
       .monster-speech-bubble {
-        max-width: 170px;
-        font-size: 0.68rem;
-        padding: 3px 8px;
+        max-width: 160px;
+        font-size: 0.66rem;
+        padding: 2px 6px;
       }
       .battle-radar-card {
-        padding: 6px 8px;
-        gap: 8px;
-        border-radius: 16px;
+        padding: 4px 6px;
+        gap: 6px;
+        border-radius: 14px;
       }
       .radar-disc {
-        width: 48px;
-        height: 48px;
+        width: 42px;
+        height: 42px;
+      }
+      .radar-brand-tag {
+        font-size: 0.68rem;
+      }
+      .radar-target-name-val {
+        font-size: 0.74rem;
       }
       .energy-card {
-        padding: 8px 10px;
-        gap: 6px;
+        padding: 6px 8px;
+        gap: 4px;
         border-radius: 16px;
       }
       .energy-meter-box {
-        padding: 6px 8px;
+        padding: 4px 6px;
+      }
+      .energy-stats-grid,
+      .energy-rank-badge {
+        display: none !important;
       }
       .hint-strip .skin-scene-hint {
         display: none;
       }
-      /* Top Header iPad Compact Styling */
+      /* Top Header iPad Compact Styling (强制单行不折行) */
       header {
-        padding-left: max(10px, env(safe-area-inset-left));
-        padding-right: max(10px, env(safe-area-inset-right));
-        padding-top: max(6px, env(safe-area-inset-top));
-        padding-bottom: 6px;
-        gap: 6px;
+        padding-left: max(8px, env(safe-area-inset-left));
+        padding-right: max(8px, env(safe-area-inset-right));
+        padding-top: max(4px, env(safe-area-inset-top));
+        padding-bottom: 4px;
+        gap: 4px;
+        flex-wrap: nowrap !important;
       }
       .brand-group {
-        gap: 6px;
+        gap: 4px;
       }
       .book-title .full-title {
         display: none;
       }
       .book-title {
-        font-size: 0.88rem;
+        font-size: 0.85rem;
       }
       .apple-btn {
-        padding: 5px 8px;
-        font-size: 0.76rem;
-        gap: 4px;
+        padding: 4px 7px;
+        font-size: 0.74rem;
+        gap: 3px;
+        white-space: nowrap !important;
       }
       #pageSelect {
-        max-width: 140px;
-        font-size: 0.78rem;
-        padding: 4px 20px 4px 8px;
+        max-width: 130px;
+        font-size: 0.76rem;
+        padding: 3px 18px 3px 6px;
       }
       .controls-cluster {
-        gap: 5px;
+        gap: 4px;
+        flex-wrap: nowrap !important;
       }
       #voiceSelector {
-        max-width: 120px;
-        font-size: 0.76rem;
-        padding: 4px 18px 4px 8px;
+        max-width: 100px;
+        font-size: 0.74rem;
+        padding: 3px 16px 3px 6px;
+      }
+      .skin-current-name {
+        display: none !important;
       }
       .book-opacity-pill {
-        padding: 3px 8px;
-        gap: 4px;
+        padding: 2px 6px;
+        gap: 3px;
+      }
+      .book-opacity-pill .opacity-pill-label {
+        font-size: 0;
+      }
+      .book-opacity-pill .opacity-pill-label::before {
+        content: '📖';
+        font-size: 0.72rem;
       }
       .book-opacity-pill input[type="range"] {
-        width: 50px;
-      }
-      .opacity-pill-label {
-        font-size: 0.7rem;
+        width: 45px;
       }
     }
 
-    /* 针对所有横屏较浅视口高度 (<= 860px) 的课本适高防遮挡处理 */
+    /* 2. 针对所有横屏较浅视口高度 (<= 860px) 的课本适高防遮挡处理 */
     @media (max-height: 860px) and (min-width: 901px) {
       .main-book-stage {
         display: flex;
@@ -1542,59 +1572,305 @@
       .book-wrapper {
         width: auto !important;
         max-width: 100%;
-        max-height: calc(100vh - 165px);
+        max-height: calc(100dvh - 165px);
         aspect-ratio: 1191 / 1684;
       }
       .page-image {
-        max-height: calc(100vh - 165px);
+        max-height: calc(100dvh - 165px);
         width: auto;
         height: auto;
         object-fit: contain;
       }
     }
 
-    /* iPad 竖屏 / 平板较窄屏幕 (<= 900px) */
-    @media (max-width: 900px) {
+    /* 3. 手机横屏专属适配 (极浅高度 <= 520px，课本最大化，左右微缩，不重叠) */
+    @media (max-height: 520px) {
+      .hint-strip {
+        display: none !important;
+      }
+      header {
+        height: 38px !important;
+        min-height: 38px !important;
+        padding: 2px max(8px, env(safe-area-inset-left)) 2px max(8px, env(safe-area-inset-right)) !important;
+        flex-wrap: nowrap !important;
+        gap: 4px !important;
+      }
+      .brand-group {
+        gap: 4px !important;
+      }
+      .book-title-icon {
+        width: 24px !important;
+        height: 24px !important;
+        font-size: 0.75rem !important;
+      }
+      .book-title {
+        font-size: 0.78rem !important;
+      }
+      .book-title .full-title,
+      .skin-current-name,
+      .flight-toggle-btn,
+      .book-opacity-pill,
+      #headerCompanionBtn span:last-child {
+        display: none !important;
+      }
+      .apple-btn {
+        padding: 3px 6px !important;
+        font-size: 0.72rem !important;
+        white-space: nowrap !important;
+        gap: 2px !important;
+      }
+      .apple-icon-btn {
+        width: 22px !important;
+        height: 22px !important;
+        font-size: 0.85rem !important;
+      }
+      #pageSelect {
+        max-width: 105px !important;
+        font-size: 0.72rem !important;
+        padding: 2px 16px 2px 4px !important;
+      }
+      .controls-cluster {
+        gap: 3px !important;
+        flex-wrap: nowrap !important;
+      }
+      #voiceSelector {
+        max-width: 80px !important;
+        font-size: 0.72rem !important;
+        padding: 2px 14px 2px 4px !important;
+      }
+      .side-area-left,
+      .side-area-right {
+        display: none !important;
+      }
+      .app-layout {
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        justify-content: center !important;
+        padding: 2px 8px 46px 8px !important;
+        margin: 0 !important;
+        width: 100% !important;
+        min-height: 0 !important;
+        height: calc(100dvh - 38px) !important;
+      }
+      .main-book-stage {
+        flex: 1 !important;
+        width: 100% !important;
+        height: 100% !important;
+        max-width: none !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      .book-wrapper {
+        height: calc(100dvh - 86px) !important;
+        max-height: calc(100dvh - 86px) !important;
+        width: auto !important;
+        aspect-ratio: 1191 / 1684 !important;
+      }
+      .page-image {
+        height: calc(100dvh - 86px) !important;
+        max-height: calc(100dvh - 86px) !important;
+        width: auto !important;
+        object-fit: contain !important;
+      }
+      .hud-bar {
+        max-width: 400px !important;
+        padding: 2px 10px !important;
+        bottom: 4px !important;
+        border-radius: 12px !important;
+        gap: 6px !important;
+      }
+      .hud-status-line {
+        font-size: 0.65rem !important;
+        gap: 4px !important;
+      }
+      .hud-placeholder {
+        font-size: 0.68rem !important;
+      }
+      .hud-circle-btn {
+        width: 24px !important;
+        height: 24px !important;
+        font-size: 0.72rem !important;
+      }
+      .hud-right {
+        gap: 4px !important;
+      }
+    }
+
+    /* 4. 手机竖屏 / 窄屏设备 (宽度 <= 768px 且高度 > 520px) */
+    @media (max-width: 768px) and (min-height: 521px) {
+      header {
+        padding: 6px 10px;
+        gap: 6px;
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .brand-group {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .brand-title-wrap {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        flex-shrink: 0;
+      }
+      .book-title-icon {
+        width: 24px;
+        height: 24px;
+        font-size: 0.75rem;
+        flex-shrink: 0;
+      }
+      .book-title {
+        font-size: 0.82rem;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+      .book-title .full-title,
+      .flight-toggle-btn,
+      .book-opacity-pill,
+      .skin-current-name,
+      #headerCompanionBtn {
+        display: none !important;
+      }
+      .brand-group > .pill-group {
+        display: flex;
+        align-items: center;
+        max-width: 135px;
+        min-width: 0;
+        flex-shrink: 0;
+      }
+      .brand-group .apple-icon-btn {
+        width: 22px;
+        height: 22px;
+        font-size: 0.85rem;
+      }
+      #pageSelect {
+        font-size: 0.72rem;
+        padding: 3px 14px 3px 6px;
+        max-width: 95px;
+        min-width: 0;
+        text-overflow: ellipsis;
+      }
+      .controls-cluster {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        flex-wrap: nowrap !important;
+      }
+      .controls-cluster > .pill-group {
+        flex: 1;
+        min-width: 0;
+        max-width: 130px;
+      }
+      #voiceSelector {
+        width: 100%;
+        min-width: 0;
+        font-size: 0.72rem;
+        padding: 3px 14px 3px 6px;
+        text-overflow: ellipsis;
+      }
+      .controls-cluster .apple-btn,
+      .controls-cluster .skin-trigger {
+        flex-shrink: 0 !important;
+        padding: 3px 6px !important;
+        font-size: 0.72rem !important;
+      }
+      .apple-btn {
+        padding: 4px 6px;
+        font-size: 0.72rem;
+        white-space: nowrap;
+        gap: 2px;
+      }
+      .hint-strip {
+        padding: 4px 8px;
+        font-size: 0.72rem;
+        white-space: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        justify-content: flex-start;
+      }
+      .hint-strip .skin-scene-hint {
+        display: none !important;
+      }
       .app-layout {
         flex-direction: column;
         align-items: center;
-        padding: 14px 10px 140px 10px;
-        padding-left: max(10px, env(safe-area-inset-left));
-        padding-right: max(10px, env(safe-area-inset-right));
+        gap: 14px;
+        padding: 8px 8px 120px 8px;
+        padding-left: max(8px, env(safe-area-inset-left));
+        padding-right: max(8px, env(safe-area-inset-right));
       }
       .main-book-stage {
+        order: 1 !important;
         width: 100%;
-        max-width: 720px;
+        max-width: 600px;
+        display: flex;
+        justify-content: center;
       }
-      /* 伴读奥特英雄在竖屏下转为左下方精致悬浮桌面宠物，可全屏任意拖拽玩耍 */
+      .book-wrapper {
+        width: 100% !important;
+        max-width: 600px;
+        max-height: none !important;
+        aspect-ratio: 1191 / 1684;
+      }
+      .page-image {
+        width: 100% !important;
+        max-height: none !important;
+        height: auto !important;
+        object-fit: contain;
+      }
+      /* 伴读奥特英雄在竖屏下置于课本下方，作为正常流排布，不遮挡课本点读 */
       .side-area-left {
-        position: fixed;
-        left: max(10px, env(safe-area-inset-left));
-        bottom: max(96px, calc(86px + env(safe-area-inset-bottom)));
-        top: auto;
-        width: auto;
-        z-index: 180;
+        order: 2 !important;
+        position: static;
+        width: 100%;
+        max-width: 600px;
+        margin-top: 8px;
+        z-index: 20;
         pointer-events: auto;
       }
       .side-area-left .zero-pet-wrapper {
-        width: auto;
+        width: 100%;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
       }
       .side-area-left .zero-pet-body {
-        width: 140px;
-        height: 190px;
+        width: 100px;
+        height: 140px;
+        flex-shrink: 0;
       }
       .side-area-left .zero-pet-bubble {
-        min-width: 180px;
-        max-width: 220px;
-        margin-bottom: 16px;
+        min-width: 150px;
+        max-width: 260px;
+        margin-bottom: 0;
+        font-size: 0.74rem;
+      }
+      .side-area-left .companion-skill-bar {
+        display: flex;
+        gap: 4px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .side-area-left .skill-pill-btn {
+        font-size: 0.68rem;
+        padding: 3px 6px;
       }
       .side-area-right {
+        order: 3 !important;
         width: 100%;
-        max-width: 720px;
+        max-width: 600px;
         position: static;
-        margin-top: 16px;
-        top: auto;
-        gap: 12px;
+        margin-top: 8px;
+        gap: 10px;
       }
       .living-space-monster-wrap {
         position: relative;
@@ -1602,71 +1878,101 @@
         right: auto;
         transform: none;
       }
+      .hud-bar {
+        width: calc(100% - 16px);
+        max-width: 440px;
+        bottom: max(8px, env(safe-area-inset-bottom));
+        padding: 6px 10px;
+        gap: 8px;
+      }
+      .hud-placeholder {
+        font-size: 0.78rem;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .hud-right {
+        gap: 4px;
+        flex-shrink: 0;
+      }
+      .hud-circle-btn {
+        width: 30px;
+        height: 30px;
+        font-size: 0.85rem;
+      }
     }
 
-    @media (max-width: 680px) {
+    /* 5. 平板/iPad 竖屏模式 (769px ~ 960px 竖屏) */
+    @media (min-width: 769px) and (max-width: 960px) and (orientation: portrait) {
       header {
-        padding: 8px 12px;
-        gap: 8px;
         flex-wrap: wrap;
+        gap: 8px;
+        padding-left: max(12px, env(safe-area-inset-left));
+        padding-right: max(12px, env(safe-area-inset-right));
       }
       .brand-group {
         width: 100%;
-        min-width: 0;
-      }
-      .brand-group > .pill-group {
-        flex: 1;
-        min-width: 0;
-      }
-      #pageSelect {
-        width: 100%;
-        min-width: 0;
-        text-overflow: ellipsis;
-      }
-      .book-title {
-        font-size: 0.85rem;
-        flex-shrink: 0;
-      }
-      .book-title span.full-title {
-        display: none;
+        justify-content: space-between;
+        gap: 8px;
       }
       .controls-cluster {
         width: 100%;
-        display: grid;
-        grid-template-columns: auto minmax(0, 1fr) auto auto;
-        gap: 5px;
+        justify-content: flex-end;
+        gap: 8px;
+        flex-wrap: nowrap !important;
       }
-      .controls-cluster > .pill-group {
-        min-width: 0;
+      .hint-strip .skin-scene-hint {
+        display: none !important;
       }
-      #voiceSelector {
+      .app-layout {
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        padding: 12px 14px 110px 14px;
+      }
+      .main-book-stage {
+        order: 1 !important;
         width: 100%;
-        min-width: 0;
-        text-overflow: ellipsis;
+        max-width: 720px;
+        display: flex;
+        justify-content: center;
       }
-      .skin-current-name {
-        display: none;
+      .book-wrapper {
+        width: 100% !important;
+        max-width: 720px;
+        max-height: calc(100dvh - 240px) !important;
+        aspect-ratio: 1191 / 1684;
       }
-      .skin-menu {
-        left: 0;
-        right: auto;
-        width: 250px;
-        transform-origin: top left;
+      .page-image {
+        width: 100% !important;
+        max-height: calc(100dvh - 240px) !important;
+        height: auto !important;
+        object-fit: contain;
       }
-      .apple-select {
-        font-size: 0.78rem;
-        padding: 5px 20px 5px 8px;
+      .side-area-left {
+        order: 2 !important;
+        position: static;
+        width: 100%;
+        max-width: 720px;
       }
-      .apple-btn {
-        font-size: 0.75rem;
-        padding: 5px 9px;
+      .side-area-left .zero-pet-wrapper {
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 16px;
       }
-      .word-text { font-size: 1.25rem; }
-      .word-phonetic { font-size: 0.82rem; }
-      .word-trans { font-size: 0.82rem; }
-      .hud-bar {
-        bottom: 14px;
-        padding: 10px 14px;
+      .side-area-right {
+        order: 3 !important;
+        position: static;
+        width: 100%;
+        max-width: 720px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+      .living-space-monster-wrap {
+        position: relative;
+        grid-column: 1 / -1;
       }
     }
 
@@ -3306,10 +3612,12 @@
   <!-- Apple Navigation Bar -->
   <header>
     <div class="brand-group">
-      <div class="book-title-icon">📖</div>
-      <div class="book-title">
-        <span>Join In 3A</span>
-        <span class="full-title" style="color: var(--apple-secondary); font-weight: 400;">三年级上册</span>
+      <div class="brand-title-wrap">
+        <div class="book-title-icon">📖</div>
+        <div class="book-title">
+          <span>Join In 3A</span>
+          <span class="full-title" style="color: var(--apple-secondary); font-weight: 400;">三年级上册</span>
+        </div>
       </div>
       <!-- 左上角：奥特曼自由巡航与召回控制按钮 -->
       <button class="apple-btn flight-toggle-btn" id="flightToggleBtn" onclick="toggleZeroFlight()" title="让奥特曼脱离停泊位，在深空背景中自由飞翔巡航">
