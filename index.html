@@ -405,16 +405,21 @@
       gap: 16px;
     }
 
-    /* 右侧区域 (圆形深空防御雷达与光之能量站)：雷达保持原位，光之能量站与雷达拉开合适间距并向下微移 */
+    /* 右侧区域 (深空动态怪兽、圆形防御雷达与光之能量站)：垂直流式对齐，防止重叠碰撞 */
     .side-area-right {
-      margin-top: 80px;
+      margin-top: 0;
       position: sticky;
-      top: 90px;
+      top: 76px;
       z-index: 28;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
     }
 
     .side-area-right .energy-card {
-      margin-top: 128px;
+      margin-top: 0;
+      width: 100%;
     }
 
     /* =========================================================
@@ -1385,26 +1390,166 @@
     }
 
     /* Responsive Design & iPad Dedicated Optimizations */
-    /* iPad / 平板横屏全功能呈现 (1024px ~ 1280px) */
+    /* iPad / 平板横屏全功能自适应 (1024px ~ 1240px) */
     @media (min-width: 901px) and (max-width: 1240px) {
       .app-layout {
-        gap: 12px;
-        padding: 16px 12px 130px 12px;
-        padding-left: max(12px, env(safe-area-inset-left));
-        padding-right: max(12px, env(safe-area-inset-right));
+        gap: 10px;
+        padding: 10px 8px 100px 8px;
+        padding-left: max(8px, env(safe-area-inset-left));
+        padding-right: max(8px, env(safe-area-inset-right));
       }
       .side-area {
-        width: 220px;
+        width: 215px;
       }
-      .zero-pet-body {
-        width: 190px;
-        height: 260px;
+      .side-area-left .zero-pet-wrapper {
+        width: 100%;
       }
-      .energy-card {
-        padding: 12px 10px;
+      .side-area-left .zero-pet-body {
+        width: 165px;
+        height: 220px;
+      }
+      .side-area-left .zero-pet-bubble {
+        max-width: 210px;
+        padding: 8px 10px;
+        font-size: 0.76rem;
+      }
+      .side-area-left .companion-skill-bar {
+        gap: 4px;
+      }
+      .side-area-left .skill-pill-btn {
+        font-size: 0.68rem;
+        padding: 4px 6px;
       }
       .main-book-stage {
-        max-width: 680px;
+        max-width: calc(100vw - 460px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .book-wrapper {
+        width: auto !important;
+        max-width: 100%;
+        max-height: calc(100vh - 165px);
+        aspect-ratio: 1191 / 1684;
+      }
+      .page-image {
+        max-height: calc(100vh - 165px);
+        width: auto;
+        height: auto;
+        object-fit: contain;
+      }
+      .hud-bar {
+        max-width: 520px;
+        padding: 8px 16px;
+        bottom: max(10px, env(safe-area-inset-bottom));
+        border-radius: 20px;
+      }
+      .side-area-right {
+        top: 68px;
+        gap: 6px;
+      }
+      .living-monster-entity {
+        height: 130px;
+        max-width: 145px;
+      }
+      .monster-hud-plate {
+        max-width: 165px;
+        padding: 4px 8px;
+        border-radius: 12px;
+      }
+      .monster-living-name {
+        font-size: 0.76rem;
+      }
+      .monster-speech-bubble {
+        max-width: 170px;
+        font-size: 0.68rem;
+        padding: 3px 8px;
+      }
+      .battle-radar-card {
+        padding: 6px 8px;
+        gap: 8px;
+        border-radius: 16px;
+      }
+      .radar-disc {
+        width: 48px;
+        height: 48px;
+      }
+      .energy-card {
+        padding: 8px 10px;
+        gap: 6px;
+        border-radius: 16px;
+      }
+      .energy-meter-box {
+        padding: 6px 8px;
+      }
+      .hint-strip .skin-scene-hint {
+        display: none;
+      }
+      /* Top Header iPad Compact Styling */
+      header {
+        padding-left: max(10px, env(safe-area-inset-left));
+        padding-right: max(10px, env(safe-area-inset-right));
+        padding-top: max(6px, env(safe-area-inset-top));
+        padding-bottom: 6px;
+        gap: 6px;
+      }
+      .brand-group {
+        gap: 6px;
+      }
+      .book-title .full-title {
+        display: none;
+      }
+      .book-title {
+        font-size: 0.88rem;
+      }
+      .apple-btn {
+        padding: 5px 8px;
+        font-size: 0.76rem;
+        gap: 4px;
+      }
+      #pageSelect {
+        max-width: 140px;
+        font-size: 0.78rem;
+        padding: 4px 20px 4px 8px;
+      }
+      .controls-cluster {
+        gap: 5px;
+      }
+      #voiceSelector {
+        max-width: 120px;
+        font-size: 0.76rem;
+        padding: 4px 18px 4px 8px;
+      }
+      .book-opacity-pill {
+        padding: 3px 8px;
+        gap: 4px;
+      }
+      .book-opacity-pill input[type="range"] {
+        width: 50px;
+      }
+      .opacity-pill-label {
+        font-size: 0.7rem;
+      }
+    }
+
+    /* 针对所有横屏较浅视口高度 (<= 860px) 的课本适高防遮挡处理 */
+    @media (max-height: 860px) and (min-width: 901px) {
+      .main-book-stage {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .book-wrapper {
+        width: auto !important;
+        max-width: 100%;
+        max-height: calc(100vh - 165px);
+        aspect-ratio: 1191 / 1684;
+      }
+      .page-image {
+        max-height: calc(100vh - 165px);
+        width: auto;
+        height: auto;
+        object-fit: contain;
       }
     }
 
@@ -1449,12 +1594,13 @@
         position: static;
         margin-top: 16px;
         top: auto;
+        gap: 12px;
       }
       .living-space-monster-wrap {
-        top: 66px;
-        right: 12px;
-        transform: scale(0.85);
-        transform-origin: top right;
+        position: relative;
+        top: auto;
+        right: auto;
+        transform: none;
       }
     }
 
@@ -1924,17 +2070,17 @@
       100% { transform: scale(1.04); box-shadow: 0 0 24px rgba(245, 158, 11, 1); }
     }
 
-    /* 2. 背景深空中的「活体动态怪兽」(彻底去生硬卡片框) */
+    /* 2. 背景深空中的「活体动态怪兽」(彻底去生硬卡片框，与雷达和能量站统一流式排布) */
     .living-space-monster-wrap {
-      position: fixed;
-      top: 76px;
-      right: 32px;
-      z-index: 18;
+      position: relative;
+      width: 100%;
+      z-index: 28;
       display: flex;
       flex-direction: column;
       align-items: center;
       pointer-events: none;
       transition: transform 0.3s ease;
+      margin-bottom: 2px;
     }
     body[data-skin="classroom"] .living-space-monster-wrap {
       display: none !important;
@@ -1944,14 +2090,15 @@
       backdrop-filter: blur(18px) saturate(180%);
       -webkit-backdrop-filter: blur(18px) saturate(180%);
       border: 1.5px solid rgba(239, 68, 68, 0.55);
-      border-radius: 16px;
-      padding: 6px 12px;
+      border-radius: 14px;
+      padding: 5px 10px;
       display: flex;
       flex-direction: column;
       gap: 3px;
-      width: 175px;
+      width: 100%;
+      max-width: 185px;
       box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5), 0 0 18px rgba(239, 68, 68, 0.35);
-      margin-bottom: 6px;
+      margin-bottom: 4px;
       pointer-events: auto;
     }
     .monster-hud-name-row {
@@ -1997,14 +2144,15 @@
       color: #cbd5e1;
     }
     .living-monster-entity {
-      width: 195px;
-      height: 220px;
+      width: 100%;
+      max-width: 175px;
+      height: 160px;
       pointer-events: auto;
       cursor: pointer;
       display: flex;
       align-items: center;
       justify-content: center;
-      filter: drop-shadow(0 16px 32px rgba(0, 0, 0, 0.75));
+      filter: drop-shadow(0 14px 28px rgba(0, 0, 0, 0.75));
       transition: transform 0.25s ease, filter 0.25s ease;
       position: relative;
     }
@@ -2060,12 +2208,12 @@
       100% { transform: scale(1) translate3d(0, 0, 0) rotate(0deg); }
     }
     .monster-speech-bubble {
-      margin-top: 6px;
+      margin-top: 4px;
       background: rgba(255, 255, 255, 0.94);
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
-      border-radius: 14px;
-      padding: 6px 12px;
+      border-radius: 12px;
+      padding: 4px 10px;
       max-width: 185px;
       font-size: 0.72rem;
       font-weight: 650;
@@ -3153,28 +3301,7 @@
   <!-- 全屏终极广域光线与粒子特效画布 -->
   <canvas id="beamFxCanvas" class="beam-fx-canvas"></canvas>
 
-  <!-- 活体悬浮动态怪兽 (置于右上方宇宙深空中，呼吸起伏、活生生实体，彻底去除生硬边框) -->
-  <div class="living-space-monster-wrap" id="livingSpaceMonster">
-    <div class="monster-hud-plate">
-      <div class="monster-hud-name-row">
-        <span class="monster-living-name" id="livingMonsterName">达达星人</span>
-        <span class="monster-threat-tag" id="livingMonsterThreat">⚠️ A级威胁</span>
-      </div>
-      <div class="monster-living-hp-bar">
-        <div class="monster-living-hp-fill" id="livingMonsterHpFill" style="width: 100%;"></div>
-      </div>
-      <div class="monster-hp-sub">
-        <span id="livingMonsterHpText">100 / 100 HP</span>
-        <span id="livingMonsterKills">已消灭: 0</span>
-      </div>
-    </div>
-    <div class="living-monster-entity" id="livingMonsterEntity" onclick="tauntMonster()" title="点击挑衅怪兽！">
-      <!-- 动态活体怪兽由 JS 渲染 -->
-    </div>
-    <div class="monster-speech-bubble" id="monsterBubble">
-      <span id="monsterQuoteText">“嚯嚯嚯！想击败我？先读准这个英语单词！”</span>
-    </div>
-  </div>
+
 
   <!-- Apple Navigation Bar -->
   <header>
@@ -3340,7 +3467,30 @@
 
     <!-- Right Side: Monster Battle Stage & Energy Station -->
     <aside class="side-area side-area-right">
-      <!-- 1. 圆形深空防御雷达 (360°连续旋转扫描侦测怪兽，与下方光之能量站视觉分离) -->
+      <!-- 1. 活体悬浮动态怪兽 (深空侦测目标实体，与雷达及能量站垂直流式排布) -->
+      <div class="living-space-monster-wrap" id="livingSpaceMonster">
+        <div class="monster-hud-plate">
+          <div class="monster-hud-name-row">
+            <span class="monster-living-name" id="livingMonsterName">达达星人</span>
+            <span class="monster-threat-tag" id="livingMonsterThreat">⚠️ A级威胁</span>
+          </div>
+          <div class="monster-living-hp-bar">
+            <div class="monster-living-hp-fill" id="livingMonsterHpFill" style="width: 100%;"></div>
+          </div>
+          <div class="monster-hp-sub">
+            <span id="livingMonsterHpText">100 / 100 HP</span>
+            <span id="livingMonsterKills">已消灭: 0</span>
+          </div>
+        </div>
+        <div class="living-monster-entity" id="livingMonsterEntity" onclick="tauntMonster()" title="点击挑衅怪兽！">
+          <!-- 动态活体怪兽由 JS 渲染 -->
+        </div>
+        <div class="monster-speech-bubble" id="monsterBubble">
+          <span id="monsterQuoteText">“嚯嚯嚯！想击败我？先读准这个英语单词！”</span>
+        </div>
+      </div>
+
+      <!-- 2. 圆形深空防御雷达 (360°连续旋转扫描侦测怪兽) -->
       <div class="circular-defense-radar-card battle-radar-card" id="battleRadarCard" onclick="pingRadarScan()" title="点击启动深空雷达声呐扫描">
         <div class="radar-disc-wrap">
           <div class="radar-disc">
