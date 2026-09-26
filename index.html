@@ -1655,20 +1655,20 @@
         overflow: hidden !important;
       }
 
-      /* 左侧伴读奥特英雄微缩卡 */
+      /* 左侧伴读奥特英雄大立绘展示卡 */
       .side-area-left {
         display: flex !important;
         flex-direction: column !important;
         align-items: center !important;
         justify-content: center !important;
-        width: clamp(118px, 17vw, 150px) !important;
-        max-width: 150px !important;
-        min-width: 110px !important;
+        width: clamp(140px, 18vw, 180px) !important;
+        max-width: 190px !important;
+        min-width: 130px !important;
         flex-shrink: 0 !important;
         position: relative !important;
         top: auto !important;
         height: 100% !important;
-        max-height: calc(100dvh - 46px) !important;
+        max-height: calc(100dvh - 44px) !important;
         z-index: 25 !important;
       }
       .side-area-left .zero-pet-wrapper {
@@ -1676,57 +1676,58 @@
         flex-direction: column !important;
         align-items: center !important;
         width: 100% !important;
-        gap: 2px !important;
+        gap: 3px !important;
       }
       .side-area-left .zero-pet-bubble {
         width: 100% !important;
-        max-width: 145px !important;
-        padding: 3px 5px !important;
+        max-width: 175px !important;
+        padding: 4px 6px !important;
         margin-bottom: 2px !important;
-        border-radius: 10px !important;
-        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2) !important;
+        border-radius: 12px !important;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25) !important;
       }
       .side-area-left .bubble-header {
-        gap: 1px !important;
+        gap: 2px !important;
         margin-bottom: 2px !important;
       }
       .side-area-left .bubble-hero-name {
-        font-size: 0.64rem !important;
+        font-size: 0.70rem !important;
       }
       .side-area-left .bubble-action-badge {
-        display: none !important;
+        font-size: 0.52rem !important;
+        padding: 1px 4px !important;
       }
       .side-area-left .bubble-ctrl-row {
-        gap: 2px !important;
+        gap: 3px !important;
       }
       .side-area-left .bubble-switch-btn,
       .side-area-left .bubble-reset {
-        font-size: 0.54rem !important;
-        padding: 1px 4px !important;
+        font-size: 0.56rem !important;
+        padding: 2px 5px !important;
       }
       .side-area-left .bubble-quote {
-        font-size: 0.56rem !important;
-        line-height: 1.2 !important;
+        font-size: 0.60rem !important;
+        line-height: 1.25 !important;
         min-height: 0 !important;
-        max-height: 26px !important;
+        max-height: 32px !important;
         overflow: hidden !important;
         display: -webkit-box !important;
         -webkit-line-clamp: 2 !important;
         -webkit-box-orient: vertical !important;
       }
       .side-area-left .companion-skill-bar {
-        gap: 2px !important;
-        margin-top: 2px !important;
+        gap: 3px !important;
+        margin-top: 3px !important;
         width: 100% !important;
       }
       .side-area-left .skill-pill-btn {
-        font-size: 0.52rem !important;
-        padding: 1px 3px !important;
+        font-size: 0.56rem !important;
+        padding: 2px 4px !important;
         border-radius: 6px !important;
       }
       .side-area-left .zero-pet-body {
-        width: clamp(65px, 9vw, 85px) !important;
-        height: clamp(80px, 24vh, 110px) !important;
+        width: clamp(100px, 14vw, 140px) !important;
+        height: clamp(140px, 42vh, 195px) !important;
       }
       .side-area-left .zero-pet-img {
         max-height: 100% !important;
@@ -1742,50 +1743,60 @@
         display: flex !important;
         align-items: center !important;
         justify-content: center !important;
-        padding: 0 2px !important;
+        padding: 0 4px !important;
         margin: 0 !important;
       }
       .book-wrapper {
-        height: calc(100dvh - 90px) !important;
-        max-height: calc(100dvh - 90px) !important;
+        height: calc(100dvh - 86px) !important;
+        max-height: calc(100dvh - 86px) !important;
         width: auto !important;
         aspect-ratio: 1191 / 1684 !important;
         flex-shrink: 0 !important;
       }
       .page-image {
-        height: calc(100dvh - 90px) !important;
-        max-height: calc(100dvh - 90px) !important;
+        height: calc(100dvh - 86px) !important;
+        max-height: calc(100dvh - 86px) !important;
         width: auto !important;
         object-fit: contain !important;
       }
 
-      /* 右侧怪兽战斗台、圆形防御雷达与光之能量站微缩流 */
+      /* 右侧复合双列战区：怪兽雷达列 + 完整能量站列（并排双栏展示，免滚动直达所有信息） */
       .side-area-right {
-        display: flex !important;
-        flex-direction: column !important;
-        align-items: center !important;
-        justify-content: flex-start !important;
-        width: clamp(135px, 20vw, 175px) !important;
-        max-width: 175px !important;
-        min-width: 125px !important;
+        display: grid !important;
+        grid-template-columns: minmax(125px, 1.05fr) minmax(160px, 1.35fr) !important;
+        grid-template-rows: auto auto !important;
+        align-items: start !important;
+        width: clamp(290px, 42vw, 360px) !important;
+        max-width: 375px !important;
+        min-width: 285px !important;
         flex-shrink: 0 !important;
         position: relative !important;
         top: auto !important;
         height: 100% !important;
-        max-height: calc(100dvh - 46px) !important;
+        max-height: calc(100dvh - 44px) !important;
         overflow-y: auto !important;
         overflow-x: hidden !important;
-        gap: 4px !important;
-        padding-right: 2px !important;
+        gap: 6px !important;
+        padding-right: 3px !important;
         scrollbar-width: thin !important;
       }
+      .side-area-right::-webkit-scrollbar {
+        width: 4px;
+      }
+      .side-area-right::-webkit-scrollbar-thumb {
+        background: rgba(56, 189, 248, 0.45);
+        border-radius: 999px;
+      }
+
+      /* 怪兽区域位于第1列第1行 */
       .side-area-right .living-space-monster-wrap {
+        grid-column: 1 !important;
+        grid-row: 1 !important;
         position: relative !important;
         top: auto !important;
         right: auto !important;
         transform: none !important;
         width: 100% !important;
-        flex-shrink: 0 !important;
         display: flex !important;
         flex-direction: column !important;
         align-items: center !important;
@@ -1794,27 +1805,27 @@
       .side-area-right .monster-hud-plate {
         max-width: 100% !important;
         width: 100% !important;
-        padding: 2px 4px !important;
-        border-radius: 8px !important;
+        padding: 3px 5px !important;
+        border-radius: 10px !important;
       }
       .side-area-right .monster-living-name {
-        font-size: 0.64rem !important;
+        font-size: 0.68rem !important;
       }
       .side-area-right .monster-threat-tag {
-        font-size: 0.50rem !important;
-        padding: 1px 3px !important;
+        font-size: 0.52rem !important;
+        padding: 1px 4px !important;
       }
       .side-area-right .monster-living-hp-bar {
-        height: 4px !important;
+        height: 5px !important;
         margin: 2px 0 !important;
       }
       .side-area-right .monster-hp-sub {
-        font-size: 0.50rem !important;
+        font-size: 0.52rem !important;
       }
       .side-area-right .living-monster-entity {
-        height: clamp(38px, 11vh, 52px) !important;
-        max-width: 70px !important;
-        margin: 1px 0 !important;
+        height: clamp(85px, 24vh, 120px) !important;
+        max-width: 115px !important;
+        margin: 2px 0 !important;
       }
       .side-area-right .living-monster-entity svg,
       .side-area-right .living-monster-entity img {
@@ -1823,24 +1834,26 @@
         object-fit: contain !important;
       }
       .side-area-right .monster-speech-bubble {
-        font-size: 0.52rem !important;
-        padding: 1px 4px !important;
+        font-size: 0.54rem !important;
+        padding: 2px 5px !important;
         margin-top: 1px !important;
         margin-bottom: 2px !important;
         max-width: 100% !important;
         line-height: 1.2 !important;
-        max-height: 24px !important;
+        max-height: 26px !important;
         overflow: hidden !important;
       }
+
+      /* 防御雷达位于第1列第2行 */
       .side-area-right .battle-radar-card {
+        grid-column: 1 !important;
+        grid-row: 2 !important;
         width: 100% !important;
-        padding: 3px 5px !important;
-        gap: 5px !important;
-        border-radius: 8px !important;
-        min-height: 40px !important;
+        padding: 4px 6px !important;
+        gap: 6px !important;
+        border-radius: 10px !important;
+        min-height: 42px !important;
         height: auto !important;
-        flex-shrink: 0 !important;
-        margin-bottom: 2px !important;
       }
       .side-area-right .radar-disc-wrap {
         gap: 1px !important;
@@ -1874,27 +1887,28 @@
         font-size: 0.48rem !important;
         padding: 1px 3px !important;
       }
+
+      /* 光之能量站跨越第2列全文展示（单词量、军衔称号、打分星星、全景卡册一应俱全） */
       .side-area-right .energy-card {
+        grid-column: 2 !important;
+        grid-row: 1 / span 2 !important;
         width: 100% !important;
-        padding: 3px 5px !important;
-        gap: 2px !important;
-        border-radius: 8px !important;
-        flex-shrink: 0 !important;
+        padding: 5px 7px !important;
+        gap: 3px !important;
+        border-radius: 12px !important;
         height: auto !important;
-        min-height: auto !important;
       }
       .side-area-right .card-header {
         margin-bottom: 1px !important;
       }
       .side-area-right .card-icon {
-        font-size: 0.66rem !important;
+        font-size: 0.68rem !important;
       }
       .side-area-right .card-title {
-        font-size: 0.58rem !important;
+        font-size: 0.62rem !important;
       }
       .side-area-right .energy-collapse-btn {
-        font-size: 0.50rem !important;
-        padding: 1px 3px !important;
+        display: none !important;
       }
       .side-area-right .energy-meter-box {
         padding: 2px 4px !important;
@@ -1902,21 +1916,128 @@
         border-radius: 6px !important;
       }
       .side-area-right .energy-meter-label {
-        font-size: 0.52rem !important;
+        font-size: 0.54rem !important;
       }
       .side-area-right .energy-track {
         height: 4px !important;
       }
       .side-area-right .ultimate-beam-btn {
-        font-size: 0.50rem !important;
+        font-size: 0.52rem !important;
         padding: 2px 4px !important;
       }
-      .side-area-right .stats-grid,
-      .side-area-right .rank-box,
-      .side-area-right .score-slot-interactive,
-      .side-area-right .card-album-entry-btn,
-      .side-area-right .speech-scoring-card {
-        display: none !important;
+      .side-area-right .stats-grid {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important;
+        gap: 3px !important;
+        margin: 2px 0 !important;
+      }
+      .side-area-right .stat-item {
+        padding: 2px 3px !important;
+        background: rgba(0, 0, 0, 0.04) !important;
+        border-radius: 6px !important;
+        text-align: center !important;
+      }
+      .side-area-right .stat-num {
+        font-size: 0.82rem !important;
+        font-weight: 800 !important;
+        line-height: 1.1 !important;
+      }
+      .side-area-right .stat-desc {
+        font-size: 0.50rem !important;
+        color: #64748b !important;
+      }
+      .side-area-right .rank-box {
+        display: block !important;
+        margin: 2px 0 !important;
+        padding: 3px 5px !important;
+        background: rgba(245, 158, 11, 0.08) !important;
+        border-radius: 6px !important;
+        border: 0.5px solid rgba(245, 158, 11, 0.25) !important;
+      }
+      .side-area-right .rank-label {
+        font-size: 0.50rem !important;
+        color: #78350f !important;
+        display: flex !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+      }
+      .side-area-right .evolution-form-chip {
+        font-size: 0.48rem !important;
+        padding: 1px 3px !important;
+        border-radius: 999px !important;
+        background: rgba(245, 158, 11, 0.2) !important;
+        color: #b45309 !important;
+        font-weight: 700 !important;
+      }
+      .side-area-right .rank-badge {
+        font-size: 0.60rem !important;
+        font-weight: 800 !important;
+        color: #b45309 !important;
+        margin-top: 1px !important;
+      }
+      .side-area-right .score-slot-interactive {
+        display: flex !important;
+        flex-direction: column !important;
+        padding: 3px 5px !important;
+        gap: 2px !important;
+        border-radius: 8px !important;
+        margin: 2px 0 !important;
+        background: #f0fdf4 !important;
+        border: 1px solid #bbf7d0 !important;
+      }
+      .side-area-right .score-result-row {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+      }
+      .side-area-right .score-stars-display {
+        font-size: 0.80rem !important;
+        gap: 1px !important;
+      }
+      .side-area-right .score-num-badge {
+        font-size: 0.56rem !important;
+        font-weight: 800 !important;
+        color: #166534 !important;
+        background: #dcfce7 !important;
+        padding: 1px 5px !important;
+        border-radius: 999px !important;
+      }
+      .side-area-right .score-tip {
+        font-size: 0.48rem !important;
+        color: #166534 !important;
+        font-weight: 600 !important;
+        text-align: center !important;
+        margin: 1px 0 !important;
+        line-height: 1.1 !important;
+      }
+      .side-area-right .record-trigger-btn {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 3px !important;
+        font-size: 0.54rem !important;
+        font-weight: 700 !important;
+        padding: 3px 5px !important;
+        border-radius: 6px !important;
+        background: linear-gradient(135deg, #10b981, #059669) !important;
+        color: white !important;
+        cursor: pointer !important;
+        border: none !important;
+      }
+      .side-area-right .card-album-entry-btn {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        font-size: 0.54rem !important;
+        font-weight: 700 !important;
+        padding: 3px 6px !important;
+        border-radius: 6px !important;
+        margin-top: 2px !important;
+        width: 100% !important;
+        background: #fffbeb !important;
+        border: 1px solid #fde68a !important;
+        color: #b45309 !important;
+        cursor: pointer !important;
       }
 
       /* 底部精炼 HUD */
