@@ -6688,6 +6688,6226 @@ window.BOOK_DATA = {
           ]
         }
       ]
+    },
+    {
+      "pageNumber": 14,
+      "pageIndex": 18,
+      "title": "Unit 2 - Ready to learn: Colours & The rainbow",
+      "image": "pages/page_18.png",
+      "sentences": [
+        {
+          "text": "Colourful world",
+          "trans": "多彩的世界",
+          "box": {
+            "left": 25.712,
+            "top": 1.851,
+            "width": 46.38,
+            "height": 7.795
+          },
+          "words": [
+            {
+              "text": "Colourful",
+              "cleanText": "Colourful",
+              "box": {
+                "left": 25.712,
+                "top": 2.797,
+                "width": 28.375,
+                "height": 6.849
+              },
+              "phonetic": "/ˈkʌləfl/",
+              "trans": "色彩丰富的；多彩的",
+              "audioId": "w_u2_colourful",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "col",
+                  "our",
+                  "ful"
+                ],
+                "formula": "颜色丰富 colourful，项链变得真漂亮！",
+                "breakdown": "colour 表示颜色，后缀 ful 表示充满，colourful 表示多彩的。",
+                "actionChallenge": "画出三种颜色，说 A colourful necklace!",
+                "audio": "audio/mnemonics/u2_colourful.mp3"
+              }
+            },
+            {
+              "text": "world",
+              "cleanText": "world",
+              "box": {
+                "left": 55.082,
+                "top": 1.851,
+                "width": 17.01,
+                "height": 6.252
+              },
+              "phonetic": "/wɜːld/",
+              "trans": "世界",
+              "audioId": "w_u2_world"
+            }
+          ],
+          "id": "p18_s0",
+          "audioId": "s_u2_aee1d1a8532a"
+        },
+        {
+          "text": "1 Listen, point and say.",
+          "trans": "1 听一听，指一指，说一说。",
+          "box": {
+            "left": 11.416,
+            "top": 24.849,
+            "width": 37.819,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "1",
+              "cleanText": "1",
+              "box": {
+                "left": 11.416,
+                "top": 24.993,
+                "width": 1.364,
+                "height": 2.909
+              },
+              "phonetic": "/wʌn/",
+              "trans": "第一项",
+              "audioId": "w_one"
+            },
+            {
+              "text": "Listen,",
+              "cleanText": "Listen",
+              "box": {
+                "left": 16.215,
+                "top": 25.043,
+                "width": 9.326,
+                "height": 3.091
+              },
+              "phonetic": "/ˈlɪsn/",
+              "trans": "听",
+              "audioId": "w_listen"
+            },
+            {
+              "text": "point",
+              "cleanText": "point",
+              "box": {
+                "left": 27.169,
+                "top": 25.043,
+                "width": 8.351,
+                "height": 3.091
+              },
+              "phonetic": "/pɔɪnt/",
+              "trans": "指",
+              "audioId": "w_point"
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 36.158,
+                "top": 25.043,
+                "width": 6.188,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "say.",
+              "cleanText": "say",
+              "box": {
+                "left": 42.985,
+                "top": 25.043,
+                "width": 5.391,
+                "height": 3.091
+              },
+              "phonetic": "/seɪ/",
+              "trans": "说出",
+              "audioId": "w_say"
+            }
+          ],
+          "id": "p18_s1",
+          "audioId": "s_u2_8793e8808c98"
+        },
+        {
+          "text": "red",
+          "trans": "红色",
+          "box": {
+            "left": 17.037,
+            "top": 31.1,
+            "width": 4.266,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "red",
+              "cleanText": "red",
+              "box": {
+                "left": 17.037,
+                "top": 31.1,
+                "width": 4.266,
+                "height": 2.546
+              },
+              "phonetic": "/red/",
+              "trans": "红色；红色的",
+              "audioId": "w_u2_red",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "red"
+                ],
+                "formula": "红灯亮起 red，停一停再前进！",
+                "breakdown": "看到红色物品就说 red，结尾 /d/ 轻轻收住。",
+                "actionChallenge": "找到一个红色物品，说 It's red!",
+                "audio": "audio/mnemonics/u2_red.mp3"
+              }
+            }
+          ],
+          "id": "p18_s2",
+          "audioId": "s_u2_b1f51a511f1d"
+        },
+        {
+          "text": "pink",
+          "trans": "粉色",
+          "box": {
+            "left": 32.544,
+            "top": 34.308,
+            "width": 5.66,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "pink",
+              "cleanText": "pink",
+              "box": {
+                "left": 32.544,
+                "top": 34.308,
+                "width": 5.66,
+                "height": 2.546
+              },
+              "phonetic": "/pɪŋk/",
+              "trans": "粉色；粉色的",
+              "audioId": "w_u2_pink",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "pink"
+                ],
+                "formula": "粉色花儿 pink，轻轻闻一闻！",
+                "breakdown": "pink 中的 i 发 /ɪ/，nk 发 /ŋk/。",
+                "actionChallenge": "指向粉色物品，说 It's pink!",
+                "audio": "audio/mnemonics/u2_pink.mp3"
+              }
+            }
+          ],
+          "id": "p18_s3",
+          "audioId": "s_u2_a67a41c8bc79"
+        },
+        {
+          "text": "yellow",
+          "trans": "黄色",
+          "box": {
+            "left": 46.894,
+            "top": 30.905,
+            "width": 8.671,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "yellow",
+              "cleanText": "yellow",
+              "box": {
+                "left": 46.894,
+                "top": 30.905,
+                "width": 8.671,
+                "height": 2.546
+              },
+              "phonetic": "/ˈjeləʊ/",
+              "trans": "黄色；黄色的",
+              "audioId": "w_u2_yellow",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "yel",
+                  "low"
+                ],
+                "formula": "黄色太阳 yellow，照得大地暖悠悠！",
+                "breakdown": "yellow 有两个音节，重音在前，结尾 ow 发 /əʊ/。",
+                "actionChallenge": "画一个太阳，说 It's yellow!",
+                "audio": "audio/mnemonics/u2_yellow.mp3"
+              }
+            }
+          ],
+          "id": "p18_s4",
+          "audioId": "s_u2_c685a2c9bab2"
+        },
+        {
+          "text": "orange",
+          "trans": "橙色",
+          "box": {
+            "left": 67.344,
+            "top": 29.858,
+            "width": 9.328,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "orange",
+              "cleanText": "orange",
+              "box": {
+                "left": 67.344,
+                "top": 29.858,
+                "width": 9.328,
+                "height": 2.546
+              },
+              "phonetic": "/ˈɒrɪndʒ/",
+              "trans": "橙色；橙色的",
+              "audioId": "w_u2_orange",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "or",
+                  "ange"
+                ],
+                "formula": "橙子橙色 orange，一个单词记两个！",
+                "breakdown": "orange 既可以表示橙子，也可以表示橙色。",
+                "actionChallenge": "想象手拿橙子，说 It's orange!",
+                "audio": "audio/mnemonics/u2_orange.mp3"
+              }
+            }
+          ],
+          "id": "p18_s5",
+          "audioId": "s_u2_1b4c9133da73"
+        },
+        {
+          "text": "green",
+          "trans": "绿色",
+          "box": {
+            "left": 12.444,
+            "top": 39.545,
+            "width": 7.443,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "green",
+              "cleanText": "green",
+              "box": {
+                "left": 12.444,
+                "top": 39.545,
+                "width": 7.443,
+                "height": 2.546
+              },
+              "phonetic": "/ɡriːn/",
+              "trans": "绿色；绿色的",
+              "audioId": "w_u2_green",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "green"
+                ],
+                "formula": "小草绿绿 green，伸伸腰迎春天！",
+                "breakdown": "green 中的 ee 发长音 /iː/，像 see 中的 ee。",
+                "actionChallenge": "指向绿色植物，说 It's green!",
+                "audio": "audio/mnemonics/u2_green.mp3"
+              }
+            }
+          ],
+          "id": "p18_s6",
+          "audioId": "s_u2_ba4788b226aa"
+        },
+        {
+          "text": "blue",
+          "trans": "蓝色",
+          "box": {
+            "left": 59.915,
+            "top": 37.043,
+            "width": 5.783,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "blue",
+              "cleanText": "blue",
+              "box": {
+                "left": 59.915,
+                "top": 37.043,
+                "width": 5.783,
+                "height": 2.546
+              },
+              "phonetic": "/bluː/",
+              "trans": "蓝色；蓝色的",
+              "audioId": "w_u2_blue",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "blue"
+                ],
+                "formula": "蓝天蓝海 blue，抬头看看天空！",
+                "breakdown": "blue 中的 ue 发 /uː/，把声音拉长读。",
+                "actionChallenge": "指向蓝色物品，说 It's blue!",
+                "audio": "audio/mnemonics/u2_blue.mp3"
+              }
+            }
+          ],
+          "id": "p18_s7",
+          "audioId": "s_u2_16477688c0e0"
+        },
+        {
+          "text": "purple",
+          "trans": "紫色",
+          "box": {
+            "left": 75.371,
+            "top": 39.853,
+            "width": 8.556,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "purple",
+              "cleanText": "purple",
+              "box": {
+                "left": 75.371,
+                "top": 39.853,
+                "width": 8.556,
+                "height": 2.546
+              },
+              "phonetic": "/ˈpɜːpl/",
+              "trans": "紫色；紫色的",
+              "audioId": "w_u2_purple",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "pur",
+                  "ple"
+                ],
+                "formula": "紫色葡萄 purple，一串挂在枝头！",
+                "breakdown": "purple 重音在第一个音节，ur 发 /ɜː/。",
+                "actionChallenge": "找到紫色物品，说 It's purple!",
+                "audio": "audio/mnemonics/u2_purple.mp3"
+              }
+            }
+          ],
+          "id": "p18_s8",
+          "audioId": "s_u2_8e0a1b0ada42"
+        },
+        {
+          "text": "brown",
+          "trans": "棕色",
+          "box": {
+            "left": 27.549,
+            "top": 44.131,
+            "width": 8.415,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "brown",
+              "cleanText": "brown",
+              "box": {
+                "left": 27.549,
+                "top": 44.131,
+                "width": 8.415,
+                "height": 2.546
+              },
+              "phonetic": "/braʊn/",
+              "trans": "棕色；棕色的",
+              "audioId": "w_u2_brown",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "brown"
+                ],
+                "formula": "棕色树干 brown，像块巧克力！",
+                "breakdown": "brown 中的 ow 发 /aʊ/，与 now 中的 ow 相同。",
+                "actionChallenge": "指向棕色物品，说 It's brown!",
+                "audio": "audio/mnemonics/u2_brown.mp3"
+              }
+            }
+          ],
+          "id": "p18_s9",
+          "audioId": "s_u2_5eb67f9f8409"
+        },
+        {
+          "text": "black",
+          "trans": "黑色",
+          "box": {
+            "left": 43.837,
+            "top": 41.539,
+            "width": 7.766,
+            "height": 2.48
+          },
+          "words": [
+            {
+              "text": "black",
+              "cleanText": "black",
+              "box": {
+                "left": 43.837,
+                "top": 41.539,
+                "width": 7.766,
+                "height": 2.48
+              },
+              "phonetic": "/blæk/",
+              "trans": "黑色；黑色的",
+              "audioId": "w_u2_black",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "black"
+                ],
+                "formula": "黑色小猫 black，悄悄躲在夜里！",
+                "breakdown": "black 中的 a 发 /æ/，ck 一起发 /k/。",
+                "actionChallenge": "指向黑色物品，说 It's black!",
+                "audio": "audio/mnemonics/u2_black.mp3"
+              }
+            }
+          ],
+          "id": "p18_s10",
+          "audioId": "s_u2_c006c7e3ab14"
+        },
+        {
+          "text": "white",
+          "trans": "白色",
+          "box": {
+            "left": 58.28,
+            "top": 45.78,
+            "width": 7.382,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "white",
+              "cleanText": "white",
+              "box": {
+                "left": 58.28,
+                "top": 45.78,
+                "width": 7.382,
+                "height": 2.546
+              },
+              "phonetic": "/waɪt/",
+              "trans": "白色；白色的",
+              "audioId": "w_u2_white",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "white"
+                ],
+                "formula": "白云白雪 white，洁白又明亮！",
+                "breakdown": "white 中 i 发 /aɪ/，末尾 e 不发音。",
+                "actionChallenge": "指向白色物品，说 It's white!",
+                "audio": "audio/mnemonics/u2_white.mp3"
+              }
+            }
+          ],
+          "id": "p18_s11",
+          "audioId": "s_u2_018fa96a4471"
+        },
+        {
+          "text": "2 Listen and sing the song.",
+          "trans": "2 听一听，唱这首歌。",
+          "box": {
+            "left": 11.244,
+            "top": 50.715,
+            "width": 43.282,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "2",
+              "cleanText": "2",
+              "box": {
+                "left": 11.244,
+                "top": 50.859,
+                "width": 1.821,
+                "height": 2.909
+              },
+              "phonetic": "/tuː/",
+              "trans": "第二项",
+              "audioId": "w_two"
+            },
+            {
+              "text": "Listen",
+              "cleanText": "Listen",
+              "box": {
+                "left": 16.215,
+                "top": 50.909,
+                "width": 9.294,
+                "height": 3.091
+              },
+              "phonetic": "/ˈlɪsn/",
+              "trans": "听",
+              "audioId": "w_listen"
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 26.135,
+                "top": 50.909,
+                "width": 6.176,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "sing",
+              "cleanText": "sing",
+              "box": {
+                "left": 32.936,
+                "top": 50.909,
+                "width": 6.526,
+                "height": 3.091
+              },
+              "phonetic": "/sɪŋ/",
+              "trans": "唱",
+              "audioId": "w_sing"
+            },
+            {
+              "text": "the",
+              "cleanText": "the",
+              "box": {
+                "left": 40.087,
+                "top": 50.909,
+                "width": 5.187,
+                "height": 3.091
+              },
+              "phonetic": "/ðə/",
+              "trans": "这；那（定冠词）",
+              "audioId": "w_the"
+            },
+            {
+              "text": "song.",
+              "cleanText": "song",
+              "box": {
+                "left": 45.9,
+                "top": 50.909,
+                "width": 7.644,
+                "height": 3.091
+              },
+              "phonetic": "/sɒŋ/",
+              "trans": "歌曲",
+              "audioId": "w_song"
+            }
+          ],
+          "id": "p18_s12",
+          "audioId": "s_u2_8e7035c8ddf1"
+        },
+        {
+          "text": "The rainbow",
+          "trans": "彩虹",
+          "box": {
+            "left": 14.986,
+            "top": 56.184,
+            "width": 41.344,
+            "height": 10.955
+          },
+          "words": [
+            {
+              "text": "The",
+              "cleanText": "The",
+              "box": {
+                "left": 14.986,
+                "top": 56.184,
+                "width": 13.662,
+                "height": 4.986
+              },
+              "phonetic": "/ðə/",
+              "trans": "这；那（定冠词）",
+              "audioId": "w_the"
+            },
+            {
+              "text": "rainbow",
+              "cleanText": "rainbow",
+              "box": {
+                "left": 17.92,
+                "top": 58.17,
+                "width": 38.41,
+                "height": 8.968
+              },
+              "phonetic": "/ˈreɪnbəʊ/",
+              "trans": "彩虹",
+              "audioId": "w_u2_rainbow",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "rain",
+                  "bow"
+                ],
+                "formula": "雨后弯弯一道桥，rainbow 彩虹挂天边！",
+                "breakdown": "rain 是雨，bow 可以表示弓，rainbow 就是彩虹。",
+                "actionChallenge": "双手画一道弧线，说 Oh, what a rainbow!",
+                "audio": "audio/mnemonics/u2_rainbow.mp3"
+              }
+            }
+          ],
+          "id": "p18_s13",
+          "audioId": "s_u2_11182b685ea5"
+        },
+        {
+          "text": "It's red.",
+          "trans": "它是红色的。",
+          "box": {
+            "left": 21.151,
+            "top": 67.827,
+            "width": 9.106,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "It's",
+              "cleanText": "It's",
+              "box": {
+                "left": 21.151,
+                "top": 67.837,
+                "width": 3.433,
+                "height": 2.471
+              },
+              "phonetic": "/ɪts/",
+              "trans": "它是（it is 的缩写）",
+              "audioId": "w_u2_its"
+            },
+            {
+              "text": "red.",
+              "cleanText": "red",
+              "box": {
+                "left": 25.281,
+                "top": 67.827,
+                "width": 4.202,
+                "height": 2.508
+              },
+              "phonetic": "/red/",
+              "trans": "红色；红色的",
+              "audioId": "w_u2_red",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "red"
+                ],
+                "formula": "红灯亮起 red，停一停再前进！",
+                "breakdown": "看到红色物品就说 red，结尾 /d/ 轻轻收住。",
+                "actionChallenge": "找到一个红色物品，说 It's red!",
+                "audio": "audio/mnemonics/u2_red.mp3"
+              }
+            }
+          ],
+          "id": "p18_s14",
+          "audioId": "s_u2_a3d89d78e833"
+        },
+        {
+          "text": "It's orange and yellow.",
+          "trans": "它是橙色和黄色的。",
+          "box": {
+            "left": 21.151,
+            "top": 70.524,
+            "width": 28.942,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "It's",
+              "cleanText": "It's",
+              "box": {
+                "left": 21.151,
+                "top": 70.535,
+                "width": 3.433,
+                "height": 2.471
+              },
+              "phonetic": "/ɪts/",
+              "trans": "它是（it is 的缩写）",
+              "audioId": "w_u2_its"
+            },
+            {
+              "text": "orange",
+              "cleanText": "orange",
+              "box": {
+                "left": 25.281,
+                "top": 70.524,
+                "width": 9.226,
+                "height": 2.508
+              },
+              "phonetic": "/ˈɒrɪndʒ/",
+              "trans": "橙色；橙色的",
+              "audioId": "w_u2_orange",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "or",
+                  "ange"
+                ],
+                "formula": "橙子橙色 orange，一个单词记两个！",
+                "breakdown": "orange 既可以表示橙子，也可以表示橙色。",
+                "actionChallenge": "想象手拿橙子，说 It's orange!",
+                "audio": "audio/mnemonics/u2_orange.mp3"
+              }
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 35.204,
+                "top": 70.535,
+                "width": 4.987,
+                "height": 2.471
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "yellow.",
+              "cleanText": "yellow",
+              "box": {
+                "left": 40.888,
+                "top": 70.524,
+                "width": 8.431,
+                "height": 2.508
+              },
+              "phonetic": "/ˈjeləʊ/",
+              "trans": "黄色；黄色的",
+              "audioId": "w_u2_yellow",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "yel",
+                  "low"
+                ],
+                "formula": "黄色太阳 yellow，照得大地暖悠悠！",
+                "breakdown": "yellow 有两个音节，重音在前，结尾 ow 发 /əʊ/。",
+                "actionChallenge": "画一个太阳，说 It's yellow!",
+                "audio": "audio/mnemonics/u2_yellow.mp3"
+              }
+            }
+          ],
+          "id": "p18_s15",
+          "audioId": "s_u2_3470069b7fc6"
+        },
+        {
+          "text": "Oh, what a rainbow!",
+          "trans": "哦，多美的彩虹呀！",
+          "box": {
+            "left": 21.151,
+            "top": 73.232,
+            "width": 25.957,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "Oh,",
+              "cleanText": "Oh",
+              "box": {
+                "left": 21.151,
+                "top": 73.232,
+                "width": 3.967,
+                "height": 2.471
+              },
+              "phonetic": "/əʊ/",
+              "trans": "哦",
+              "audioId": "w_u2_oh"
+            },
+            {
+              "text": "what",
+              "cleanText": "what",
+              "box": {
+                "left": 26.589,
+                "top": 73.232,
+                "width": 6.322,
+                "height": 2.471
+              },
+              "phonetic": "/wɒt/",
+              "trans": "什么；多么",
+              "audioId": "w_u2_what"
+            },
+            {
+              "text": "a",
+              "cleanText": "a",
+              "box": {
+                "left": 33.608,
+                "top": 73.232,
+                "width": 1.674,
+                "height": 2.471
+              },
+              "phonetic": "/ə/",
+              "trans": "一个；一条",
+              "audioId": "w_a"
+            },
+            {
+              "text": "rainbow!",
+              "cleanText": "rainbow",
+              "box": {
+                "left": 35.979,
+                "top": 73.232,
+                "width": 10.297,
+                "height": 2.471
+              },
+              "phonetic": "/ˈreɪnbəʊ/",
+              "trans": "彩虹",
+              "audioId": "w_u2_rainbow",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "rain",
+                  "bow"
+                ],
+                "formula": "雨后弯弯一道桥，rainbow 彩虹挂天边！",
+                "breakdown": "rain 是雨，bow 可以表示弓，rainbow 就是彩虹。",
+                "actionChallenge": "双手画一道弧线，说 Oh, what a rainbow!",
+                "audio": "audio/mnemonics/u2_rainbow.mp3"
+              }
+            }
+          ],
+          "id": "p18_s16",
+          "audioId": "s_u2_bf39acd224d4"
+        },
+        {
+          "text": "Oh, what a rainbow!",
+          "trans": "哦，多美的彩虹呀！",
+          "box": {
+            "left": 21.151,
+            "top": 75.929,
+            "width": 25.957,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "Oh,",
+              "cleanText": "Oh",
+              "box": {
+                "left": 21.151,
+                "top": 75.929,
+                "width": 3.967,
+                "height": 2.471
+              },
+              "phonetic": "/əʊ/",
+              "trans": "哦",
+              "audioId": "w_u2_oh"
+            },
+            {
+              "text": "what",
+              "cleanText": "what",
+              "box": {
+                "left": 26.589,
+                "top": 75.929,
+                "width": 6.322,
+                "height": 2.471
+              },
+              "phonetic": "/wɒt/",
+              "trans": "什么；多么",
+              "audioId": "w_u2_what"
+            },
+            {
+              "text": "a",
+              "cleanText": "a",
+              "box": {
+                "left": 33.608,
+                "top": 75.929,
+                "width": 1.674,
+                "height": 2.471
+              },
+              "phonetic": "/ə/",
+              "trans": "一个；一条",
+              "audioId": "w_a"
+            },
+            {
+              "text": "rainbow!",
+              "cleanText": "rainbow",
+              "box": {
+                "left": 35.979,
+                "top": 75.929,
+                "width": 10.297,
+                "height": 2.471
+              },
+              "phonetic": "/ˈreɪnbəʊ/",
+              "trans": "彩虹",
+              "audioId": "w_u2_rainbow",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "rain",
+                  "bow"
+                ],
+                "formula": "雨后弯弯一道桥，rainbow 彩虹挂天边！",
+                "breakdown": "rain 是雨，bow 可以表示弓，rainbow 就是彩虹。",
+                "actionChallenge": "双手画一道弧线，说 Oh, what a rainbow!",
+                "audio": "audio/mnemonics/u2_rainbow.mp3"
+              }
+            }
+          ],
+          "id": "p18_s17",
+          "audioId": "s_u2_bf39acd224d4"
+        },
+        {
+          "text": "It's green.",
+          "trans": "它是绿色的。",
+          "box": {
+            "left": 21.151,
+            "top": 81.311,
+            "width": 12.267,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "It's",
+              "cleanText": "It's",
+              "box": {
+                "left": 21.151,
+                "top": 81.322,
+                "width": 3.433,
+                "height": 2.471
+              },
+              "phonetic": "/ɪts/",
+              "trans": "它是（it is 的缩写）",
+              "audioId": "w_u2_its"
+            },
+            {
+              "text": "green.",
+              "cleanText": "green",
+              "box": {
+                "left": 25.281,
+                "top": 81.311,
+                "width": 7.363,
+                "height": 2.508
+              },
+              "phonetic": "/ɡriːn/",
+              "trans": "绿色；绿色的",
+              "audioId": "w_u2_green",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "green"
+                ],
+                "formula": "小草绿绿 green，伸伸腰迎春天！",
+                "breakdown": "green 中的 ee 发长音 /iː/，像 see 中的 ee。",
+                "actionChallenge": "指向绿色植物，说 It's green!",
+                "audio": "audio/mnemonics/u2_green.mp3"
+              }
+            }
+          ],
+          "id": "p18_s18",
+          "audioId": "s_u2_ad2652a94766"
+        },
+        {
+          "text": "It's blue and purple.",
+          "trans": "它是蓝色和紫色的。",
+          "box": {
+            "left": 21.151,
+            "top": 84.009,
+            "width": 25.405,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "It's",
+              "cleanText": "It's",
+              "box": {
+                "left": 21.151,
+                "top": 84.019,
+                "width": 3.433,
+                "height": 2.471
+              },
+              "phonetic": "/ɪts/",
+              "trans": "它是（it is 的缩写）",
+              "audioId": "w_u2_its"
+            },
+            {
+              "text": "blue",
+              "cleanText": "blue",
+              "box": {
+                "left": 25.281,
+                "top": 84.009,
+                "width": 5.713,
+                "height": 2.508
+              },
+              "phonetic": "/bluː/",
+              "trans": "蓝色；蓝色的",
+              "audioId": "w_u2_blue",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "blue"
+                ],
+                "formula": "蓝天蓝海 blue，抬头看看天空！",
+                "breakdown": "blue 中的 ue 发 /uː/，把声音拉长读。",
+                "actionChallenge": "指向蓝色物品，说 It's blue!",
+                "audio": "audio/mnemonics/u2_blue.mp3"
+              }
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 31.691,
+                "top": 84.019,
+                "width": 4.987,
+                "height": 2.471
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "purple.",
+              "cleanText": "purple",
+              "box": {
+                "left": 37.375,
+                "top": 84.009,
+                "width": 8.407,
+                "height": 2.508
+              },
+              "phonetic": "/ˈpɜːpl/",
+              "trans": "紫色；紫色的",
+              "audioId": "w_u2_purple",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "pur",
+                  "ple"
+                ],
+                "formula": "紫色葡萄 purple，一串挂在枝头！",
+                "breakdown": "purple 重音在第一个音节，ur 发 /ɜː/。",
+                "actionChallenge": "找到紫色物品，说 It's purple!",
+                "audio": "audio/mnemonics/u2_purple.mp3"
+              }
+            }
+          ],
+          "id": "p18_s19",
+          "audioId": "s_u2_d2d7073ea27f"
+        },
+        {
+          "text": "Oh, what a rainbow!",
+          "trans": "哦，多美的彩虹呀！",
+          "box": {
+            "left": 21.151,
+            "top": 86.716,
+            "width": 25.957,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "Oh,",
+              "cleanText": "Oh",
+              "box": {
+                "left": 21.151,
+                "top": 86.716,
+                "width": 3.967,
+                "height": 2.471
+              },
+              "phonetic": "/əʊ/",
+              "trans": "哦",
+              "audioId": "w_u2_oh"
+            },
+            {
+              "text": "what",
+              "cleanText": "what",
+              "box": {
+                "left": 26.589,
+                "top": 86.716,
+                "width": 6.322,
+                "height": 2.471
+              },
+              "phonetic": "/wɒt/",
+              "trans": "什么；多么",
+              "audioId": "w_u2_what"
+            },
+            {
+              "text": "a",
+              "cleanText": "a",
+              "box": {
+                "left": 33.608,
+                "top": 86.716,
+                "width": 1.674,
+                "height": 2.471
+              },
+              "phonetic": "/ə/",
+              "trans": "一个；一条",
+              "audioId": "w_a"
+            },
+            {
+              "text": "rainbow!",
+              "cleanText": "rainbow",
+              "box": {
+                "left": 35.979,
+                "top": 86.716,
+                "width": 10.297,
+                "height": 2.471
+              },
+              "phonetic": "/ˈreɪnbəʊ/",
+              "trans": "彩虹",
+              "audioId": "w_u2_rainbow",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "rain",
+                  "bow"
+                ],
+                "formula": "雨后弯弯一道桥，rainbow 彩虹挂天边！",
+                "breakdown": "rain 是雨，bow 可以表示弓，rainbow 就是彩虹。",
+                "actionChallenge": "双手画一道弧线，说 Oh, what a rainbow!",
+                "audio": "audio/mnemonics/u2_rainbow.mp3"
+              }
+            }
+          ],
+          "id": "p18_s20",
+          "audioId": "s_u2_bf39acd224d4"
+        },
+        {
+          "text": "Oh, what a rainbow!",
+          "trans": "哦，多美的彩虹呀！",
+          "box": {
+            "left": 21.151,
+            "top": 89.414,
+            "width": 25.957,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "Oh,",
+              "cleanText": "Oh",
+              "box": {
+                "left": 21.151,
+                "top": 89.414,
+                "width": 3.967,
+                "height": 2.471
+              },
+              "phonetic": "/əʊ/",
+              "trans": "哦",
+              "audioId": "w_u2_oh"
+            },
+            {
+              "text": "what",
+              "cleanText": "what",
+              "box": {
+                "left": 26.589,
+                "top": 89.414,
+                "width": 6.322,
+                "height": 2.471
+              },
+              "phonetic": "/wɒt/",
+              "trans": "什么；多么",
+              "audioId": "w_u2_what"
+            },
+            {
+              "text": "a",
+              "cleanText": "a",
+              "box": {
+                "left": 33.608,
+                "top": 89.414,
+                "width": 1.674,
+                "height": 2.471
+              },
+              "phonetic": "/ə/",
+              "trans": "一个；一条",
+              "audioId": "w_a"
+            },
+            {
+              "text": "rainbow!",
+              "cleanText": "rainbow",
+              "box": {
+                "left": 35.979,
+                "top": 89.414,
+                "width": 10.297,
+                "height": 2.471
+              },
+              "phonetic": "/ˈreɪnbəʊ/",
+              "trans": "彩虹",
+              "audioId": "w_u2_rainbow",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "rain",
+                  "bow"
+                ],
+                "formula": "雨后弯弯一道桥，rainbow 彩虹挂天边！",
+                "breakdown": "rain 是雨，bow 可以表示弓，rainbow 就是彩虹。",
+                "actionChallenge": "双手画一道弧线，说 Oh, what a rainbow!",
+                "audio": "audio/mnemonics/u2_rainbow.mp3"
+              }
+            }
+          ],
+          "id": "p18_s21",
+          "audioId": "s_u2_bf39acd224d4"
+        }
+      ]
+    },
+    {
+      "pageNumber": 15,
+      "pageIndex": 19,
+      "title": "Unit 2 - Ready to learn: Toby's house",
+      "image": "pages/page_19.png",
+      "sentences": [
+        {
+          "text": "3 Listen and point. What colour is Toby's house?",
+          "trans": "3 听一听，指一指。托比的房子是什么颜色的？",
+          "box": {
+            "left": 13.406,
+            "top": 7.609,
+            "width": 76.516,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "3",
+              "cleanText": "3",
+              "box": {
+                "left": 13.406,
+                "top": 7.753,
+                "width": 1.821,
+                "height": 2.909
+              },
+              "phonetic": "/θriː/",
+              "trans": "第三项",
+              "audioId": "w_three"
+            },
+            {
+              "text": "Listen",
+              "cleanText": "Listen",
+              "box": {
+                "left": 18.377,
+                "top": 7.804,
+                "width": 9.31,
+                "height": 3.091
+              },
+              "phonetic": "/ˈlɪsn/",
+              "trans": "听",
+              "audioId": "w_listen"
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 28.32,
+                "top": 7.804,
+                "width": 6.182,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "point.",
+              "cleanText": "point",
+              "box": {
+                "left": 35.134,
+                "top": 7.804,
+                "width": 8.338,
+                "height": 3.091
+              },
+              "phonetic": "/pɔɪnt/",
+              "trans": "指",
+              "audioId": "w_point"
+            },
+            {
+              "text": "What",
+              "cleanText": "What",
+              "box": {
+                "left": 45.138,
+                "top": 7.804,
+                "width": 8.856,
+                "height": 3.091
+              },
+              "phonetic": "/wɒt/",
+              "trans": "什么；多么",
+              "audioId": "w_u2_what"
+            },
+            {
+              "text": "colour",
+              "cleanText": "colour",
+              "box": {
+                "left": 54.626,
+                "top": 7.804,
+                "width": 10.079,
+                "height": 3.091
+              },
+              "phonetic": "/ˈkʌlə(r)/",
+              "trans": "颜色；给……涂色",
+              "audioId": "w_colour",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "col",
+                  "our"
+                ],
+                "formula": "看见颜色说 colour，彩笔涂色也用它！",
+                "breakdown": "colour 既可作名词表示颜色，也可作动词表示涂色。",
+                "actionChallenge": "拿起彩笔，说 My favourite colour is red!",
+                "audio": "audio/mnemonics/u2_colour.mp3"
+              }
+            },
+            {
+              "text": "is",
+              "cleanText": "is",
+              "box": {
+                "left": 65.337,
+                "top": 7.804,
+                "width": 2.451,
+                "height": 3.091
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is"
+            },
+            {
+              "text": "Toby's",
+              "cleanText": "Toby's",
+              "box": {
+                "left": 68.42,
+                "top": 7.804,
+                "width": 9.787,
+                "height": 3.091
+              },
+              "phonetic": "/ˈtəʊbiz/",
+              "trans": "托比的",
+              "audioId": "w_u2_tobys"
+            },
+            {
+              "text": "house?",
+              "cleanText": "house",
+              "box": {
+                "left": 78.839,
+                "top": 7.804,
+                "width": 9.414,
+                "height": 3.091
+              },
+              "phonetic": "/haʊs/",
+              "trans": "房子",
+              "audioId": "w_u2_house"
+            }
+          ],
+          "id": "p19_s0",
+          "audioId": "s_u2_c73121396b3a"
+        },
+        {
+          "text": "START",
+          "trans": "开始",
+          "box": {
+            "left": 9.951,
+            "top": 27.569,
+            "width": 3.969,
+            "height": 9.703
+          },
+          "words": [
+            {
+              "text": "START",
+              "cleanText": "START",
+              "box": {
+                "left": 9.951,
+                "top": 29.93,
+                "width": 3.969,
+                "height": 7.342
+              },
+              "phonetic": "/stɑːt/",
+              "trans": "开始",
+              "audioId": "w_u2_start"
+            }
+          ],
+          "id": "p19_s1",
+          "audioId": "s_u2_39f17ec6ebcf"
+        },
+        {
+          "text": "4 Listen and write.",
+          "trans": "4 听一听，在方框中打勾。",
+          "box": {
+            "left": 13.406,
+            "top": 50.715,
+            "width": 37.858,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "4",
+              "cleanText": "4",
+              "box": {
+                "left": 13.406,
+                "top": 50.859,
+                "width": 1.821,
+                "height": 2.909
+              },
+              "phonetic": "/fɔː(r)/",
+              "trans": "第四项",
+              "audioId": "w_four"
+            },
+            {
+              "text": "Listen",
+              "cleanText": "Listen",
+              "box": {
+                "left": 18.377,
+                "top": 50.909,
+                "width": 9.375,
+                "height": 3.091
+              },
+              "phonetic": "/ˈlɪsn/",
+              "trans": "听",
+              "audioId": "w_listen"
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 28.41,
+                "top": 50.909,
+                "width": 6.208,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "write.",
+              "cleanText": "write",
+              "box": {
+                "left": 35.276,
+                "top": 50.909,
+                "width": 8.241,
+                "height": 3.091
+              },
+              "phonetic": "/raɪt/",
+              "trans": "写字",
+              "audioId": "w_write",
+              "mnemonic": {
+                "type": "action",
+                "syllables": [
+                  "write"
+                ],
+                "formula": "握紧铅笔沙沙响，write 认真写名字！",
+                "breakdown": "开头的 w 不发音，rite 像笔尖在纸上流利滑过！",
+                "actionChallenge": "用食指在手心里一笔一划写字，大声说 write！",
+                "audio": "audio/mnemonics/write.mp3"
+              }
+            }
+          ],
+          "id": "p19_s2",
+          "audioId": "s_u2_85990ac401ac"
+        },
+        {
+          "text": "1",
+          "trans": "第1组",
+          "box": {
+            "left": 28.187,
+            "top": 55.051,
+            "width": 1.196,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "1",
+              "cleanText": "1",
+              "box": {
+                "left": 28.187,
+                "top": 55.051,
+                "width": 1.196,
+                "height": 2.508
+              },
+              "phonetic": "/wʌn/",
+              "trans": "第一项",
+              "audioId": "w_one"
+            }
+          ],
+          "id": "p19_s3",
+          "audioId": "s_u2_6b86b273ff34"
+        },
+        {
+          "text": "2",
+          "trans": "第2组",
+          "box": {
+            "left": 67.546,
+            "top": 55.051,
+            "width": 1.578,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "2",
+              "cleanText": "2",
+              "box": {
+                "left": 67.546,
+                "top": 55.051,
+                "width": 1.578,
+                "height": 2.508
+              },
+              "phonetic": "/tuː/",
+              "trans": "第二项",
+              "audioId": "w_two"
+            }
+          ],
+          "id": "p19_s4",
+          "audioId": "s_u2_d4735e3a265e"
+        },
+        {
+          "text": "3",
+          "trans": "第3组",
+          "box": {
+            "left": 28.187,
+            "top": 69.943,
+            "width": 1.578,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "3",
+              "cleanText": "3",
+              "box": {
+                "left": 28.187,
+                "top": 69.943,
+                "width": 1.578,
+                "height": 2.508
+              },
+              "phonetic": "/θriː/",
+              "trans": "第三项",
+              "audioId": "w_three"
+            }
+          ],
+          "id": "p19_s5",
+          "audioId": "s_u2_4e07408562be"
+        },
+        {
+          "text": "4",
+          "trans": "第4组",
+          "box": {
+            "left": 67.546,
+            "top": 69.943,
+            "width": 1.578,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "4",
+              "cleanText": "4",
+              "box": {
+                "left": 67.546,
+                "top": 69.943,
+                "width": 1.578,
+                "height": 2.508
+              },
+              "phonetic": "/fɔː(r)/",
+              "trans": "第四项",
+              "audioId": "w_four"
+            }
+          ],
+          "id": "p19_s6",
+          "audioId": "s_u2_4b227777d4dd"
+        }
+      ]
+    },
+    {
+      "pageNumber": 16,
+      "pageIndex": 20,
+      "title": "Unit 2 - Story time: A colourful necklace (Part 1)",
+      "image": "pages/page_20.png",
+      "sentences": [
+        {
+          "text": "A colourful necklace",
+          "trans": "一条彩色的项链",
+          "box": {
+            "left": 38.77,
+            "top": 2.853,
+            "width": 51.365,
+            "height": 13.364
+          },
+          "words": [
+            {
+              "text": "A",
+              "cleanText": "A",
+              "box": {
+                "left": 38.77,
+                "top": 4.65,
+                "width": 6.629,
+                "height": 7.705
+              },
+              "phonetic": "/ə/",
+              "trans": "一个；一条",
+              "audioId": "w_a"
+            },
+            {
+              "text": "colourful",
+              "cleanText": "colourful",
+              "box": {
+                "left": 46.158,
+                "top": 2.853,
+                "width": 25.572,
+                "height": 7.835
+              },
+              "phonetic": "/ˈkʌləfl/",
+              "trans": "色彩丰富的；多彩的",
+              "audioId": "w_u2_colourful",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "col",
+                  "our",
+                  "ful"
+                ],
+                "formula": "颜色丰富 colourful，项链变得真漂亮！",
+                "breakdown": "colour 表示颜色，后缀 ful 表示充满，colourful 表示多彩的。",
+                "actionChallenge": "画出三种颜色，说 A colourful necklace!",
+                "audio": "audio/mnemonics/u2_colourful.mp3"
+              }
+            },
+            {
+              "text": "necklace",
+              "cleanText": "necklace",
+              "box": {
+                "left": 59.617,
+                "top": 4.999,
+                "width": 30.518,
+                "height": 11.218
+              },
+              "phonetic": "/ˈnekləs/",
+              "trans": "项链",
+              "audioId": "w_u2_necklace",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "neck",
+                  "lace"
+                ],
+                "formula": "项链围在脖子上，necklace 送给妈妈！",
+                "breakdown": "neck 表示脖子，necklace 是戴在脖子上的项链。",
+                "actionChallenge": "在脖子前画一圈，说 necklace!",
+                "audio": "audio/mnemonics/u2_necklace.mp3"
+              }
+            }
+          ],
+          "id": "p20_s0",
+          "audioId": "s_u2_65bd86e6a99b"
+        },
+        {
+          "text": "5 Read the story.",
+          "trans": "5 读一读这个故事。",
+          "box": {
+            "left": 11.244,
+            "top": 8.923,
+            "width": 28.535,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "5",
+              "cleanText": "5",
+              "box": {
+                "left": 11.244,
+                "top": 9.067,
+                "width": 1.821,
+                "height": 2.909
+              },
+              "phonetic": "/faɪv/",
+              "trans": "第五项",
+              "audioId": "w_five"
+            },
+            {
+              "text": "Read",
+              "cleanText": "Read",
+              "box": {
+                "left": 16.215,
+                "top": 9.118,
+                "width": 8.14,
+                "height": 3.091
+              },
+              "phonetic": "/riːd/",
+              "trans": "读",
+              "audioId": "w_read"
+            },
+            {
+              "text": "the",
+              "cleanText": "the",
+              "box": {
+                "left": 25.013,
+                "top": 9.118,
+                "width": 5.219,
+                "height": 3.091
+              },
+              "phonetic": "/ðə/",
+              "trans": "这；那（定冠词）",
+              "audioId": "w_the"
+            },
+            {
+              "text": "story.",
+              "cleanText": "story",
+              "box": {
+                "left": 30.89,
+                "top": 9.118,
+                "width": 8.02,
+                "height": 3.091
+              },
+              "phonetic": "/ˈstɔːri/",
+              "trans": "故事",
+              "audioId": "w_story"
+            }
+          ],
+          "id": "p20_s1",
+          "audioId": "s_u2_a6d519a9c5c7"
+        },
+        {
+          "text": "What's for Mum?",
+          "trans": "送什么给妈妈呢？",
+          "box": {
+            "left": 28.528,
+            "top": 16.834,
+            "width": 18.375,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "What's",
+              "cleanText": "What's",
+              "box": {
+                "left": 28.528,
+                "top": 16.834,
+                "width": 7.191,
+                "height": 2.536
+              },
+              "phonetic": "/wɒts/",
+              "trans": "是什么",
+              "audioId": "w_whats"
+            },
+            {
+              "text": "for",
+              "cleanText": "for",
+              "box": {
+                "left": 36.429,
+                "top": 16.834,
+                "width": 3.021,
+                "height": 2.536
+              },
+              "phonetic": "/fɔː(r)/",
+              "trans": "给；为了",
+              "audioId": "w_u2_for"
+            },
+            {
+              "text": "Mum?",
+              "cleanText": "Mum",
+              "box": {
+                "left": 40.159,
+                "top": 16.834,
+                "width": 5.766,
+                "height": 2.536
+              },
+              "phonetic": "/mʌm/",
+              "trans": "妈妈",
+              "audioId": "w_u2_mum"
+            }
+          ],
+          "id": "p20_s2",
+          "audioId": "s_u2_dd1a13bf10dc"
+        },
+        {
+          "text": "Oh, an old necklace...",
+          "trans": "哦，一条旧项链……",
+          "box": {
+            "left": 31.622,
+            "top": 42.137,
+            "width": 24.682,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Oh,",
+              "cleanText": "Oh",
+              "box": {
+                "left": 31.622,
+                "top": 42.137,
+                "width": 3.226,
+                "height": 2.536
+              },
+              "phonetic": "/əʊ/",
+              "trans": "哦",
+              "audioId": "w_u2_oh"
+            },
+            {
+              "text": "an",
+              "cleanText": "an",
+              "box": {
+                "left": 36.139,
+                "top": 42.137,
+                "width": 2.746,
+                "height": 2.536
+              },
+              "phonetic": "/ən/",
+              "trans": "一个；一条（用于元音音素前）",
+              "audioId": "w_u2_an"
+            },
+            {
+              "text": "old",
+              "cleanText": "old",
+              "box": {
+                "left": 39.629,
+                "top": 42.137,
+                "width": 3.424,
+                "height": 2.536
+              },
+              "phonetic": "/əʊld/",
+              "trans": "旧的；年老的",
+              "audioId": "w_u2_old"
+            },
+            {
+              "text": "necklace...",
+              "cleanText": "necklace",
+              "box": {
+                "left": 43.796,
+                "top": 42.137,
+                "width": 9.479,
+                "height": 2.536
+              },
+              "phonetic": "/ˈnekləs/",
+              "trans": "项链",
+              "audioId": "w_u2_necklace",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "neck",
+                  "lace"
+                ],
+                "formula": "项链围在脖子上，necklace 送给妈妈！",
+                "breakdown": "neck 表示脖子，necklace 是戴在脖子上的项链。",
+                "actionChallenge": "在脖子前画一圈，说 necklace!",
+                "audio": "audio/mnemonics/u2_necklace.mp3"
+              }
+            }
+          ],
+          "id": "p20_s3",
+          "audioId": "s_u2_c48e989f0d77"
+        },
+        {
+          "text": "I can paint it.",
+          "trans": "我可以给它涂上颜色。",
+          "box": {
+            "left": 36.219,
+            "top": 44.7,
+            "width": 14.585,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "I",
+              "cleanText": "I",
+              "box": {
+                "left": 36.219,
+                "top": 44.713,
+                "width": 0.927,
+                "height": 2.434
+              },
+              "phonetic": "/aɪ/",
+              "trans": "我",
+              "audioId": "w_i"
+            },
+            {
+              "text": "can",
+              "cleanText": "can",
+              "box": {
+                "left": 37.89,
+                "top": 44.7,
+                "width": 3.91,
+                "height": 2.536
+              },
+              "phonetic": "/kæn/",
+              "trans": "能够",
+              "audioId": "w_can"
+            },
+            {
+              "text": "paint",
+              "cleanText": "paint",
+              "box": {
+                "left": 42.544,
+                "top": 44.7,
+                "width": 5.478,
+                "height": 2.536
+              },
+              "phonetic": "/peɪnt/",
+              "trans": "给……涂色；绘画",
+              "audioId": "w_u2_paint",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "paint"
+                ],
+                "formula": "画笔 paint 涂颜色，旧项链换新装！",
+                "breakdown": "paint 中的 ai 发 /eɪ/，与 name 中的 a 相同。",
+                "actionChallenge": "做涂色动作，说 I can paint it!",
+                "audio": "audio/mnemonics/u2_paint.mp3"
+              }
+            },
+            {
+              "text": "it.",
+              "cleanText": "it",
+              "box": {
+                "left": 48.765,
+                "top": 44.7,
+                "width": 1.404,
+                "height": 2.536
+              },
+              "phonetic": "/ɪt/",
+              "trans": "它",
+              "audioId": "w_it"
+            }
+          ],
+          "id": "p20_s4",
+          "audioId": "s_u2_59bacbdf706d"
+        },
+        {
+          "text": "Only white, red, yellow and blue...",
+          "trans": "只有白色、红色、黄色和蓝色……",
+          "box": {
+            "left": 10.306,
+            "top": 65.891,
+            "width": 19.846,
+            "height": 5.099
+          },
+          "words": [
+            {
+              "text": "Only",
+              "cleanText": "Only",
+              "box": {
+                "left": 11.223,
+                "top": 65.891,
+                "width": 5.413,
+                "height": 2.536
+              },
+              "phonetic": "/ˈəʊnli/",
+              "trans": "只有；仅仅",
+              "audioId": "w_u2_only"
+            },
+            {
+              "text": "white,",
+              "cleanText": "white",
+              "box": {
+                "left": 17.379,
+                "top": 65.891,
+                "width": 5.898,
+                "height": 2.536
+              },
+              "phonetic": "/waɪt/",
+              "trans": "白色；白色的",
+              "audioId": "w_u2_white",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "white"
+                ],
+                "formula": "白云白雪 white，洁白又明亮！",
+                "breakdown": "white 中 i 发 /aɪ/，末尾 e 不发音。",
+                "actionChallenge": "指向白色物品，说 It's white!",
+                "audio": "audio/mnemonics/u2_white.mp3"
+              }
+            },
+            {
+              "text": "red,",
+              "cleanText": "red",
+              "box": {
+                "left": 24.559,
+                "top": 65.891,
+                "width": 3.55,
+                "height": 2.536
+              },
+              "phonetic": "/red/",
+              "trans": "红色；红色的",
+              "audioId": "w_u2_red",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "red"
+                ],
+                "formula": "红灯亮起 red，停一停再前进！",
+                "breakdown": "看到红色物品就说 red，结尾 /d/ 轻轻收住。",
+                "actionChallenge": "找到一个红色物品，说 It's red!",
+                "audio": "audio/mnemonics/u2_red.mp3"
+              }
+            },
+            {
+              "text": "yellow",
+              "cleanText": "yellow",
+              "box": {
+                "left": 10.306,
+                "top": 68.453,
+                "width": 7.175,
+                "height": 2.537
+              },
+              "phonetic": "/ˈjeləʊ/",
+              "trans": "黄色；黄色的",
+              "audioId": "w_u2_yellow",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "yel",
+                  "low"
+                ],
+                "formula": "黄色太阳 yellow，照得大地暖悠悠！",
+                "breakdown": "yellow 有两个音节，重音在前，结尾 ow 发 /əʊ/。",
+                "actionChallenge": "画一个太阳，说 It's yellow!",
+                "audio": "audio/mnemonics/u2_yellow.mp3"
+              }
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 18.213,
+                "top": 68.453,
+                "width": 4.082,
+                "height": 2.536
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "blue...",
+              "cleanText": "blue",
+              "box": {
+                "left": 23.027,
+                "top": 68.453,
+                "width": 4.674,
+                "height": 2.536
+              },
+              "phonetic": "/bluː/",
+              "trans": "蓝色；蓝色的",
+              "audioId": "w_u2_blue",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "blue"
+                ],
+                "formula": "蓝天蓝海 blue，抬头看看天空！",
+                "breakdown": "blue 中的 ue 发 /uː/，把声音拉长读。",
+                "actionChallenge": "指向蓝色物品，说 It's blue!",
+                "audio": "audio/mnemonics/u2_blue.mp3"
+              }
+            }
+          ],
+          "id": "p20_s5",
+          "audioId": "s_u2_7d6571f90f5e"
+        },
+        {
+          "text": "Let me think...",
+          "trans": "让我想一想……",
+          "box": {
+            "left": 12.209,
+            "top": 71.016,
+            "width": 15.289,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Let",
+              "cleanText": "Let",
+              "box": {
+                "left": 12.209,
+                "top": 71.016,
+                "width": 3.189,
+                "height": 2.536
+              },
+              "phonetic": "/let/",
+              "trans": "让",
+              "audioId": "w_u2_let"
+            },
+            {
+              "text": "me",
+              "cleanText": "me",
+              "box": {
+                "left": 16.142,
+                "top": 71.016,
+                "width": 3.349,
+                "height": 2.536
+              },
+              "phonetic": "/miː/",
+              "trans": "我（宾格）",
+              "audioId": "w_u2_me"
+            },
+            {
+              "text": "think...",
+              "cleanText": "think",
+              "box": {
+                "left": 20.235,
+                "top": 71.016,
+                "width": 5.475,
+                "height": 2.536
+              },
+              "phonetic": "/θɪŋk/",
+              "trans": "思考；想",
+              "audioId": "w_think",
+              "mnemonic": {
+                "type": "action",
+                "syllables": [
+                  "think"
+                ],
+                "formula": "小脑袋瓜转得快，think 动脑想办法！",
+                "breakdown": "th 轻咬舌头，ink 像智慧的墨水在脑海里涌现！",
+                "actionChallenge": "用食指轻轻点点太阳穴，说 think...",
+                "audio": "audio/mnemonics/think.mp3"
+              }
+            }
+          ],
+          "id": "p20_s6",
+          "audioId": "s_u2_c1b5912e93d7"
+        },
+        {
+          "text": "Mum's birthday",
+          "trans": "妈妈的生日",
+          "box": {
+            "left": 41.829,
+            "top": 24.112,
+            "width": 7.392,
+            "height": 3.801
+          },
+          "words": [
+            {
+              "text": "Mum's",
+              "cleanText": "Mum's",
+              "box": {
+                "left": 41.829,
+                "top": 24.112,
+                "width": 5.712,
+                "height": 1.782
+              },
+              "phonetic": "/mʌmz/",
+              "trans": "妈妈的",
+              "audioId": "w_u2_mums"
+            },
+            {
+              "text": "birthday",
+              "cleanText": "birthday",
+              "box": {
+                "left": 41.997,
+                "top": 25.775,
+                "width": 7.224,
+                "height": 2.138
+              },
+              "phonetic": "/ˈbɜːθdeɪ/",
+              "trans": "生日",
+              "audioId": "w_birthday",
+              "mnemonic": {
+                "type": "story",
+                "syllables": [
+                  "birth",
+                  "day"
+                ],
+                "formula": "吹灭蜡烛许个愿，birthday 生日最香甜！",
+                "breakdown": "birth (出生) + day (日子)，来到世界的幸运日子！",
+                "actionChallenge": "双手握拳做出吹蜡烛的呼呼动作，喊 birthday！",
+                "audio": "audio/mnemonics/birthday.mp3"
+              }
+            }
+          ],
+          "id": "p20_s7",
+          "audioId": "s_u2_ea5287d62dd0"
+        }
+      ]
+    },
+    {
+      "pageNumber": 17,
+      "pageIndex": 21,
+      "title": "Unit 2 - Story time: A colourful necklace (Part 2)",
+      "image": "pages/page_21.png",
+      "sentences": [
+        {
+          "text": "Red and yellow.",
+          "trans": "红色和黄色。",
+          "box": {
+            "left": 13.112,
+            "top": 14.628,
+            "width": 17.122,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Red",
+              "cleanText": "Red",
+              "box": {
+                "left": 13.112,
+                "top": 14.628,
+                "width": 4.045,
+                "height": 2.536
+              },
+              "phonetic": "/red/",
+              "trans": "红色；红色的",
+              "audioId": "w_u2_red",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "red"
+                ],
+                "formula": "红灯亮起 red，停一停再前进！",
+                "breakdown": "看到红色物品就说 red，结尾 /d/ 轻轻收住。",
+                "actionChallenge": "找到一个红色物品，说 It's red!",
+                "audio": "audio/mnemonics/u2_red.mp3"
+              }
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 17.877,
+                "top": 14.628,
+                "width": 4.07,
+                "height": 2.536
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "yellow.",
+              "cleanText": "yellow",
+              "box": {
+                "left": 22.668,
+                "top": 14.628,
+                "width": 7.142,
+                "height": 2.536
+              },
+              "phonetic": "/ˈjeləʊ/",
+              "trans": "黄色；黄色的",
+              "audioId": "w_u2_yellow",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "yel",
+                  "low"
+                ],
+                "formula": "黄色太阳 yellow，照得大地暖悠悠！",
+                "breakdown": "yellow 有两个音节，重音在前，结尾 ow 发 /əʊ/。",
+                "actionChallenge": "画一个太阳，说 It's yellow!",
+                "audio": "audio/mnemonics/u2_yellow.mp3"
+              }
+            }
+          ],
+          "id": "p21_s0",
+          "audioId": "s_u2_80aa0d329de6"
+        },
+        {
+          "text": "It's orange.",
+          "trans": "它是橙色的。",
+          "box": {
+            "left": 32.835,
+            "top": 18.727,
+            "width": 11.879,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "It's",
+              "cleanText": "It's",
+              "box": {
+                "left": 32.835,
+                "top": 18.727,
+                "width": 3.083,
+                "height": 2.536
+              },
+              "phonetic": "/ɪts/",
+              "trans": "它是（it is 的缩写）",
+              "audioId": "w_u2_its"
+            },
+            {
+              "text": "orange.",
+              "cleanText": "orange",
+              "box": {
+                "left": 36.633,
+                "top": 18.727,
+                "width": 7.534,
+                "height": 2.536
+              },
+              "phonetic": "/ˈɒrɪndʒ/",
+              "trans": "橙色；橙色的",
+              "audioId": "w_u2_orange",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "or",
+                  "ange"
+                ],
+                "formula": "橙子橙色 orange，一个单词记两个！",
+                "breakdown": "orange 既可以表示橙子，也可以表示橙色。",
+                "actionChallenge": "想象手拿橙子，说 It's orange!",
+                "audio": "audio/mnemonics/u2_orange.mp3"
+              }
+            }
+          ],
+          "id": "p21_s1",
+          "audioId": "s_u2_ad892826a822"
+        },
+        {
+          "text": "Blue and yellow.",
+          "trans": "蓝色和黄色。",
+          "box": {
+            "left": 50.045,
+            "top": 14.59,
+            "width": 17.943,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Blue",
+              "cleanText": "Blue",
+              "box": {
+                "left": 50.045,
+                "top": 14.59,
+                "width": 4.746,
+                "height": 2.536
+              },
+              "phonetic": "/bluː/",
+              "trans": "蓝色；蓝色的",
+              "audioId": "w_u2_blue",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "blue"
+                ],
+                "formula": "蓝天蓝海 blue，抬头看看天空！",
+                "breakdown": "blue 中的 ue 发 /uː/，把声音拉长读。",
+                "actionChallenge": "指向蓝色物品，说 It's blue!",
+                "audio": "audio/mnemonics/u2_blue.mp3"
+              }
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 55.532,
+                "top": 14.59,
+                "width": 4.09,
+                "height": 2.536
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "yellow.",
+              "cleanText": "yellow",
+              "box": {
+                "left": 60.363,
+                "top": 14.59,
+                "width": 7.191,
+                "height": 2.536
+              },
+              "phonetic": "/ˈjeləʊ/",
+              "trans": "黄色；黄色的",
+              "audioId": "w_u2_yellow",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "yel",
+                  "low"
+                ],
+                "formula": "黄色太阳 yellow，照得大地暖悠悠！",
+                "breakdown": "yellow 有两个音节，重音在前，结尾 ow 发 /əʊ/。",
+                "actionChallenge": "画一个太阳，说 It's yellow!",
+                "audio": "audio/mnemonics/u2_yellow.mp3"
+              }
+            }
+          ],
+          "id": "p21_s2",
+          "audioId": "s_u2_3e612d2a72f6"
+        },
+        {
+          "text": "It's green.",
+          "trans": "它是绿色的。",
+          "box": {
+            "left": 74.492,
+            "top": 16.716,
+            "width": 10.558,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "It's",
+              "cleanText": "It's",
+              "box": {
+                "left": 74.492,
+                "top": 16.716,
+                "width": 3.126,
+                "height": 2.536
+              },
+              "phonetic": "/ɪts/",
+              "trans": "它是（it is 的缩写）",
+              "audioId": "w_u2_its"
+            },
+            {
+              "text": "green.",
+              "cleanText": "green",
+              "box": {
+                "left": 78.362,
+                "top": 16.716,
+                "width": 6.135,
+                "height": 2.536
+              },
+              "phonetic": "/ɡriːn/",
+              "trans": "绿色；绿色的",
+              "audioId": "w_u2_green",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "green"
+                ],
+                "formula": "小草绿绿 green，伸伸腰迎春天！",
+                "breakdown": "green 中的 ee 发长音 /iː/，像 see 中的 ee。",
+                "actionChallenge": "指向绿色植物，说 It's green!",
+                "audio": "audio/mnemonics/u2_green.mp3"
+              }
+            }
+          ],
+          "id": "p21_s3",
+          "audioId": "s_u2_ad2652a94766"
+        },
+        {
+          "text": "A colourful necklace!",
+          "trans": "一条彩色的项链！",
+          "box": {
+            "left": 56.136,
+            "top": 47.001,
+            "width": 23.022,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "A",
+              "cleanText": "A",
+              "box": {
+                "left": 56.136,
+                "top": 47.001,
+                "width": 1.616,
+                "height": 2.536
+              },
+              "phonetic": "/ə/",
+              "trans": "一个；一条",
+              "audioId": "w_a"
+            },
+            {
+              "text": "colourful",
+              "cleanText": "colourful",
+              "box": {
+                "left": 58.479,
+                "top": 47.001,
+                "width": 9.963,
+                "height": 2.536
+              },
+              "phonetic": "/ˈkʌləfl/",
+              "trans": "色彩丰富的；多彩的",
+              "audioId": "w_u2_colourful",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "col",
+                  "our",
+                  "ful"
+                ],
+                "formula": "颜色丰富 colourful，项链变得真漂亮！",
+                "breakdown": "colour 表示颜色，后缀 ful 表示充满，colourful 表示多彩的。",
+                "actionChallenge": "画出三种颜色，说 A colourful necklace!",
+                "audio": "audio/mnemonics/u2_colourful.mp3"
+              }
+            },
+            {
+              "text": "necklace!",
+              "cleanText": "necklace",
+              "box": {
+                "left": 69.156,
+                "top": 47.001,
+                "width": 9.426,
+                "height": 2.536
+              },
+              "phonetic": "/ˈnekləs/",
+              "trans": "项链",
+              "audioId": "w_u2_necklace",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "neck",
+                  "lace"
+                ],
+                "formula": "项链围在脖子上，necklace 送给妈妈！",
+                "breakdown": "neck 表示脖子，necklace 是戴在脖子上的项链。",
+                "actionChallenge": "在脖子前画一圈，说 necklace!",
+                "audio": "audio/mnemonics/u2_necklace.mp3"
+              }
+            }
+          ],
+          "id": "p21_s4",
+          "audioId": "s_u2_4d78a507cf0c"
+        },
+        {
+          "text": "Happy birthday, Mum!",
+          "trans": "生日快乐，妈妈！",
+          "box": {
+            "left": 8.436,
+            "top": 69.878,
+            "width": 24.702,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Happy",
+              "cleanText": "Happy",
+              "box": {
+                "left": 8.436,
+                "top": 69.878,
+                "width": 7.131,
+                "height": 2.536
+              },
+              "phonetic": "/ˈhæpi/",
+              "trans": "快乐的",
+              "audioId": "w_happy",
+              "mnemonic": {
+                "type": "sound",
+                "syllables": [
+                  "hap",
+                  "py"
+                ],
+                "formula": "拍拍小手蹦蹦跳，happy 快乐乐淘淘！",
+                "breakdown": "hap 像欢呼声，py 像蹦跳的双脚！",
+                "actionChallenge": "原地快乐地小跳一下，大声喊 happy！",
+                "audio": "audio/mnemonics/happy.mp3"
+              }
+            },
+            {
+              "text": "birthday,",
+              "cleanText": "birthday",
+              "box": {
+                "left": 16.279,
+                "top": 69.878,
+                "width": 9.29,
+                "height": 2.536
+              },
+              "phonetic": "/ˈbɜːθdeɪ/",
+              "trans": "生日",
+              "audioId": "w_birthday",
+              "mnemonic": {
+                "type": "story",
+                "syllables": [
+                  "birth",
+                  "day"
+                ],
+                "formula": "吹灭蜡烛许个愿，birthday 生日最香甜！",
+                "breakdown": "birth (出生) + day (日子)，来到世界的幸运日子！",
+                "actionChallenge": "双手握拳做出吹蜡烛的呼呼动作，喊 birthday！",
+                "audio": "audio/mnemonics/birthday.mp3"
+              }
+            },
+            {
+              "text": "Mum!",
+              "cleanText": "Mum",
+              "box": {
+                "left": 26.811,
+                "top": 69.878,
+                "width": 5.766,
+                "height": 2.536
+              },
+              "phonetic": "/mʌm/",
+              "trans": "妈妈",
+              "audioId": "w_u2_mum"
+            }
+          ],
+          "id": "p21_s5",
+          "audioId": "s_u2_5d2b7a7e616b"
+        },
+        {
+          "text": "Thank you, my dear!",
+          "trans": "谢谢你，我的宝贝！",
+          "box": {
+            "left": 38.598,
+            "top": 71.83,
+            "width": 22.731,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Thank",
+              "cleanText": "Thank",
+              "box": {
+                "left": 38.598,
+                "top": 71.83,
+                "width": 6.945,
+                "height": 2.536
+              },
+              "phonetic": "/θæŋk/",
+              "trans": "谢谢；感谢",
+              "audioId": "w_u2_thank"
+            },
+            {
+              "text": "you,",
+              "cleanText": "you",
+              "box": {
+                "left": 46.269,
+                "top": 71.83,
+                "width": 4.059,
+                "height": 2.536
+              },
+              "phonetic": "/juː/",
+              "trans": "你",
+              "audioId": "w_you"
+            },
+            {
+              "text": "my",
+              "cleanText": "my",
+              "box": {
+                "left": 51.575,
+                "top": 71.83,
+                "width": 3.544,
+                "height": 2.536
+              },
+              "phonetic": "/maɪ/",
+              "trans": "我的",
+              "audioId": "w_my"
+            },
+            {
+              "text": "dear!",
+              "cleanText": "dear",
+              "box": {
+                "left": 55.846,
+                "top": 71.83,
+                "width": 4.851,
+                "height": 2.536
+              },
+              "phonetic": "/dɪə(r)/",
+              "trans": "亲爱的；宝贝",
+              "audioId": "w_u2_dear"
+            }
+          ],
+          "id": "p21_s6",
+          "audioId": "s_u2_bc8f23e0260f"
+        }
+      ]
+    },
+    {
+      "pageNumber": 18,
+      "pageIndex": 22,
+      "title": "Unit 2 - Practice: Mix colours & Colour the necklace",
+      "image": "pages/page_22.png",
+      "sentences": [
+        {
+          "text": "6 Colour and say. How does Nana make the colours?",
+          "trans": "6 涂一涂，说一说。娜娜是怎样调出这些颜色的？",
+          "box": {
+            "left": 11.244,
+            "top": 5.657,
+            "width": 71.041,
+            "height": 6.175
+          },
+          "words": [
+            {
+              "text": "6",
+              "cleanText": "6",
+              "box": {
+                "left": 11.244,
+                "top": 5.801,
+                "width": 1.821,
+                "height": 2.909
+              },
+              "phonetic": "/sɪks/",
+              "trans": "第六项",
+              "audioId": "w_six"
+            },
+            {
+              "text": "Colour",
+              "cleanText": "Colour",
+              "box": {
+                "left": 16.215,
+                "top": 5.851,
+                "width": 10.584,
+                "height": 3.091
+              },
+              "phonetic": "/ˈkʌlə(r)/",
+              "trans": "颜色；给……涂色",
+              "audioId": "w_colour",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "col",
+                  "our"
+                ],
+                "formula": "看见颜色说 colour，彩笔涂色也用它！",
+                "breakdown": "colour 既可作名词表示颜色，也可作动词表示涂色。",
+                "actionChallenge": "拿起彩笔，说 My favourite colour is red!",
+                "audio": "audio/mnemonics/u2_colour.mp3"
+              }
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 27.457,
+                "top": 5.851,
+                "width": 6.208,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "say.",
+              "cleanText": "say",
+              "box": {
+                "left": 34.323,
+                "top": 5.851,
+                "width": 5.41,
+                "height": 3.091
+              },
+              "phonetic": "/seɪ/",
+              "trans": "说出",
+              "audioId": "w_say"
+            },
+            {
+              "text": "How",
+              "cleanText": "How",
+              "box": {
+                "left": 41.261,
+                "top": 5.851,
+                "width": 7.427,
+                "height": 3.091
+              },
+              "phonetic": "/haʊ/",
+              "trans": "怎样",
+              "audioId": "w_how"
+            },
+            {
+              "text": "does",
+              "cleanText": "does",
+              "box": {
+                "left": 49.346,
+                "top": 5.851,
+                "width": 7.498,
+                "height": 3.091
+              },
+              "phonetic": "/dʌz/",
+              "trans": "助动词，用于第三人称单数问句",
+              "audioId": "w_u2_does"
+            },
+            {
+              "text": "Nana",
+              "cleanText": "Nana",
+              "box": {
+                "left": 57.502,
+                "top": 5.851,
+                "width": 8.762,
+                "height": 3.091
+              },
+              "phonetic": "/ˈnɑːnə/",
+              "trans": "娜娜",
+              "audioId": "w_nana"
+            },
+            {
+              "text": "make",
+              "cleanText": "make",
+              "box": {
+                "left": 66.922,
+                "top": 5.851,
+                "width": 8.827,
+                "height": 3.091
+              },
+              "phonetic": "/meɪk/",
+              "trans": "制作",
+              "audioId": "w_make"
+            },
+            {
+              "text": "the",
+              "cleanText": "the",
+              "box": {
+                "left": 76.408,
+                "top": 5.851,
+                "width": 5.219,
+                "height": 3.091
+              },
+              "phonetic": "/ðə/",
+              "trans": "这；那（定冠词）",
+              "audioId": "w_the"
+            },
+            {
+              "text": "colours?",
+              "cleanText": "colours",
+              "box": {
+                "left": 16.215,
+                "top": 8.74,
+                "width": 11.703,
+                "height": 3.091
+              },
+              "phonetic": "/ˈkʌləz/",
+              "trans": "颜色（复数）",
+              "audioId": "w_u2_colours"
+            }
+          ],
+          "id": "p22_s0",
+          "audioId": "s_u2_13db1df2a6b6"
+        },
+        {
+          "text": "Red and yellow is orange.",
+          "trans": "红色和黄色混合成橙色。",
+          "box": {
+            "left": 42.694,
+            "top": 44.129,
+            "width": 27.976,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Red",
+              "cleanText": "Red",
+              "box": {
+                "left": 42.694,
+                "top": 44.129,
+                "width": 4.056,
+                "height": 2.536
+              },
+              "phonetic": "/red/",
+              "trans": "红色；红色的",
+              "audioId": "w_u2_red",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "red"
+                ],
+                "formula": "红灯亮起 red，停一停再前进！",
+                "breakdown": "看到红色物品就说 red，结尾 /d/ 轻轻收住。",
+                "actionChallenge": "找到一个红色物品，说 It's red!",
+                "audio": "audio/mnemonics/u2_red.mp3"
+              }
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 47.482,
+                "top": 44.129,
+                "width": 4.079,
+                "height": 2.536
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "yellow",
+              "cleanText": "yellow",
+              "box": {
+                "left": 52.294,
+                "top": 44.129,
+                "width": 7.161,
+                "height": 2.536
+              },
+              "phonetic": "/ˈjeləʊ/",
+              "trans": "黄色；黄色的",
+              "audioId": "w_u2_yellow",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "yel",
+                  "low"
+                ],
+                "formula": "黄色太阳 yellow，照得大地暖悠悠！",
+                "breakdown": "yellow 有两个音节，重音在前，结尾 ow 发 /əʊ/。",
+                "actionChallenge": "画一个太阳，说 It's yellow!",
+                "audio": "audio/mnemonics/u2_yellow.mp3"
+              }
+            },
+            {
+              "text": "is",
+              "cleanText": "is",
+              "box": {
+                "left": 60.187,
+                "top": 44.129,
+                "width": 1.622,
+                "height": 2.536
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is"
+            },
+            {
+              "text": "orange.",
+              "cleanText": "orange",
+              "box": {
+                "left": 62.541,
+                "top": 44.129,
+                "width": 7.574,
+                "height": 2.536
+              },
+              "phonetic": "/ˈɒrɪndʒ/",
+              "trans": "橙色；橙色的",
+              "audioId": "w_u2_orange",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "or",
+                  "ange"
+                ],
+                "formula": "橙子橙色 orange，一个单词记两个！",
+                "breakdown": "orange 既可以表示橙子，也可以表示橙色。",
+                "actionChallenge": "想象手拿橙子，说 It's orange!",
+                "audio": "audio/mnemonics/u2_orange.mp3"
+              }
+            }
+          ],
+          "id": "p22_s1",
+          "audioId": "s_u2_9dc4f97b909a"
+        },
+        {
+          "text": "7 Colour the necklace. Then point and say.",
+          "trans": "7 给项链涂上颜色，然后指一指，说一说。",
+          "box": {
+            "left": 11.244,
+            "top": 54.579,
+            "width": 68.256,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "7",
+              "cleanText": "7",
+              "box": {
+                "left": 11.244,
+                "top": 54.723,
+                "width": 1.821,
+                "height": 2.909
+              },
+              "phonetic": "/ˈsevn/",
+              "trans": "第七项",
+              "audioId": "w_seven"
+            },
+            {
+              "text": "Colour",
+              "cleanText": "Colour",
+              "box": {
+                "left": 16.215,
+                "top": 54.774,
+                "width": 10.552,
+                "height": 3.091
+              },
+              "phonetic": "/ˈkʌlə(r)/",
+              "trans": "颜色；给……涂色",
+              "audioId": "w_colour",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "col",
+                  "our"
+                ],
+                "formula": "看见颜色说 colour，彩笔涂色也用它！",
+                "breakdown": "colour 既可作名词表示颜色，也可作动词表示涂色。",
+                "actionChallenge": "拿起彩笔，说 My favourite colour is red!",
+                "audio": "audio/mnemonics/u2_colour.mp3"
+              }
+            },
+            {
+              "text": "the",
+              "cleanText": "the",
+              "box": {
+                "left": 27.412,
+                "top": 54.774,
+                "width": 5.206,
+                "height": 3.091
+              },
+              "phonetic": "/ðə/",
+              "trans": "这；那（定冠词）",
+              "audioId": "w_the"
+            },
+            {
+              "text": "necklace.",
+              "cleanText": "necklace",
+              "box": {
+                "left": 33.263,
+                "top": 54.774,
+                "width": 14.137,
+                "height": 3.091
+              },
+              "phonetic": "/ˈnekləs/",
+              "trans": "项链",
+              "audioId": "w_u2_necklace",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "neck",
+                  "lace"
+                ],
+                "formula": "项链围在脖子上，necklace 送给妈妈！",
+                "breakdown": "neck 表示脖子，necklace 是戴在脖子上的项链。",
+                "actionChallenge": "在脖子前画一圈，说 necklace!",
+                "audio": "audio/mnemonics/u2_necklace.mp3"
+              }
+            },
+            {
+              "text": "Then",
+              "cleanText": "Then",
+              "box": {
+                "left": 49.038,
+                "top": 54.774,
+                "width": 7.709,
+                "height": 3.091
+              },
+              "phonetic": "/ðen/",
+              "trans": "然后",
+              "audioId": "w_then"
+            },
+            {
+              "text": "point",
+              "cleanText": "point",
+              "box": {
+                "left": 57.392,
+                "top": 54.774,
+                "width": 8.364,
+                "height": 3.091
+              },
+              "phonetic": "/pɔɪnt/",
+              "trans": "指",
+              "audioId": "w_point"
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 66.4,
+                "top": 54.774,
+                "width": 6.195,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "say.",
+              "cleanText": "say",
+              "box": {
+                "left": 73.241,
+                "top": 54.774,
+                "width": 5.398,
+                "height": 3.091
+              },
+              "phonetic": "/seɪ/",
+              "trans": "说出",
+              "audioId": "w_say"
+            }
+          ],
+          "id": "p22_s2",
+          "audioId": "s_u2_f2481d97a75b"
+        },
+        {
+          "text": "It's...",
+          "trans": "它是……",
+          "box": {
+            "left": 72.755,
+            "top": 66.833,
+            "width": 4.845,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "It's...",
+              "cleanText": "It's",
+              "box": {
+                "left": 72.755,
+                "top": 66.833,
+                "width": 3.126,
+                "height": 2.536
+              },
+              "phonetic": "/ɪts/",
+              "trans": "它是（it is 的缩写）",
+              "audioId": "w_u2_its"
+            }
+          ],
+          "id": "p22_s3",
+          "audioId": "s_u2_6c7360705273"
+        }
+      ]
+    },
+    {
+      "pageNumber": 19,
+      "pageIndex": 23,
+      "title": "Unit 2 - Language in use: The butterfly song",
+      "image": "pages/page_23.png",
+      "sentences": [
+        {
+          "text": "8 Listen and point. Then sing the song.",
+          "trans": "8 听一听，指一指，然后唱这首歌。",
+          "box": {
+            "left": 13.447,
+            "top": 10.214,
+            "width": 61.761,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "8",
+              "cleanText": "8",
+              "box": {
+                "left": 13.447,
+                "top": 10.358,
+                "width": 1.821,
+                "height": 2.909
+              },
+              "phonetic": "/eɪt/",
+              "trans": "第八项",
+              "audioId": "w_eight"
+            },
+            {
+              "text": "Listen",
+              "cleanText": "Listen",
+              "box": {
+                "left": 18.377,
+                "top": 10.408,
+                "width": 9.326,
+                "height": 3.091
+              },
+              "phonetic": "/ˈlɪsn/",
+              "trans": "听",
+              "audioId": "w_listen"
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 28.342,
+                "top": 10.408,
+                "width": 6.188,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "point.",
+              "cleanText": "point",
+              "box": {
+                "left": 35.169,
+                "top": 10.408,
+                "width": 8.351,
+                "height": 3.091
+              },
+              "phonetic": "/pɔɪnt/",
+              "trans": "指",
+              "audioId": "w_point"
+            },
+            {
+              "text": "Then",
+              "cleanText": "Then",
+              "box": {
+                "left": 45.196,
+                "top": 10.408,
+                "width": 7.699,
+                "height": 3.091
+              },
+              "phonetic": "/ðen/",
+              "trans": "然后",
+              "audioId": "w_then"
+            },
+            {
+              "text": "sing",
+              "cleanText": "sing",
+              "box": {
+                "left": 53.534,
+                "top": 10.408,
+                "width": 6.545,
+                "height": 3.091
+              },
+              "phonetic": "/sɪŋ/",
+              "trans": "唱",
+              "audioId": "w_sing"
+            },
+            {
+              "text": "the",
+              "cleanText": "the",
+              "box": {
+                "left": 60.717,
+                "top": 10.408,
+                "width": 5.2,
+                "height": 3.091
+              },
+              "phonetic": "/ðə/",
+              "trans": "这；那（定冠词）",
+              "audioId": "w_the"
+            },
+            {
+              "text": "song.",
+              "cleanText": "song",
+              "box": {
+                "left": 66.556,
+                "top": 10.408,
+                "width": 7.663,
+                "height": 3.091
+              },
+              "phonetic": "/sɒŋ/",
+              "trans": "歌曲",
+              "audioId": "w_song"
+            }
+          ],
+          "id": "p23_s0",
+          "audioId": "s_u2_dac6a9776ba9"
+        },
+        {
+          "text": "Look at the butterfly.",
+          "trans": "看看这只蝴蝶。",
+          "box": {
+            "left": 15.344,
+            "top": 14.638,
+            "width": 22.988,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Look",
+              "cleanText": "Look",
+              "box": {
+                "left": 15.344,
+                "top": 14.638,
+                "width": 5.051,
+                "height": 2.536
+              },
+              "phonetic": "/lʊk/",
+              "trans": "看",
+              "audioId": "w_look"
+            },
+            {
+              "text": "at",
+              "cleanText": "at",
+              "box": {
+                "left": 21.12,
+                "top": 14.638,
+                "width": 2.148,
+                "height": 2.536
+              },
+              "phonetic": "/æt/",
+              "trans": "在；朝；看（look at）",
+              "audioId": "w_u2_at"
+            },
+            {
+              "text": "the",
+              "cleanText": "the",
+              "box": {
+                "left": 23.991,
+                "top": 14.638,
+                "width": 3.378,
+                "height": 2.536
+              },
+              "phonetic": "/ðə/",
+              "trans": "这；那（定冠词）",
+              "audioId": "w_the"
+            },
+            {
+              "text": "butterfly.",
+              "cleanText": "butterfly",
+              "box": {
+                "left": 28.093,
+                "top": 14.638,
+                "width": 9.701,
+                "height": 2.536
+              },
+              "phonetic": "/ˈbʌtəflaɪ/",
+              "trans": "蝴蝶",
+              "audioId": "w_u2_butterfly",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "but",
+                  "ter",
+                  "fly"
+                ],
+                "formula": "蝴蝶 butterfly，翅膀轻轻飞！",
+                "breakdown": "butterfly 有三个音节，重音在第一个音节。",
+                "actionChallenge": "双手模仿翅膀，说 Look at the butterfly!",
+                "audio": "audio/mnemonics/u2_butterfly.mp3"
+              }
+            }
+          ],
+          "id": "p23_s1",
+          "audioId": "s_u2_af1115060181"
+        },
+        {
+          "text": "The lovely butterfly.",
+          "trans": "这只可爱的蝴蝶。",
+          "box": {
+            "left": 39.769,
+            "top": 28.966,
+            "width": 22.497,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "The",
+              "cleanText": "The",
+              "box": {
+                "left": 39.769,
+                "top": 28.966,
+                "width": 4.154,
+                "height": 2.536
+              },
+              "phonetic": "/ðə/",
+              "trans": "这；那（定冠词）",
+              "audioId": "w_the"
+            },
+            {
+              "text": "lovely",
+              "cleanText": "lovely",
+              "box": {
+                "left": 44.664,
+                "top": 28.966,
+                "width": 6.528,
+                "height": 2.536
+              },
+              "phonetic": "/ˈlʌvli/",
+              "trans": "可爱的",
+              "audioId": "w_u2_lovely"
+            },
+            {
+              "text": "butterfly.",
+              "cleanText": "butterfly",
+              "box": {
+                "left": 51.936,
+                "top": 28.966,
+                "width": 9.781,
+                "height": 2.536
+              },
+              "phonetic": "/ˈbʌtəflaɪ/",
+              "trans": "蝴蝶",
+              "audioId": "w_u2_butterfly",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "but",
+                  "ter",
+                  "fly"
+                ],
+                "formula": "蝴蝶 butterfly，翅膀轻轻飞！",
+                "breakdown": "butterfly 有三个音节，重音在第一个音节。",
+                "actionChallenge": "双手模仿翅膀，说 Look at the butterfly!",
+                "audio": "audio/mnemonics/u2_butterfly.mp3"
+              }
+            }
+          ],
+          "id": "p23_s2",
+          "audioId": "s_u2_9d6da5609ad3"
+        },
+        {
+          "text": "Hello, hello, hello.",
+          "trans": "你好，你好，你好。",
+          "box": {
+            "left": 72.294,
+            "top": 30.058,
+            "width": 19.163,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Hello,",
+              "cleanText": "Hello",
+              "box": {
+                "left": 72.294,
+                "top": 30.058,
+                "width": 5.673,
+                "height": 2.536
+              },
+              "phonetic": "/həˈləʊ/",
+              "trans": "你好",
+              "audioId": "w_hello",
+              "mnemonic": {
+                "type": "sound",
+                "syllables": [
+                  "hel",
+                  "lo"
+                ],
+                "formula": "挥起小手招招风，热情大喊一声 hello！",
+                "breakdown": "h 像竖起的小木梯，ello 像大家热情招手！",
+                "actionChallenge": "热情向大家用力挥手，大声说 hello！",
+                "audio": "audio/mnemonics/hello.mp3"
+              }
+            },
+            {
+              "text": "hello,",
+              "cleanText": "hello",
+              "box": {
+                "left": 79.18,
+                "top": 30.058,
+                "width": 5.279,
+                "height": 2.536
+              },
+              "phonetic": "/həˈləʊ/",
+              "trans": "你好",
+              "audioId": "w_hello",
+              "mnemonic": {
+                "type": "sound",
+                "syllables": [
+                  "hel",
+                  "lo"
+                ],
+                "formula": "挥起小手招招风，热情大喊一声 hello！",
+                "breakdown": "h 像竖起的小木梯，ello 像大家热情招手！",
+                "actionChallenge": "热情向大家用力挥手，大声说 hello！",
+                "audio": "audio/mnemonics/hello.mp3"
+              }
+            },
+            {
+              "text": "hello.",
+              "cleanText": "hello",
+              "box": {
+                "left": 85.672,
+                "top": 30.058,
+                "width": 5.279,
+                "height": 2.536
+              },
+              "phonetic": "/həˈləʊ/",
+              "trans": "你好",
+              "audioId": "w_hello",
+              "mnemonic": {
+                "type": "sound",
+                "syllables": [
+                  "hel",
+                  "lo"
+                ],
+                "formula": "挥起小手招招风，热情大喊一声 hello！",
+                "breakdown": "h 像竖起的小木梯，ello 像大家热情招手！",
+                "actionChallenge": "热情向大家用力挥手，大声说 hello！",
+                "audio": "audio/mnemonics/hello.mp3"
+              }
+            }
+          ],
+          "id": "p23_s3",
+          "audioId": "s_u2_19d9776d328f"
+        },
+        {
+          "text": "green",
+          "trans": "绿色",
+          "box": {
+            "left": 25.814,
+            "top": 34.775,
+            "width": 6.38,
+            "height": 2.182
+          },
+          "words": [
+            {
+              "text": "green",
+              "cleanText": "green",
+              "box": {
+                "left": 25.814,
+                "top": 34.775,
+                "width": 6.38,
+                "height": 2.182
+              },
+              "phonetic": "/ɡriːn/",
+              "trans": "绿色；绿色的",
+              "audioId": "w_u2_green",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "green"
+                ],
+                "formula": "小草绿绿 green，伸伸腰迎春天！",
+                "breakdown": "green 中的 ee 发长音 /iː/，像 see 中的 ee。",
+                "actionChallenge": "指向绿色植物，说 It's green!",
+                "audio": "audio/mnemonics/u2_green.mp3"
+              }
+            }
+          ],
+          "id": "p23_s4",
+          "audioId": "s_u2_ba4788b226aa"
+        },
+        {
+          "text": "red",
+          "trans": "红色",
+          "box": {
+            "left": 18.52,
+            "top": 45.223,
+            "width": 3.657,
+            "height": 2.182
+          },
+          "words": [
+            {
+              "text": "red",
+              "cleanText": "red",
+              "box": {
+                "left": 18.52,
+                "top": 45.223,
+                "width": 3.657,
+                "height": 2.182
+              },
+              "phonetic": "/red/",
+              "trans": "红色；红色的",
+              "audioId": "w_u2_red",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "red"
+                ],
+                "formula": "红灯亮起 red，停一停再前进！",
+                "breakdown": "看到红色物品就说 red，结尾 /d/ 轻轻收住。",
+                "actionChallenge": "找到一个红色物品，说 It's red!",
+                "audio": "audio/mnemonics/u2_red.mp3"
+              }
+            }
+          ],
+          "id": "p23_s5",
+          "audioId": "s_u2_b1f51a511f1d"
+        },
+        {
+          "text": "pink",
+          "trans": "粉色",
+          "box": {
+            "left": 49.74,
+            "top": 35.761,
+            "width": 4.851,
+            "height": 2.182
+          },
+          "words": [
+            {
+              "text": "pink",
+              "cleanText": "pink",
+              "box": {
+                "left": 49.74,
+                "top": 35.761,
+                "width": 4.851,
+                "height": 2.182
+              },
+              "phonetic": "/pɪŋk/",
+              "trans": "粉色；粉色的",
+              "audioId": "w_u2_pink",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "pink"
+                ],
+                "formula": "粉色花儿 pink，轻轻闻一闻！",
+                "breakdown": "pink 中的 i 发 /ɪ/，nk 发 /ŋk/。",
+                "actionChallenge": "指向粉色物品，说 It's pink!",
+                "audio": "audio/mnemonics/u2_pink.mp3"
+              }
+            }
+          ],
+          "id": "p23_s6",
+          "audioId": "s_u2_a67a41c8bc79"
+        },
+        {
+          "text": "blue",
+          "trans": "蓝色",
+          "box": {
+            "left": 57.405,
+            "top": 39.7,
+            "width": 4.956,
+            "height": 2.182
+          },
+          "words": [
+            {
+              "text": "blue",
+              "cleanText": "blue",
+              "box": {
+                "left": 57.405,
+                "top": 39.7,
+                "width": 4.956,
+                "height": 2.182
+              },
+              "phonetic": "/bluː/",
+              "trans": "蓝色；蓝色的",
+              "audioId": "w_u2_blue",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "blue"
+                ],
+                "formula": "蓝天蓝海 blue，抬头看看天空！",
+                "breakdown": "blue 中的 ue 发 /uː/，把声音拉长读。",
+                "actionChallenge": "指向蓝色物品，说 It's blue!",
+                "audio": "audio/mnemonics/u2_blue.mp3"
+              }
+            }
+          ],
+          "id": "p23_s7",
+          "audioId": "s_u2_16477688c0e0"
+        },
+        {
+          "text": "brown",
+          "trans": "棕色",
+          "box": {
+            "left": 71.412,
+            "top": 33.564,
+            "width": 7.213,
+            "height": 2.182
+          },
+          "words": [
+            {
+              "text": "brown",
+              "cleanText": "brown",
+              "box": {
+                "left": 71.412,
+                "top": 33.564,
+                "width": 7.213,
+                "height": 2.182
+              },
+              "phonetic": "/braʊn/",
+              "trans": "棕色；棕色的",
+              "audioId": "w_u2_brown",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "brown"
+                ],
+                "formula": "棕色树干 brown，像块巧克力！",
+                "breakdown": "brown 中的 ow 发 /aʊ/，与 now 中的 ow 相同。",
+                "actionChallenge": "指向棕色物品，说 It's brown!",
+                "audio": "audio/mnemonics/u2_brown.mp3"
+              }
+            }
+          ],
+          "id": "p23_s8",
+          "audioId": "s_u2_5eb67f9f8409"
+        },
+        {
+          "text": "yellow",
+          "trans": "黄色",
+          "box": {
+            "left": 86.014,
+            "top": 44.138,
+            "width": 7.432,
+            "height": 2.182
+          },
+          "words": [
+            {
+              "text": "yellow",
+              "cleanText": "yellow",
+              "box": {
+                "left": 86.014,
+                "top": 44.138,
+                "width": 7.432,
+                "height": 2.182
+              },
+              "phonetic": "/ˈjeləʊ/",
+              "trans": "黄色；黄色的",
+              "audioId": "w_u2_yellow",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "yel",
+                  "low"
+                ],
+                "formula": "黄色太阳 yellow，照得大地暖悠悠！",
+                "breakdown": "yellow 有两个音节，重音在前，结尾 ow 发 /əʊ/。",
+                "actionChallenge": "画一个太阳，说 It's yellow!",
+                "audio": "audio/mnemonics/u2_yellow.mp3"
+              }
+            }
+          ],
+          "id": "p23_s9",
+          "audioId": "s_u2_c685a2c9bab2"
+        },
+        {
+          "text": "Bye-bye, bye-bye, bye-bye.",
+          "trans": "再见，再见，再见。",
+          "box": {
+            "left": 53.241,
+            "top": 51.785,
+            "width": 20.49,
+            "height": 5.099
+          },
+          "words": [
+            {
+              "text": "Bye-bye,",
+              "cleanText": "Bye-bye",
+              "box": {
+                "left": 53.241,
+                "top": 51.785,
+                "width": 8.988,
+                "height": 2.536
+              },
+              "phonetic": "/ˌbaɪ ˈbaɪ/",
+              "trans": "再见",
+              "audioId": "w_u2_bye_bye"
+            },
+            {
+              "text": "bye-bye,",
+              "cleanText": "bye-bye",
+              "box": {
+                "left": 63.511,
+                "top": 51.785,
+                "width": 8.938,
+                "height": 2.536
+              },
+              "phonetic": "/ˌbaɪ ˈbaɪ/",
+              "trans": "再见",
+              "audioId": "w_u2_bye_bye"
+            },
+            {
+              "text": "bye-bye.",
+              "cleanText": "bye-bye",
+              "box": {
+                "left": 58.284,
+                "top": 54.348,
+                "width": 8.938,
+                "height": 2.536
+              },
+              "phonetic": "/ˌbaɪ ˈbaɪ/",
+              "trans": "再见",
+              "audioId": "w_u2_bye_bye"
+            }
+          ],
+          "id": "p23_s10",
+          "audioId": "s_u2_8a25a9bab66f"
+        },
+        {
+          "text": "Oh, little butterfly.",
+          "trans": "哦，小蝴蝶。",
+          "box": {
+            "left": 19.735,
+            "top": 67.477,
+            "width": 20.47,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Oh,",
+              "cleanText": "Oh",
+              "box": {
+                "left": 19.735,
+                "top": 67.477,
+                "width": 3.22,
+                "height": 2.536
+              },
+              "phonetic": "/əʊ/",
+              "trans": "哦",
+              "audioId": "w_u2_oh"
+            },
+            {
+              "text": "little",
+              "cleanText": "little",
+              "box": {
+                "left": 24.219,
+                "top": 67.477,
+                "width": 5.0,
+                "height": 2.536
+              },
+              "phonetic": "/ˈlɪtl/",
+              "trans": "小的",
+              "audioId": "w_u2_little"
+            },
+            {
+              "text": "butterfly.",
+              "cleanText": "butterfly",
+              "box": {
+                "left": 29.946,
+                "top": 67.477,
+                "width": 9.719,
+                "height": 2.536
+              },
+              "phonetic": "/ˈbʌtəflaɪ/",
+              "trans": "蝴蝶",
+              "audioId": "w_u2_butterfly",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "but",
+                  "ter",
+                  "fly"
+                ],
+                "formula": "蝴蝶 butterfly，翅膀轻轻飞！",
+                "breakdown": "butterfly 有三个音节，重音在第一个音节。",
+                "actionChallenge": "双手模仿翅膀，说 Look at the butterfly!",
+                "audio": "audio/mnemonics/u2_butterfly.mp3"
+              }
+            }
+          ],
+          "id": "p23_s11",
+          "audioId": "s_u2_7cfa4678c035"
+        },
+        {
+          "text": "My little butterfly.",
+          "trans": "我的小蝴蝶。",
+          "box": {
+            "left": 52.473,
+            "top": 67.477,
+            "width": 20.323,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "My",
+              "cleanText": "My",
+              "box": {
+                "left": 52.473,
+                "top": 67.477,
+                "width": 3.619,
+                "height": 2.536
+              },
+              "phonetic": "/maɪ/",
+              "trans": "我的",
+              "audioId": "w_my"
+            },
+            {
+              "text": "little",
+              "cleanText": "little",
+              "box": {
+                "left": 56.816,
+                "top": 67.477,
+                "width": 4.998,
+                "height": 2.536
+              },
+              "phonetic": "/ˈlɪtl/",
+              "trans": "小的",
+              "audioId": "w_u2_little"
+            },
+            {
+              "text": "butterfly.",
+              "cleanText": "butterfly",
+              "box": {
+                "left": 62.541,
+                "top": 67.477,
+                "width": 9.715,
+                "height": 2.536
+              },
+              "phonetic": "/ˈbʌtəflaɪ/",
+              "trans": "蝴蝶",
+              "audioId": "w_u2_butterfly",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "but",
+                  "ter",
+                  "fly"
+                ],
+                "formula": "蝴蝶 butterfly，翅膀轻轻飞！",
+                "breakdown": "butterfly 有三个音节，重音在第一个音节。",
+                "actionChallenge": "双手模仿翅膀，说 Look at the butterfly!",
+                "audio": "audio/mnemonics/u2_butterfly.mp3"
+              }
+            }
+          ],
+          "id": "p23_s12",
+          "audioId": "s_u2_e066ce782ce6"
+        },
+        {
+          "text": "9 Listen again. Then colour and sing.",
+          "trans": "9 再听一遍，然后涂一涂，唱一唱。",
+          "box": {
+            "left": 13.447,
+            "top": 71.558,
+            "width": 59.123,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "9",
+              "cleanText": "9",
+              "box": {
+                "left": 13.447,
+                "top": 71.702,
+                "width": 1.821,
+                "height": 2.909
+              },
+              "phonetic": "/naɪn/",
+              "trans": "第九项",
+              "audioId": "w_nine"
+            },
+            {
+              "text": "Listen",
+              "cleanText": "Listen",
+              "box": {
+                "left": 18.377,
+                "top": 71.752,
+                "width": 9.325,
+                "height": 3.091
+              },
+              "phonetic": "/ˈlɪsn/",
+              "trans": "听",
+              "audioId": "w_listen"
+            },
+            {
+              "text": "again.",
+              "cleanText": "again",
+              "box": {
+                "left": 28.34,
+                "top": 71.752,
+                "width": 9.171,
+                "height": 3.091
+              },
+              "phonetic": "/əˈɡen/",
+              "trans": "再一次",
+              "audioId": "w_u2_again"
+            },
+            {
+              "text": "Then",
+              "cleanText": "Then",
+              "box": {
+                "left": 39.139,
+                "top": 71.752,
+                "width": 7.699,
+                "height": 3.091
+              },
+              "phonetic": "/ðen/",
+              "trans": "然后",
+              "audioId": "w_then"
+            },
+            {
+              "text": "colour",
+              "cleanText": "colour",
+              "box": {
+                "left": 47.476,
+                "top": 71.752,
+                "width": 10.094,
+                "height": 3.091
+              },
+              "phonetic": "/ˈkʌlə(r)/",
+              "trans": "颜色；给……涂色",
+              "audioId": "w_colour",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "col",
+                  "our"
+                ],
+                "formula": "看见颜色说 colour，彩笔涂色也用它！",
+                "breakdown": "colour 既可作名词表示颜色，也可作动词表示涂色。",
+                "actionChallenge": "拿起彩笔，说 My favourite colour is red!",
+                "audio": "audio/mnemonics/u2_colour.mp3"
+              }
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 58.209,
+                "top": 71.752,
+                "width": 6.188,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "sing.",
+              "cleanText": "sing",
+              "box": {
+                "left": 65.036,
+                "top": 71.752,
+                "width": 6.545,
+                "height": 3.091
+              },
+              "phonetic": "/sɪŋ/",
+              "trans": "唱",
+              "audioId": "w_sing"
+            }
+          ],
+          "id": "p23_s13",
+          "audioId": "s_u2_ffad59eabce3"
+        }
+      ]
+    },
+    {
+      "pageNumber": 20,
+      "pageIndex": 24,
+      "title": "Unit 2 - Let's do it!: My favourite colour",
+      "image": "pages/page_24.png",
+      "sentences": [
+        {
+          "text": "10 Listen and chant.",
+          "trans": "10 听一听，说唱歌谣。",
+          "box": {
+            "left": 10.493,
+            "top": 10.214,
+            "width": 32.635,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "10",
+              "cleanText": "10",
+              "box": {
+                "left": 10.493,
+                "top": 10.358,
+                "width": 3.185,
+                "height": 2.909
+              },
+              "phonetic": "/ten/",
+              "trans": "第十项",
+              "audioId": "w_ten"
+            },
+            {
+              "text": "Listen",
+              "cleanText": "Listen",
+              "box": {
+                "left": 16.197,
+                "top": 10.408,
+                "width": 9.296,
+                "height": 3.091
+              },
+              "phonetic": "/ˈlɪsn/",
+              "trans": "听",
+              "audioId": "w_listen"
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 26.119,
+                "top": 10.408,
+                "width": 6.176,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "chant.",
+              "cleanText": "chant",
+              "box": {
+                "left": 32.92,
+                "top": 10.408,
+                "width": 9.175,
+                "height": 3.091
+              },
+              "phonetic": "/tʃɑːnt/",
+              "trans": "说唱；有节奏地念",
+              "audioId": "w_u2_chant"
+            }
+          ],
+          "id": "p24_s0",
+          "audioId": "s_u2_b9be2a4a900c"
+        },
+        {
+          "text": "What's your favourite colour?",
+          "trans": "你最喜欢什么颜色？",
+          "box": {
+            "left": 14.747,
+            "top": 17.461,
+            "width": 32.317,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "What's",
+              "cleanText": "What's",
+              "box": {
+                "left": 14.747,
+                "top": 17.461,
+                "width": 7.37,
+                "height": 2.536
+              },
+              "phonetic": "/wɒts/",
+              "trans": "是什么",
+              "audioId": "w_whats"
+            },
+            {
+              "text": "your",
+              "cleanText": "your",
+              "box": {
+                "left": 22.86,
+                "top": 17.461,
+                "width": 5.07,
+                "height": 2.536
+              },
+              "phonetic": "/jɔː(r)/",
+              "trans": "你的",
+              "audioId": "w_your",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "your"
+                ],
+                "formula": "手指前方指向你，your 就是你的东西！",
+                "breakdown": "you (你) 加上 r，变成‘你的’！",
+                "actionChallenge": "伸出食指亲切指向面前，大声念 your！",
+                "audio": "audio/mnemonics/your.mp3"
+              }
+            },
+            {
+              "text": "favourite",
+              "cleanText": "favourite",
+              "box": {
+                "left": 28.674,
+                "top": 17.461,
+                "width": 9.687,
+                "height": 2.536
+              },
+              "phonetic": "/ˈfeɪvərɪt/",
+              "trans": "最喜欢的",
+              "audioId": "w_u2_favourite",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "fa",
+                  "vour",
+                  "ite"
+                ],
+                "formula": "最喜欢的 favourite，心里给它第一名！",
+                "breakdown": "favourite 表示最喜欢的，重音在第一个音节。",
+                "actionChallenge": "指向最喜欢的颜色，说 My favourite colour is blue!",
+                "audio": "audio/mnemonics/u2_favourite.mp3"
+              }
+            },
+            {
+              "text": "colour?",
+              "cleanText": "colour",
+              "box": {
+                "left": 39.104,
+                "top": 17.461,
+                "width": 6.921,
+                "height": 2.536
+              },
+              "phonetic": "/ˈkʌlə(r)/",
+              "trans": "颜色；给……涂色",
+              "audioId": "w_colour",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "col",
+                  "our"
+                ],
+                "formula": "看见颜色说 colour，彩笔涂色也用它！",
+                "breakdown": "colour 既可作名词表示颜色，也可作动词表示涂色。",
+                "actionChallenge": "拿起彩笔，说 My favourite colour is red!",
+                "audio": "audio/mnemonics/u2_colour.mp3"
+              }
+            }
+          ],
+          "id": "p24_s1",
+          "audioId": "s_u2_25de1186297e"
+        },
+        {
+          "text": "Is it blue?",
+          "trans": "是蓝色吗？",
+          "box": {
+            "left": 25.601,
+            "top": 20.023,
+            "width": 10.608,
+            "height": 2.537
+          },
+          "words": [
+            {
+              "text": "Is",
+              "cleanText": "Is",
+              "box": {
+                "left": 25.601,
+                "top": 20.024,
+                "width": 2.022,
+                "height": 2.536
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is"
+            },
+            {
+              "text": "it",
+              "cleanText": "it",
+              "box": {
+                "left": 28.367,
+                "top": 20.024,
+                "width": 1.404,
+                "height": 2.536
+              },
+              "phonetic": "/ɪt/",
+              "trans": "它",
+              "audioId": "w_it"
+            },
+            {
+              "text": "blue?",
+              "cleanText": "blue",
+              "box": {
+                "left": 30.515,
+                "top": 20.023,
+                "width": 4.69,
+                "height": 2.537
+              },
+              "phonetic": "/bluː/",
+              "trans": "蓝色；蓝色的",
+              "audioId": "w_u2_blue",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "blue"
+                ],
+                "formula": "蓝天蓝海 blue，抬头看看天空！",
+                "breakdown": "blue 中的 ue 发 /uː/，把声音拉长读。",
+                "actionChallenge": "指向蓝色物品，说 It's blue!",
+                "audio": "audio/mnemonics/u2_blue.mp3"
+              }
+            }
+          ],
+          "id": "p24_s2",
+          "audioId": "s_u2_d7fd06fcc590"
+        },
+        {
+          "text": "No, no, no.",
+          "trans": "不，不，不。",
+          "box": {
+            "left": 54.744,
+            "top": 21.555,
+            "width": 11.31,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "No,",
+              "cleanText": "No",
+              "box": {
+                "left": 54.744,
+                "top": 21.555,
+                "width": 3.068,
+                "height": 2.536
+              },
+              "phonetic": "/nəʊ/",
+              "trans": "不；不是",
+              "audioId": "w_u2_no"
+            },
+            {
+              "text": "no,",
+              "cleanText": "no",
+              "box": {
+                "left": 59.004,
+                "top": 21.555,
+                "width": 2.68,
+                "height": 2.536
+              },
+              "phonetic": "/nəʊ/",
+              "trans": "不；不是",
+              "audioId": "w_u2_no"
+            },
+            {
+              "text": "no.",
+              "cleanText": "no",
+              "box": {
+                "left": 62.875,
+                "top": 21.555,
+                "width": 2.68,
+                "height": 2.536
+              },
+              "phonetic": "/nəʊ/",
+              "trans": "不；不是",
+              "audioId": "w_u2_no"
+            }
+          ],
+          "id": "p24_s3",
+          "audioId": "s_u2_d1d358e4ff75"
+        },
+        {
+          "text": "Is it green?",
+          "trans": "是绿色吗？",
+          "box": {
+            "left": 30.511,
+            "top": 26.007,
+            "width": 11.891,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Is",
+              "cleanText": "Is",
+              "box": {
+                "left": 30.511,
+                "top": 26.007,
+                "width": 2.008,
+                "height": 2.536
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is"
+            },
+            {
+              "text": "it",
+              "cleanText": "it",
+              "box": {
+                "left": 33.234,
+                "top": 26.007,
+                "width": 1.39,
+                "height": 2.536
+              },
+              "phonetic": "/ɪt/",
+              "trans": "它",
+              "audioId": "w_it"
+            },
+            {
+              "text": "green?",
+              "cleanText": "green",
+              "box": {
+                "left": 35.339,
+                "top": 26.007,
+                "width": 6.079,
+                "height": 2.536
+              },
+              "phonetic": "/ɡriːn/",
+              "trans": "绿色；绿色的",
+              "audioId": "w_u2_green",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "green"
+                ],
+                "formula": "小草绿绿 green，伸伸腰迎春天！",
+                "breakdown": "green 中的 ee 发长音 /iː/，像 see 中的 ee。",
+                "actionChallenge": "指向绿色植物，说 It's green!",
+                "audio": "audio/mnemonics/u2_green.mp3"
+              }
+            }
+          ],
+          "id": "p24_s4",
+          "audioId": "s_u2_3f1efe15b86e"
+        },
+        {
+          "text": "No, no, no.",
+          "trans": "不，不，不。",
+          "box": {
+            "left": 54.744,
+            "top": 27.027,
+            "width": 11.31,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "No,",
+              "cleanText": "No",
+              "box": {
+                "left": 54.744,
+                "top": 27.027,
+                "width": 3.068,
+                "height": 2.536
+              },
+              "phonetic": "/nəʊ/",
+              "trans": "不；不是",
+              "audioId": "w_u2_no"
+            },
+            {
+              "text": "no,",
+              "cleanText": "no",
+              "box": {
+                "left": 59.004,
+                "top": 27.027,
+                "width": 2.68,
+                "height": 2.536
+              },
+              "phonetic": "/nəʊ/",
+              "trans": "不；不是",
+              "audioId": "w_u2_no"
+            },
+            {
+              "text": "no.",
+              "cleanText": "no",
+              "box": {
+                "left": 62.875,
+                "top": 27.027,
+                "width": 2.68,
+                "height": 2.536
+              },
+              "phonetic": "/nəʊ/",
+              "trans": "不；不是",
+              "audioId": "w_u2_no"
+            }
+          ],
+          "id": "p24_s5",
+          "audioId": "s_u2_d1d358e4ff75"
+        },
+        {
+          "text": "Is it pink?",
+          "trans": "是粉色吗？",
+          "box": {
+            "left": 30.241,
+            "top": 31.384,
+            "width": 10.438,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Is",
+              "cleanText": "Is",
+              "box": {
+                "left": 30.241,
+                "top": 31.384,
+                "width": 2.008,
+                "height": 2.536
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is"
+            },
+            {
+              "text": "it",
+              "cleanText": "it",
+              "box": {
+                "left": 32.961,
+                "top": 31.384,
+                "width": 1.388,
+                "height": 2.536
+              },
+              "phonetic": "/ɪt/",
+              "trans": "它",
+              "audioId": "w_it"
+            },
+            {
+              "text": "pink?",
+              "cleanText": "pink",
+              "box": {
+                "left": 35.062,
+                "top": 31.384,
+                "width": 4.555,
+                "height": 2.536
+              },
+              "phonetic": "/pɪŋk/",
+              "trans": "粉色；粉色的",
+              "audioId": "w_u2_pink",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "pink"
+                ],
+                "formula": "粉色花儿 pink，轻轻闻一闻！",
+                "breakdown": "pink 中的 i 发 /ɪ/，nk 发 /ŋk/。",
+                "actionChallenge": "指向粉色物品，说 It's pink!",
+                "audio": "audio/mnemonics/u2_pink.mp3"
+              }
+            }
+          ],
+          "id": "p24_s6",
+          "audioId": "s_u2_d2199b449150"
+        },
+        {
+          "text": "No, no, no.",
+          "trans": "不，不，不。",
+          "box": {
+            "left": 54.744,
+            "top": 32.309,
+            "width": 11.31,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "No,",
+              "cleanText": "No",
+              "box": {
+                "left": 54.744,
+                "top": 32.309,
+                "width": 3.068,
+                "height": 2.536
+              },
+              "phonetic": "/nəʊ/",
+              "trans": "不；不是",
+              "audioId": "w_u2_no"
+            },
+            {
+              "text": "no,",
+              "cleanText": "no",
+              "box": {
+                "left": 59.004,
+                "top": 32.309,
+                "width": 2.68,
+                "height": 2.536
+              },
+              "phonetic": "/nəʊ/",
+              "trans": "不；不是",
+              "audioId": "w_u2_no"
+            },
+            {
+              "text": "no.",
+              "cleanText": "no",
+              "box": {
+                "left": 62.875,
+                "top": 32.309,
+                "width": 2.68,
+                "height": 2.536
+              },
+              "phonetic": "/nəʊ/",
+              "trans": "不；不是",
+              "audioId": "w_u2_no"
+            }
+          ],
+          "id": "p24_s7",
+          "audioId": "s_u2_d1d358e4ff75"
+        },
+        {
+          "text": "Is it red?",
+          "trans": "是红色吗？",
+          "box": {
+            "left": 30.241,
+            "top": 36.761,
+            "width": 9.394,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Is",
+              "cleanText": "Is",
+              "box": {
+                "left": 30.241,
+                "top": 36.761,
+                "width": 2.005,
+                "height": 2.536
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is"
+            },
+            {
+              "text": "it",
+              "cleanText": "it",
+              "box": {
+                "left": 32.956,
+                "top": 36.761,
+                "width": 1.387,
+                "height": 2.536
+              },
+              "phonetic": "/ɪt/",
+              "trans": "它",
+              "audioId": "w_it"
+            },
+            {
+              "text": "red?",
+              "cleanText": "red",
+              "box": {
+                "left": 35.052,
+                "top": 36.761,
+                "width": 3.515,
+                "height": 2.536
+              },
+              "phonetic": "/red/",
+              "trans": "红色；红色的",
+              "audioId": "w_u2_red",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "red"
+                ],
+                "formula": "红灯亮起 red，停一停再前进！",
+                "breakdown": "看到红色物品就说 red，结尾 /d/ 轻轻收住。",
+                "actionChallenge": "找到一个红色物品，说 It's red!",
+                "audio": "audio/mnemonics/u2_red.mp3"
+              }
+            }
+          ],
+          "id": "p24_s8",
+          "audioId": "s_u2_e949cf3c4f15"
+        },
+        {
+          "text": "No, no, no.",
+          "trans": "不，不，不。",
+          "box": {
+            "left": 54.744,
+            "top": 37.686,
+            "width": 11.31,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "No,",
+              "cleanText": "No",
+              "box": {
+                "left": 54.744,
+                "top": 37.686,
+                "width": 3.068,
+                "height": 2.536
+              },
+              "phonetic": "/nəʊ/",
+              "trans": "不；不是",
+              "audioId": "w_u2_no"
+            },
+            {
+              "text": "no,",
+              "cleanText": "no",
+              "box": {
+                "left": 59.004,
+                "top": 37.686,
+                "width": 2.68,
+                "height": 2.536
+              },
+              "phonetic": "/nəʊ/",
+              "trans": "不；不是",
+              "audioId": "w_u2_no"
+            },
+            {
+              "text": "no.",
+              "cleanText": "no",
+              "box": {
+                "left": 62.875,
+                "top": 37.686,
+                "width": 2.68,
+                "height": 2.536
+              },
+              "phonetic": "/nəʊ/",
+              "trans": "不；不是",
+              "audioId": "w_u2_no"
+            }
+          ],
+          "id": "p24_s9",
+          "audioId": "s_u2_d1d358e4ff75"
+        },
+        {
+          "text": "Is it white?",
+          "trans": "是白色吗？",
+          "box": {
+            "left": 30.241,
+            "top": 42.138,
+            "width": 11.662,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Is",
+              "cleanText": "Is",
+              "box": {
+                "left": 30.241,
+                "top": 42.138,
+                "width": 2.008,
+                "height": 2.536
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is"
+            },
+            {
+              "text": "it",
+              "cleanText": "it",
+              "box": {
+                "left": 32.964,
+                "top": 42.138,
+                "width": 1.39,
+                "height": 2.536
+              },
+              "phonetic": "/ɪt/",
+              "trans": "它",
+              "audioId": "w_it"
+            },
+            {
+              "text": "white?",
+              "cleanText": "white",
+              "box": {
+                "left": 35.069,
+                "top": 42.138,
+                "width": 5.845,
+                "height": 2.536
+              },
+              "phonetic": "/waɪt/",
+              "trans": "白色；白色的",
+              "audioId": "w_u2_white",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "white"
+                ],
+                "formula": "白云白雪 white，洁白又明亮！",
+                "breakdown": "white 中 i 发 /aɪ/，末尾 e 不发音。",
+                "actionChallenge": "指向白色物品，说 It's white!",
+                "audio": "audio/mnemonics/u2_white.mp3"
+              }
+            }
+          ],
+          "id": "p24_s10",
+          "audioId": "s_u2_398ab4674ad3"
+        },
+        {
+          "text": "Yes, that's right.",
+          "trans": "是的，答对了。",
+          "box": {
+            "left": 54.503,
+            "top": 42.856,
+            "width": 16.909,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Yes,",
+              "cleanText": "Yes",
+              "box": {
+                "left": 54.503,
+                "top": 42.856,
+                "width": 3.455,
+                "height": 2.536
+              },
+              "phonetic": "/jes/",
+              "trans": "是的",
+              "audioId": "w_u2_yes"
+            },
+            {
+              "text": "that's",
+              "cleanText": "that's",
+              "box": {
+                "left": 59.216,
+                "top": 42.856,
+                "width": 5.71,
+                "height": 2.536
+              },
+              "phonetic": "/ðæts/",
+              "trans": "那是（that is 的缩写）",
+              "audioId": "w_u2_thats"
+            },
+            {
+              "text": "right.",
+              "cleanText": "right",
+              "box": {
+                "left": 65.653,
+                "top": 42.856,
+                "width": 5.133,
+                "height": 2.536
+              },
+              "phonetic": "/raɪt/",
+              "trans": "正确的；对的",
+              "audioId": "w_u2_right"
+            }
+          ],
+          "id": "p24_s11",
+          "audioId": "s_u2_b843a315fac4"
+        },
+        {
+          "text": "11 Find your favourite colour in life. Then say.",
+          "trans": "11 在生活中找找你最喜欢的颜色，然后说一说。",
+          "box": {
+            "left": 10.682,
+            "top": 56.108,
+            "width": 71.369,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "11",
+              "cleanText": "11",
+              "box": {
+                "left": 10.682,
+                "top": 56.252,
+                "width": 2.728,
+                "height": 2.909
+              },
+              "phonetic": "/ɪˈlevn/",
+              "trans": "第十一项",
+              "audioId": "w_u2_11"
+            },
+            {
+              "text": "Find",
+              "cleanText": "Find",
+              "box": {
+                "left": 16.197,
+                "top": 56.302,
+                "width": 6.778,
+                "height": 3.091
+              },
+              "phonetic": "/faɪnd/",
+              "trans": "找到；发现",
+              "audioId": "w_u2_find"
+            },
+            {
+              "text": "your",
+              "cleanText": "your",
+              "box": {
+                "left": 23.621,
+                "top": 56.302,
+                "width": 7.086,
+                "height": 3.091
+              },
+              "phonetic": "/jɔː(r)/",
+              "trans": "你的",
+              "audioId": "w_your",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "your"
+                ],
+                "formula": "手指前方指向你，your 就是你的东西！",
+                "breakdown": "you (你) 加上 r，变成‘你的’！",
+                "actionChallenge": "伸出食指亲切指向面前，大声念 your！",
+                "audio": "audio/mnemonics/your.mp3"
+              }
+            },
+            {
+              "text": "favourite",
+              "cleanText": "favourite",
+              "box": {
+                "left": 31.352,
+                "top": 56.302,
+                "width": 14.447,
+                "height": 3.091
+              },
+              "phonetic": "/ˈfeɪvərɪt/",
+              "trans": "最喜欢的",
+              "audioId": "w_u2_favourite",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "fa",
+                  "vour",
+                  "ite"
+                ],
+                "formula": "最喜欢的 favourite，心里给它第一名！",
+                "breakdown": "favourite 表示最喜欢的，重音在第一个音节。",
+                "actionChallenge": "指向最喜欢的颜色，说 My favourite colour is blue!",
+                "audio": "audio/mnemonics/u2_favourite.mp3"
+              }
+            },
+            {
+              "text": "colour",
+              "cleanText": "colour",
+              "box": {
+                "left": 46.445,
+                "top": 56.302,
+                "width": 10.111,
+                "height": 3.091
+              },
+              "phonetic": "/ˈkʌlə(r)/",
+              "trans": "颜色；给……涂色",
+              "audioId": "w_colour",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "col",
+                  "our"
+                ],
+                "formula": "看见颜色说 colour，彩笔涂色也用它！",
+                "breakdown": "colour 既可作名词表示颜色，也可作动词表示涂色。",
+                "actionChallenge": "拿起彩笔，说 My favourite colour is red!",
+                "audio": "audio/mnemonics/u2_colour.mp3"
+              }
+            },
+            {
+              "text": "in",
+              "cleanText": "in",
+              "box": {
+                "left": 57.201,
+                "top": 56.302,
+                "width": 2.924,
+                "height": 3.091
+              },
+              "phonetic": "/ɪn/",
+              "trans": "在……中",
+              "audioId": "w_in"
+            },
+            {
+              "text": "life.",
+              "cleanText": "life",
+              "box": {
+                "left": 60.77,
+                "top": 56.302,
+                "width": 5.031,
+                "height": 3.091
+              },
+              "phonetic": "/laɪf/",
+              "trans": "生活",
+              "audioId": "w_u2_life"
+            },
+            {
+              "text": "Then",
+              "cleanText": "Then",
+              "box": {
+                "left": 67.438,
+                "top": 56.302,
+                "width": 7.709,
+                "height": 3.091
+              },
+              "phonetic": "/ðen/",
+              "trans": "然后",
+              "audioId": "w_then"
+            },
+            {
+              "text": "say.",
+              "cleanText": "say",
+              "box": {
+                "left": 75.792,
+                "top": 56.302,
+                "width": 5.397,
+                "height": 3.091
+              },
+              "phonetic": "/seɪ/",
+              "trans": "说出",
+              "audioId": "w_say"
+            }
+          ],
+          "id": "p24_s12",
+          "audioId": "s_u2_d5074a3eaefd"
+        },
+        {
+          "text": "My favourite colour is red.",
+          "trans": "我最喜欢的颜色是红色。",
+          "box": {
+            "left": 12.962,
+            "top": 63.057,
+            "width": 28.787,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "My",
+              "cleanText": "My",
+              "box": {
+                "left": 12.962,
+                "top": 63.057,
+                "width": 3.621,
+                "height": 2.536
+              },
+              "phonetic": "/maɪ/",
+              "trans": "我的",
+              "audioId": "w_my"
+            },
+            {
+              "text": "favourite",
+              "cleanText": "favourite",
+              "box": {
+                "left": 17.316,
+                "top": 63.057,
+                "width": 9.639,
+                "height": 2.536
+              },
+              "phonetic": "/ˈfeɪvərɪt/",
+              "trans": "最喜欢的",
+              "audioId": "w_u2_favourite",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "fa",
+                  "vour",
+                  "ite"
+                ],
+                "formula": "最喜欢的 favourite，心里给它第一名！",
+                "breakdown": "favourite 表示最喜欢的，重音在第一个音节。",
+                "actionChallenge": "指向最喜欢的颜色，说 My favourite colour is blue!",
+                "audio": "audio/mnemonics/u2_favourite.mp3"
+              }
+            },
+            {
+              "text": "colour",
+              "cleanText": "colour",
+              "box": {
+                "left": 27.687,
+                "top": 63.057,
+                "width": 6.888,
+                "height": 2.536
+              },
+              "phonetic": "/ˈkʌlə(r)/",
+              "trans": "颜色；给……涂色",
+              "audioId": "w_colour",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "col",
+                  "our"
+                ],
+                "formula": "看见颜色说 colour，彩笔涂色也用它！",
+                "breakdown": "colour 既可作名词表示颜色，也可作动词表示涂色。",
+                "actionChallenge": "拿起彩笔，说 My favourite colour is red!",
+                "audio": "audio/mnemonics/u2_colour.mp3"
+              }
+            },
+            {
+              "text": "is",
+              "cleanText": "is",
+              "box": {
+                "left": 35.307,
+                "top": 63.057,
+                "width": 1.622,
+                "height": 2.536
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is"
+            },
+            {
+              "text": "red.",
+              "cleanText": "red",
+              "box": {
+                "left": 37.66,
+                "top": 63.057,
+                "width": 3.538,
+                "height": 2.536
+              },
+              "phonetic": "/red/",
+              "trans": "红色；红色的",
+              "audioId": "w_u2_red",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "red"
+                ],
+                "formula": "红灯亮起 red，停一停再前进！",
+                "breakdown": "看到红色物品就说 red，结尾 /d/ 轻轻收住。",
+                "actionChallenge": "找到一个红色物品，说 It's red!",
+                "audio": "audio/mnemonics/u2_red.mp3"
+              }
+            }
+          ],
+          "id": "p24_s13",
+          "audioId": "s_u2_007d5539ae53"
+        },
+        {
+          "text": "It's red. It's red.",
+          "trans": "它是红色的。它是红色的。",
+          "box": {
+            "left": 13.402,
+            "top": 70.066,
+            "width": 17.441,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "It's",
+              "cleanText": "It's",
+              "box": {
+                "left": 13.402,
+                "top": 70.066,
+                "width": 3.126,
+                "height": 2.536
+              },
+              "phonetic": "/ɪts/",
+              "trans": "它是（it is 的缩写）",
+              "audioId": "w_u2_its"
+            },
+            {
+              "text": "red.",
+              "cleanText": "red",
+              "box": {
+                "left": 17.271,
+                "top": 70.066,
+                "width": 3.55,
+                "height": 2.536
+              },
+              "phonetic": "/red/",
+              "trans": "红色；红色的",
+              "audioId": "w_u2_red",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "red"
+                ],
+                "formula": "红灯亮起 red，停一停再前进！",
+                "breakdown": "看到红色物品就说 red，结尾 /d/ 轻轻收住。",
+                "actionChallenge": "找到一个红色物品，说 It's red!",
+                "audio": "audio/mnemonics/u2_red.mp3"
+              }
+            },
+            {
+              "text": "It's",
+              "cleanText": "It's",
+              "box": {
+                "left": 22.123,
+                "top": 70.066,
+                "width": 3.126,
+                "height": 2.536
+              },
+              "phonetic": "/ɪts/",
+              "trans": "它是（it is 的缩写）",
+              "audioId": "w_u2_its"
+            },
+            {
+              "text": "red.",
+              "cleanText": "red",
+              "box": {
+                "left": 25.992,
+                "top": 70.066,
+                "width": 3.55,
+                "height": 2.536
+              },
+              "phonetic": "/red/",
+              "trans": "红色；红色的",
+              "audioId": "w_u2_red",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "red"
+                ],
+                "formula": "红灯亮起 red，停一停再前进！",
+                "breakdown": "看到红色物品就说 red，结尾 /d/ 轻轻收住。",
+                "actionChallenge": "找到一个红色物品，说 It's red!",
+                "audio": "audio/mnemonics/u2_red.mp3"
+              }
+            }
+          ],
+          "id": "p24_s14",
+          "audioId": "s_u2_1f481b26bc49"
+        },
+        {
+          "text": "And it's red, too.",
+          "trans": "它也是红色的。",
+          "box": {
+            "left": 12.941,
+            "top": 72.629,
+            "width": 17.461,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "And",
+              "cleanText": "And",
+              "box": {
+                "left": 12.941,
+                "top": 72.629,
+                "width": 4.377,
+                "height": 2.536
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "it's",
+              "cleanText": "it's",
+              "box": {
+                "left": 18.062,
+                "top": 72.629,
+                "width": 2.791,
+                "height": 2.536
+              },
+              "phonetic": "/ɪts/",
+              "trans": "它是（it is 的缩写）",
+              "audioId": "w_u2_its"
+            },
+            {
+              "text": "red,",
+              "cleanText": "red",
+              "box": {
+                "left": 21.596,
+                "top": 72.629,
+                "width": 3.55,
+                "height": 2.536
+              },
+              "phonetic": "/red/",
+              "trans": "红色；红色的",
+              "audioId": "w_u2_red",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "red"
+                ],
+                "formula": "红灯亮起 red，停一停再前进！",
+                "breakdown": "看到红色物品就说 red，结尾 /d/ 轻轻收住。",
+                "actionChallenge": "找到一个红色物品，说 It's red!",
+                "audio": "audio/mnemonics/u2_red.mp3"
+              }
+            },
+            {
+              "text": "too.",
+              "cleanText": "too",
+              "box": {
+                "left": 26.425,
+                "top": 72.629,
+                "width": 3.464,
+                "height": 2.536
+              },
+              "phonetic": "/tuː/",
+              "trans": "也",
+              "audioId": "w_too"
+            }
+          ],
+          "id": "p24_s15",
+          "audioId": "s_u2_7142ecd351c2"
+        }
+      ]
+    },
+    {
+      "pageNumber": 21,
+      "pageIndex": 25,
+      "title": "Unit 2 - Phonics: Letter A & Self-check",
+      "image": "pages/page_25.png",
+      "sentences": [
+        {
+          "text": "12 Listen, point and say.",
+          "trans": "12 听一听，指一指，说一说。",
+          "box": {
+            "left": 12.676,
+            "top": 10.214,
+            "width": 38.926,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "12",
+              "cleanText": "12",
+              "box": {
+                "left": 12.676,
+                "top": 10.358,
+                "width": 3.185,
+                "height": 2.909
+              },
+              "phonetic": "/twelv/",
+              "trans": "第十二项",
+              "audioId": "w_u2_12"
+            },
+            {
+              "text": "Listen,",
+              "cleanText": "Listen",
+              "box": {
+                "left": 18.377,
+                "top": 10.408,
+                "width": 9.375,
+                "height": 3.091
+              },
+              "phonetic": "/ˈlɪsn/",
+              "trans": "听",
+              "audioId": "w_listen"
+            },
+            {
+              "text": "point",
+              "cleanText": "point",
+              "box": {
+                "left": 29.409,
+                "top": 10.408,
+                "width": 8.39,
+                "height": 3.091
+              },
+              "phonetic": "/pɔɪnt/",
+              "trans": "指",
+              "audioId": "w_point"
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 38.457,
+                "top": 10.408,
+                "width": 6.208,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "say.",
+              "cleanText": "say",
+              "box": {
+                "left": 45.323,
+                "top": 10.408,
+                "width": 5.41,
+                "height": 3.091
+              },
+              "phonetic": "/seɪ/",
+              "trans": "说出",
+              "audioId": "w_say"
+            }
+          ],
+          "id": "p25_s0",
+          "audioId": "s_u2_8793e8808c98"
+        },
+        {
+          "text": "a",
+          "trans": "字母 A",
+          "box": {
+            "left": 15.283,
+            "top": 25.296,
+            "width": 8.143,
+            "height": 12.001
+          },
+          "words": [
+            {
+              "text": "a",
+              "cleanText": "a",
+              "box": {
+                "left": 15.283,
+                "top": 25.296,
+                "width": 8.143,
+                "height": 12.001
+              },
+              "phonetic": "/eɪ/",
+              "trans": "字母 A",
+              "audioId": "w_u2_letter_a"
+            }
+          ],
+          "id": "p25_s1",
+          "audioId": "s_u2_ca978112ca1b"
+        },
+        {
+          "text": "make",
+          "trans": "制作",
+          "box": {
+            "left": 35.937,
+            "top": 25.614,
+            "width": 6.992,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "make",
+              "cleanText": "make",
+              "box": {
+                "left": 35.937,
+                "top": 25.614,
+                "width": 6.992,
+                "height": 2.508
+              },
+              "phonetic": "/meɪk/",
+              "trans": "制作",
+              "audioId": "w_make"
+            }
+          ],
+          "id": "p25_s2",
+          "audioId": "s_u2_d05aa2a15fb3"
+        },
+        {
+          "text": "cake",
+          "trans": "蛋糕",
+          "box": {
+            "left": 56.163,
+            "top": 25.614,
+            "width": 5.959,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "cake",
+              "cleanText": "cake",
+              "box": {
+                "left": 56.163,
+                "top": 25.614,
+                "width": 5.959,
+                "height": 2.508
+              },
+              "phonetic": "/keɪk/",
+              "trans": "蛋糕",
+              "audioId": "w_u2_cake",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "cake"
+                ],
+                "formula": "蛋糕 cake 香喷喷，生日蜡烛亮晶晶！",
+                "breakdown": "cake 的 a 发 /eɪ/，末尾 e 不发音。",
+                "actionChallenge": "做吹蜡烛动作，说 cake!",
+                "audio": "audio/mnemonics/u2_cake.mp3"
+              }
+            }
+          ],
+          "id": "p25_s3",
+          "audioId": "s_u2_32cdb6191962"
+        },
+        {
+          "text": "name",
+          "trans": "名字",
+          "box": {
+            "left": 74.786,
+            "top": 25.614,
+            "width": 7.304,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "name",
+              "cleanText": "name",
+              "box": {
+                "left": 74.786,
+                "top": 25.614,
+                "width": 7.304,
+                "height": 2.508
+              },
+              "phonetic": "/neɪm/",
+              "trans": "名字；说出名称",
+              "audioId": "w_name",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "name"
+                ],
+                "formula": "写上名字挂胸前，我的 name 最耀眼！",
+                "breakdown": "na (那) + me (我)，那个代表我自己的就是 name！",
+                "actionChallenge": "拍拍自己的胸膛，大声说 my name！",
+                "audio": "audio/mnemonics/name.mp3"
+              }
+            }
+          ],
+          "id": "p25_s4",
+          "audioId": "s_u2_82a3537ff0db"
+        },
+        {
+          "text": "cat",
+          "trans": "猫",
+          "box": {
+            "left": 37.366,
+            "top": 41.177,
+            "width": 4.079,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "cat",
+              "cleanText": "cat",
+              "box": {
+                "left": 37.366,
+                "top": 41.177,
+                "width": 4.079,
+                "height": 2.508
+              },
+              "phonetic": "/kæt/",
+              "trans": "猫",
+              "audioId": "w_u2_cat",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "cat"
+                ],
+                "formula": "小猫 cat 喵喵叫，张嘴短音 /æ/！",
+                "breakdown": "cat 的 a 发 /æ/，与 black 和 cap 中的 a 相同。",
+                "actionChallenge": "模仿小猫，说 cat!",
+                "audio": "audio/mnemonics/u2_cat.mp3"
+              }
+            }
+          ],
+          "id": "p25_s5",
+          "audioId": "s_u2_77af778b51ab"
+        },
+        {
+          "text": "black",
+          "trans": "黑色",
+          "box": {
+            "left": 55.415,
+            "top": 41.177,
+            "width": 6.96,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "black",
+              "cleanText": "black",
+              "box": {
+                "left": 55.415,
+                "top": 41.177,
+                "width": 6.96,
+                "height": 2.508
+              },
+              "phonetic": "/blæk/",
+              "trans": "黑色；黑色的",
+              "audioId": "w_u2_black",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "black"
+                ],
+                "formula": "黑色小猫 black，悄悄躲在夜里！",
+                "breakdown": "black 中的 a 发 /æ/，ck 一起发 /k/。",
+                "actionChallenge": "指向黑色物品，说 It's black!",
+                "audio": "audio/mnemonics/u2_black.mp3"
+              }
+            }
+          ],
+          "id": "p25_s6",
+          "audioId": "s_u2_c006c7e3ab14"
+        },
+        {
+          "text": "cap",
+          "trans": "帽子",
+          "box": {
+            "left": 76.049,
+            "top": 41.177,
+            "width": 4.779,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "cap",
+              "cleanText": "cap",
+              "box": {
+                "left": 76.049,
+                "top": 41.177,
+                "width": 4.779,
+                "height": 2.508
+              },
+              "phonetic": "/kæp/",
+              "trans": "帽子",
+              "audioId": "w_u2_cap",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "cap"
+                ],
+                "formula": "帽子 cap 戴头上，出门遮住小太阳！",
+                "breakdown": "cap 的 a 发 /æ/，末尾 p 双唇轻轻放开。",
+                "actionChallenge": "做戴帽子动作，说 cap!",
+                "audio": "audio/mnemonics/u2_cap.mp3"
+              }
+            }
+          ],
+          "id": "p25_s7",
+          "audioId": "s_u2_45e84635bc48"
+        },
+        {
+          "text": "13 Listen and point. Then read and write.",
+          "trans": "13 听一听，指一指，然后读一读，写一写。",
+          "box": {
+            "left": 12.597,
+            "top": 49.642,
+            "width": 64.786,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "13",
+              "cleanText": "13",
+              "box": {
+                "left": 12.597,
+                "top": 49.787,
+                "width": 3.185,
+                "height": 2.909
+              },
+              "phonetic": "/ˌθɜːˈtiːn/",
+              "trans": "第十三项",
+              "audioId": "w_u2_13"
+            },
+            {
+              "text": "Listen",
+              "cleanText": "Listen",
+              "box": {
+                "left": 18.377,
+                "top": 49.837,
+                "width": 9.32,
+                "height": 3.091
+              },
+              "phonetic": "/ˈlɪsn/",
+              "trans": "听",
+              "audioId": "w_listen"
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 28.333,
+                "top": 49.837,
+                "width": 6.185,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "point.",
+              "cleanText": "point",
+              "box": {
+                "left": 35.153,
+                "top": 49.837,
+                "width": 8.344,
+                "height": 3.091
+              },
+              "phonetic": "/pɔɪnt/",
+              "trans": "指",
+              "audioId": "w_point"
+            },
+            {
+              "text": "Then",
+              "cleanText": "Then",
+              "box": {
+                "left": 45.17,
+                "top": 49.837,
+                "width": 7.696,
+                "height": 3.091
+              },
+              "phonetic": "/ðen/",
+              "trans": "然后",
+              "audioId": "w_then"
+            },
+            {
+              "text": "read",
+              "cleanText": "read",
+              "box": {
+                "left": 53.501,
+                "top": 49.837,
+                "width": 7.245,
+                "height": 3.091
+              },
+              "phonetic": "/riːd/",
+              "trans": "读",
+              "audioId": "w_read"
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 61.382,
+                "top": 49.837,
+                "width": 6.185,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "write.",
+              "cleanText": "write",
+              "box": {
+                "left": 68.203,
+                "top": 49.837,
+                "width": 8.195,
+                "height": 3.091
+              },
+              "phonetic": "/raɪt/",
+              "trans": "写字",
+              "audioId": "w_write",
+              "mnemonic": {
+                "type": "action",
+                "syllables": [
+                  "write"
+                ],
+                "formula": "握紧铅笔沙沙响，write 认真写名字！",
+                "breakdown": "开头的 w 不发音，rite 像笔尖在纸上流利滑过！",
+                "actionChallenge": "用食指在手心里一笔一划写字，大声说 write！",
+                "audio": "audio/mnemonics/write.mp3"
+              }
+            }
+          ],
+          "id": "p25_s8",
+          "audioId": "s_u2_6f0b929356d1"
+        },
+        {
+          "text": "Now I can",
+          "trans": "现在我能",
+          "box": {
+            "left": 15.811,
+            "top": 77.627,
+            "width": 12.676,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "Now",
+              "cleanText": "Now",
+              "box": {
+                "left": 15.811,
+                "top": 77.627,
+                "width": 5.78,
+                "height": 2.471
+              },
+              "phonetic": "/naʊ/",
+              "trans": "现在",
+              "audioId": "w_now"
+            },
+            {
+              "text": "I",
+              "cleanText": "I",
+              "box": {
+                "left": 22.287,
+                "top": 77.627,
+                "width": 0.748,
+                "height": 2.471
+              },
+              "phonetic": "/aɪ/",
+              "trans": "我",
+              "audioId": "w_i"
+            },
+            {
+              "text": "can",
+              "cleanText": "can",
+              "box": {
+                "left": 23.732,
+                "top": 77.627,
+                "width": 4.755,
+                "height": 2.471
+              },
+              "phonetic": "/kæn/",
+              "trans": "能够",
+              "audioId": "w_can"
+            }
+          ],
+          "id": "p25_s9",
+          "audioId": "s_u2_d72c64e46eac"
+        },
+        {
+          "text": "name colours, like red and blue;",
+          "trans": "说出颜色的名称，例如红色和蓝色；",
+          "box": {
+            "left": 18.243,
+            "top": 80.324,
+            "width": 41.909,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "name",
+              "cleanText": "name",
+              "box": {
+                "left": 19.637,
+                "top": 80.324,
+                "width": 7.27,
+                "height": 2.471
+              },
+              "phonetic": "/neɪm/",
+              "trans": "名字；说出名称",
+              "audioId": "w_name",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "name"
+                ],
+                "formula": "写上名字挂胸前，我的 name 最耀眼！",
+                "breakdown": "na (那) + me (我)，那个代表我自己的就是 name！",
+                "actionChallenge": "拍拍自己的胸膛，大声说 my name！",
+                "audio": "audio/mnemonics/name.mp3"
+              }
+            },
+            {
+              "text": "colours,",
+              "cleanText": "colours",
+              "box": {
+                "left": 27.603,
+                "top": 80.324,
+                "width": 9.304,
+                "height": 2.471
+              },
+              "phonetic": "/ˈkʌləz/",
+              "trans": "颜色（复数）",
+              "audioId": "w_u2_colours"
+            },
+            {
+              "text": "like",
+              "cleanText": "like",
+              "box": {
+                "left": 38.378,
+                "top": 80.324,
+                "width": 4.269,
+                "height": 2.471
+              },
+              "phonetic": "/laɪk/",
+              "trans": "例如；喜欢",
+              "audioId": "w_u2_like"
+            },
+            {
+              "text": "red",
+              "cleanText": "red",
+              "box": {
+                "left": 43.343,
+                "top": 80.324,
+                "width": 4.077,
+                "height": 2.471
+              },
+              "phonetic": "/red/",
+              "trans": "红色；红色的",
+              "audioId": "w_u2_red",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "red"
+                ],
+                "formula": "红灯亮起 red，停一停再前进！",
+                "breakdown": "看到红色物品就说 red，结尾 /d/ 轻轻收住。",
+                "actionChallenge": "找到一个红色物品，说 It's red!",
+                "audio": "audio/mnemonics/u2_red.mp3"
+              }
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 48.117,
+                "top": 80.324,
+                "width": 4.987,
+                "height": 2.471
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "blue;",
+              "cleanText": "blue",
+              "box": {
+                "left": 53.801,
+                "top": 80.324,
+                "width": 5.58,
+                "height": 2.471
+              },
+              "phonetic": "/bluː/",
+              "trans": "蓝色；蓝色的",
+              "audioId": "w_u2_blue",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "blue"
+                ],
+                "formula": "蓝天蓝海 blue，抬头看看天空！",
+                "breakdown": "blue 中的 ue 发 /uː/，把声音拉长读。",
+                "actionChallenge": "指向蓝色物品，说 It's blue!",
+                "audio": "audio/mnemonics/u2_blue.mp3"
+              }
+            }
+          ],
+          "id": "p25_s10",
+          "audioId": "s_u2_44eb8f2126e1"
+        },
+        {
+          "text": "use It's... and My favourite colour is... to talk about colours;",
+          "trans": "用 It's... 和 My favourite colour is... 来谈论颜色；",
+          "box": {
+            "left": 18.243,
+            "top": 83.02,
+            "width": 48.455,
+            "height": 5.168
+          },
+          "words": [
+            {
+              "text": "use",
+              "cleanText": "use",
+              "box": {
+                "left": 19.637,
+                "top": 83.02,
+                "width": 4.362,
+                "height": 2.471
+              },
+              "phonetic": "/juːz/",
+              "trans": "使用",
+              "audioId": "w_u2_use"
+            },
+            {
+              "text": "It's...",
+              "cleanText": "It's",
+              "box": {
+                "left": 24.696,
+                "top": 83.024,
+                "width": 3.396,
+                "height": 2.467
+              },
+              "phonetic": "/ɪts/",
+              "trans": "它是（it is 的缩写）",
+              "audioId": "w_u2_its"
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 31.111,
+                "top": 83.02,
+                "width": 4.987,
+                "height": 2.471
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "My",
+              "cleanText": "My",
+              "box": {
+                "left": 36.795,
+                "top": 83.024,
+                "width": 3.676,
+                "height": 2.467
+              },
+              "phonetic": "/maɪ/",
+              "trans": "我的",
+              "audioId": "w_my"
+            },
+            {
+              "text": "favourite",
+              "cleanText": "favourite",
+              "box": {
+                "left": 41.168,
+                "top": 83.024,
+                "width": 11.119,
+                "height": 2.467
+              },
+              "phonetic": "/ˈfeɪvərɪt/",
+              "trans": "最喜欢的",
+              "audioId": "w_u2_favourite",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "fa",
+                  "vour",
+                  "ite"
+                ],
+                "formula": "最喜欢的 favourite，心里给它第一名！",
+                "breakdown": "favourite 表示最喜欢的，重音在第一个音节。",
+                "actionChallenge": "指向最喜欢的颜色，说 My favourite colour is blue!",
+                "audio": "audio/mnemonics/u2_favourite.mp3"
+              }
+            },
+            {
+              "text": "colour",
+              "cleanText": "colour",
+              "box": {
+                "left": 52.984,
+                "top": 83.024,
+                "width": 8.097,
+                "height": 2.467
+              },
+              "phonetic": "/ˈkʌlə(r)/",
+              "trans": "颜色；给……涂色",
+              "audioId": "w_colour",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "col",
+                  "our"
+                ],
+                "formula": "看见颜色说 colour，彩笔涂色也用它！",
+                "breakdown": "colour 既可作名词表示颜色，也可作动词表示涂色。",
+                "actionChallenge": "拿起彩笔，说 My favourite colour is red!",
+                "audio": "audio/mnemonics/u2_colour.mp3"
+              }
+            },
+            {
+              "text": "is...",
+              "cleanText": "is",
+              "box": {
+                "left": 61.778,
+                "top": 83.024,
+                "width": 1.901,
+                "height": 2.467
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is"
+            },
+            {
+              "text": "to",
+              "cleanText": "to",
+              "box": {
+                "left": 19.594,
+                "top": 85.717,
+                "width": 2.55,
+                "height": 2.471
+              },
+              "phonetic": "/tuː/",
+              "trans": "到；用于动词前",
+              "audioId": "w_to"
+            },
+            {
+              "text": "talk",
+              "cleanText": "talk",
+              "box": {
+                "left": 22.84,
+                "top": 85.717,
+                "width": 4.723,
+                "height": 2.471
+              },
+              "phonetic": "/tɔːk/",
+              "trans": "谈论；说话",
+              "audioId": "w_u2_talk"
+            },
+            {
+              "text": "about",
+              "cleanText": "about",
+              "box": {
+                "left": 28.26,
+                "top": 85.717,
+                "width": 7.561,
+                "height": 2.471
+              },
+              "phonetic": "/əˈbaʊt/",
+              "trans": "关于",
+              "audioId": "w_u2_about"
+            },
+            {
+              "text": "colours;",
+              "cleanText": "colours",
+              "box": {
+                "left": 36.517,
+                "top": 85.717,
+                "width": 9.304,
+                "height": 2.471
+              },
+              "phonetic": "/ˈkʌləz/",
+              "trans": "颜色（复数）",
+              "audioId": "w_u2_colours"
+            }
+          ],
+          "id": "p25_s11",
+          "audioId": "s_u2_d0873aef29a4"
+        },
+        {
+          "text": "find colours in life.",
+          "trans": "在生活中找到各种颜色。",
+          "box": {
+            "left": 18.243,
+            "top": 88.414,
+            "width": 24.529,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "find",
+              "cleanText": "find",
+              "box": {
+                "left": 19.637,
+                "top": 88.414,
+                "width": 4.864,
+                "height": 2.471
+              },
+              "phonetic": "/faɪnd/",
+              "trans": "找到；发现",
+              "audioId": "w_u2_find"
+            },
+            {
+              "text": "colours",
+              "cleanText": "colours",
+              "box": {
+                "left": 25.198,
+                "top": 88.414,
+                "width": 9.304,
+                "height": 2.471
+              },
+              "phonetic": "/ˈkʌləz/",
+              "trans": "颜色（复数）",
+              "audioId": "w_u2_colours"
+            },
+            {
+              "text": "in",
+              "cleanText": "in",
+              "box": {
+                "left": 35.198,
+                "top": 88.414,
+                "width": 2.317,
+                "height": 2.471
+              },
+              "phonetic": "/ɪn/",
+              "trans": "在……中",
+              "audioId": "w_in"
+            },
+            {
+              "text": "life.",
+              "cleanText": "life",
+              "box": {
+                "left": 38.212,
+                "top": 88.414,
+                "width": 3.786,
+                "height": 2.471
+              },
+              "phonetic": "/laɪf/",
+              "trans": "生活",
+              "audioId": "w_u2_life"
+            }
+          ],
+          "id": "p25_s12",
+          "audioId": "s_u2_c1aca4585194"
+        },
+        {
+          "text": "A a",
+          "trans": "字母 A 的大写和小写",
+          "box": {
+            "left": 17.303,
+            "top": 57.846,
+            "width": 12.263,
+            "height": 4.989
+          },
+          "words": [
+            {
+              "text": "A",
+              "cleanText": "A",
+              "box": {
+                "left": 17.303,
+                "top": 57.846,
+                "width": 6.384,
+                "height": 4.87
+              },
+              "phonetic": "/eɪ/",
+              "trans": "字母 A",
+              "audioId": "w_u2_letter_a"
+            },
+            {
+              "text": "a",
+              "cleanText": "a",
+              "box": {
+                "left": 24.358,
+                "top": 59.509,
+                "width": 5.208,
+                "height": 3.326
+              },
+              "phonetic": "/eɪ/",
+              "trans": "字母 A",
+              "audioId": "w_u2_letter_a"
+            }
+          ],
+          "id": "p25_s13",
+          "audioId": "s_u2_3c4902e107a0"
+        },
+        {
+          "text": "B b",
+          "trans": "字母 B 的大写和小写",
+          "box": {
+            "left": 37.294,
+            "top": 57.846,
+            "width": 11.927,
+            "height": 4.989
+          },
+          "words": [
+            {
+              "text": "B",
+              "cleanText": "B",
+              "box": {
+                "left": 37.294,
+                "top": 57.846,
+                "width": 6.216,
+                "height": 4.87
+              },
+              "phonetic": "/biː/",
+              "trans": "字母 B",
+              "audioId": "w_u2_letter_b"
+            },
+            {
+              "text": "b",
+              "cleanText": "b",
+              "box": {
+                "left": 44.517,
+                "top": 57.846,
+                "width": 4.704,
+                "height": 4.989
+              },
+              "phonetic": "/biː/",
+              "trans": "字母 B",
+              "audioId": "w_u2_letter_b"
+            }
+          ],
+          "id": "p25_s14",
+          "audioId": "s_u2_90c71e0a1417"
+        },
+        {
+          "text": "C c",
+          "trans": "字母 C 的大写和小写",
+          "box": {
+            "left": 56.78,
+            "top": 57.846,
+            "width": 11.255,
+            "height": 4.989
+          },
+          "words": [
+            {
+              "text": "C",
+              "cleanText": "C",
+              "box": {
+                "left": 56.78,
+                "top": 57.846,
+                "width": 6.048,
+                "height": 4.989
+              },
+              "phonetic": "/siː/",
+              "trans": "字母 C",
+              "audioId": "w_u2_letter_c"
+            },
+            {
+              "text": "c",
+              "cleanText": "c",
+              "box": {
+                "left": 63.836,
+                "top": 59.509,
+                "width": 4.2,
+                "height": 3.326
+              },
+              "phonetic": "/siː/",
+              "trans": "字母 C",
+              "audioId": "w_u2_letter_c"
+            }
+          ],
+          "id": "p25_s15",
+          "audioId": "s_u2_d7d8f8f6dda0"
+        },
+        {
+          "text": "D d",
+          "trans": "字母 D 的大写和小写",
+          "box": {
+            "left": 74.923,
+            "top": 57.846,
+            "width": 12.431,
+            "height": 4.989
+          },
+          "words": [
+            {
+              "text": "D",
+              "cleanText": "D",
+              "box": {
+                "left": 74.923,
+                "top": 57.846,
+                "width": 6.216,
+                "height": 4.989
+              },
+              "phonetic": "/diː/",
+              "trans": "字母 D",
+              "audioId": "w_u2_letter_d"
+            },
+            {
+              "text": "d",
+              "cleanText": "d",
+              "box": {
+                "left": 82.315,
+                "top": 57.846,
+                "width": 5.04,
+                "height": 4.989
+              },
+              "phonetic": "/diː/",
+              "trans": "字母 D",
+              "audioId": "w_u2_letter_d"
+            }
+          ],
+          "id": "p25_s16",
+          "audioId": "s_u2_18e44716124f"
+        }
+      ]
     }
   ]
 };
