@@ -12908,6 +12908,7386 @@ window.BOOK_DATA = {
           "audioId": "s_u2_18e44716124f"
         }
       ]
+    },
+    {
+      "pageNumber": 22,
+      "pageIndex": 26,
+      "title": "Unit 3 - Ready to learn: The tiger jump",
+      "image": "pages/page_26.png",
+      "sentences": [
+        {
+          "text": "Numbers are fun!",
+          "trans": "数字真有趣！",
+          "box": {
+            "left": 25.712,
+            "top": 1.603,
+            "width": 51.103,
+            "height": 8.043
+          },
+          "words": [
+            {
+              "text": "Numbers",
+              "cleanText": "Numbers",
+              "box": {
+                "left": 25.712,
+                "top": 2.922,
+                "width": 25.992,
+                "height": 6.724
+              },
+              "phonetic": "/ˈnʌmbəz/",
+              "trans": "数字（复数）",
+              "audioId": "w_u3_numbers"
+            },
+            {
+              "text": "are",
+              "cleanText": "are",
+              "box": {
+                "left": 52.699,
+                "top": 2.316,
+                "width": 10.541,
+                "height": 5.912
+              },
+              "phonetic": "/ɑː(r)/",
+              "trans": "是",
+              "audioId": "w_are"
+            },
+            {
+              "text": "fun!",
+              "cleanText": "fun",
+              "box": {
+                "left": 64.235,
+                "top": 1.706,
+                "width": 10.616,
+                "height": 5.916
+              },
+              "phonetic": "/fʌn/",
+              "trans": "有趣的；乐趣",
+              "audioId": "w_u3_fun"
+            }
+          ],
+          "id": "p26_s0",
+          "audioId": "s_u3_bf5e80cc02cc"
+        },
+        {
+          "text": "1 Listen and point.",
+          "trans": "1 听一听，指一指。",
+          "box": {
+            "left": 11.416,
+            "top": 25.149,
+            "width": 30.875,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "1",
+              "cleanText": "1",
+              "box": {
+                "left": 11.416,
+                "top": 25.293,
+                "width": 1.364,
+                "height": 2.909
+              },
+              "phonetic": "/wʌn/",
+              "trans": "一",
+              "audioId": "w_one",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "one"
+                ],
+                "formula": "一根手指 one，一个太阳挂天边！",
+                "breakdown": "one 的发音是 /wʌn/，用一根手指把声音和数量连起来。",
+                "actionChallenge": "伸出一根手指，说 one!",
+                "audio": "audio/mnemonics/u3_one.mp3"
+              }
+            },
+            {
+              "text": "Listen",
+              "cleanText": "Listen",
+              "box": {
+                "left": 16.215,
+                "top": 25.343,
+                "width": 9.294,
+                "height": 3.091
+              },
+              "phonetic": "/ˈlɪsn/",
+              "trans": "听",
+              "audioId": "w_listen"
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 26.135,
+                "top": 25.343,
+                "width": 6.176,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "point.",
+              "cleanText": "point",
+              "box": {
+                "left": 32.936,
+                "top": 25.343,
+                "width": 8.325,
+                "height": 3.091
+              },
+              "phonetic": "/pɔɪnt/",
+              "trans": "指",
+              "audioId": "w_point"
+            }
+          ],
+          "id": "p26_s1",
+          "audioId": "s_u3_1983843e025e"
+        },
+        {
+          "text": "The tiger jump",
+          "trans": "老虎跳",
+          "box": {
+            "left": 50.268,
+            "top": 17.687,
+            "width": 33.101,
+            "height": 5.062
+          },
+          "words": [
+            {
+              "text": "The",
+              "cleanText": "The",
+              "box": {
+                "left": 50.268,
+                "top": 17.689,
+                "width": 8.519,
+                "height": 4.929
+              },
+              "phonetic": "/ðə/",
+              "trans": "这；那（定冠词）",
+              "audioId": "w_the"
+            },
+            {
+              "text": "tiger",
+              "cleanText": "tiger",
+              "box": {
+                "left": 59.974,
+                "top": 17.687,
+                "width": 10.484,
+                "height": 4.412
+              },
+              "phonetic": "/ˈtaɪɡə(r)/",
+              "trans": "老虎",
+              "audioId": "w_u3_tiger",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "ti",
+                  "ger"
+                ],
+                "formula": "老虎 tiger 有条纹，张开小爪威风凛凛！",
+                "breakdown": "tiger 有两个音节，重音在前，i 发 /aɪ/。",
+                "actionChallenge": "双手做小爪子，说 tiger!",
+                "audio": "audio/mnemonics/u3_tiger.mp3"
+              }
+            },
+            {
+              "text": "jump",
+              "cleanText": "jump",
+              "box": {
+                "left": 71.983,
+                "top": 17.688,
+                "width": 11.386,
+                "height": 5.061
+              },
+              "phonetic": "/dʒʌmp/",
+              "trans": "跳；跳跃",
+              "audioId": "w_u3_jump",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "jump"
+                ],
+                "formula": "双脚轻轻 jump，跳起来再落地！",
+                "breakdown": "jump 中 u 发 /ʌ/，结尾 mp 要读清楚。",
+                "actionChallenge": "安全地原地轻跳一下，说 jump!",
+                "audio": "audio/mnemonics/u3_jump.mp3"
+              }
+            }
+          ],
+          "id": "p26_s2",
+          "audioId": "s_u3_70024224a19e"
+        },
+        {
+          "text": "The tiger jump, the tiger jump.",
+          "trans": "老虎跳，老虎跳。",
+          "box": {
+            "left": 47.88,
+            "top": 23.925,
+            "width": 37.754,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "The",
+              "cleanText": "The",
+              "box": {
+                "left": 47.88,
+                "top": 23.925,
+                "width": 4.469,
+                "height": 2.471
+              },
+              "phonetic": "/ðə/",
+              "trans": "这；那（定冠词）",
+              "audioId": "w_the"
+            },
+            {
+              "text": "tiger",
+              "cleanText": "tiger",
+              "box": {
+                "left": 53.046,
+                "top": 23.925,
+                "width": 5.732,
+                "height": 2.471
+              },
+              "phonetic": "/ˈtaɪɡə(r)/",
+              "trans": "老虎",
+              "audioId": "w_u3_tiger",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "ti",
+                  "ger"
+                ],
+                "formula": "老虎 tiger 有条纹，张开小爪威风凛凛！",
+                "breakdown": "tiger 有两个音节，重音在前，i 发 /aɪ/。",
+                "actionChallenge": "双手做小爪子，说 tiger!",
+                "audio": "audio/mnemonics/u3_tiger.mp3"
+              }
+            },
+            {
+              "text": "jump,",
+              "cleanText": "jump",
+              "box": {
+                "left": 59.474,
+                "top": 23.925,
+                "width": 6.421,
+                "height": 2.471
+              },
+              "phonetic": "/dʒʌmp/",
+              "trans": "跳；跳跃",
+              "audioId": "w_u3_jump",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "jump"
+                ],
+                "formula": "双脚轻轻 jump，跳起来再落地！",
+                "breakdown": "jump 中 u 发 /ʌ/，结尾 mp 要读清楚。",
+                "actionChallenge": "安全地原地轻跳一下，说 jump!",
+                "audio": "audio/mnemonics/u3_jump.mp3"
+              }
+            },
+            {
+              "text": "the",
+              "cleanText": "the",
+              "box": {
+                "left": 67.313,
+                "top": 23.925,
+                "width": 4.055,
+                "height": 2.471
+              },
+              "phonetic": "/ðə/",
+              "trans": "这；那（定冠词）",
+              "audioId": "w_the"
+            },
+            {
+              "text": "tiger",
+              "cleanText": "tiger",
+              "box": {
+                "left": 72.065,
+                "top": 23.925,
+                "width": 5.732,
+                "height": 2.471
+              },
+              "phonetic": "/ˈtaɪɡə(r)/",
+              "trans": "老虎",
+              "audioId": "w_u3_tiger",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "ti",
+                  "ger"
+                ],
+                "formula": "老虎 tiger 有条纹，张开小爪威风凛凛！",
+                "breakdown": "tiger 有两个音节，重音在前，i 发 /aɪ/。",
+                "actionChallenge": "双手做小爪子，说 tiger!",
+                "audio": "audio/mnemonics/u3_tiger.mp3"
+              }
+            },
+            {
+              "text": "jump.",
+              "cleanText": "jump",
+              "box": {
+                "left": 78.493,
+                "top": 23.925,
+                "width": 6.421,
+                "height": 2.471
+              },
+              "phonetic": "/dʒʌmp/",
+              "trans": "跳；跳跃",
+              "audioId": "w_u3_jump",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "jump"
+                ],
+                "formula": "双脚轻轻 jump，跳起来再落地！",
+                "breakdown": "jump 中 u 发 /ʌ/，结尾 mp 要读清楚。",
+                "actionChallenge": "安全地原地轻跳一下，说 jump!",
+                "audio": "audio/mnemonics/u3_jump.mp3"
+              }
+            }
+          ],
+          "id": "p26_s3",
+          "audioId": "s_u3_1b53763f660c"
+        },
+        {
+          "text": "Come on, let's do the tiger jump.",
+          "trans": "来吧，让我们来做老虎跳。",
+          "box": {
+            "left": 46.318,
+            "top": 26.622,
+            "width": 40.881,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "Come",
+              "cleanText": "Come",
+              "box": {
+                "left": 46.318,
+                "top": 26.622,
+                "width": 7.478,
+                "height": 2.471
+              },
+              "phonetic": "/kʌm/",
+              "trans": "来",
+              "audioId": "w_come",
+              "mnemonic": {
+                "type": "action",
+                "syllables": [
+                  "come"
+                ],
+                "formula": "招招小手快快来，Come on 一起来！",
+                "breakdown": "c 像弯曲的手指在招手，招呼你快快走过来！",
+                "actionChallenge": "伸出右手招招手，说 Come on！",
+                "audio": "audio/mnemonics/come.mp3"
+              }
+            },
+            {
+              "text": "on,",
+              "cleanText": "on",
+              "box": {
+                "left": 54.493,
+                "top": 26.622,
+                "width": 3.281,
+                "height": 2.471
+              },
+              "phonetic": "/ɒn/",
+              "trans": "向；进行",
+              "audioId": "w_on",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "on"
+                ],
+                "formula": "打开开关灯亮起，机器开启运转 on！",
+                "breakdown": "o 像灯泡，n 像底座，开灯就是 turn on！",
+                "actionChallenge": "右手向下按一下虚拟按钮，喊出 on！",
+                "audio": "audio/mnemonics/on.mp3"
+              }
+            },
+            {
+              "text": "let's",
+              "cleanText": "let's",
+              "box": {
+                "left": 59.245,
+                "top": 26.622,
+                "width": 4.928,
+                "height": 2.471
+              },
+              "phonetic": "/lets/",
+              "trans": "让我们",
+              "audioId": "w_lets"
+            },
+            {
+              "text": "do",
+              "cleanText": "do",
+              "box": {
+                "left": 64.87,
+                "top": 26.622,
+                "width": 3.31,
+                "height": 2.471
+              },
+              "phonetic": "/duː/",
+              "trans": "做",
+              "audioId": "w_u3_do"
+            },
+            {
+              "text": "the",
+              "cleanText": "the",
+              "box": {
+                "left": 68.877,
+                "top": 26.622,
+                "width": 4.055,
+                "height": 2.471
+              },
+              "phonetic": "/ðə/",
+              "trans": "这；那（定冠词）",
+              "audioId": "w_the"
+            },
+            {
+              "text": "tiger",
+              "cleanText": "tiger",
+              "box": {
+                "left": 73.629,
+                "top": 26.622,
+                "width": 5.732,
+                "height": 2.471
+              },
+              "phonetic": "/ˈtaɪɡə(r)/",
+              "trans": "老虎",
+              "audioId": "w_u3_tiger",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "ti",
+                  "ger"
+                ],
+                "formula": "老虎 tiger 有条纹，张开小爪威风凛凛！",
+                "breakdown": "tiger 有两个音节，重音在前，i 发 /aɪ/。",
+                "actionChallenge": "双手做小爪子，说 tiger!",
+                "audio": "audio/mnemonics/u3_tiger.mp3"
+              }
+            },
+            {
+              "text": "jump.",
+              "cleanText": "jump",
+              "box": {
+                "left": 80.058,
+                "top": 26.622,
+                "width": 6.421,
+                "height": 2.471
+              },
+              "phonetic": "/dʒʌmp/",
+              "trans": "跳；跳跃",
+              "audioId": "w_u3_jump",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "jump"
+                ],
+                "formula": "双脚轻轻 jump，跳起来再落地！",
+                "breakdown": "jump 中 u 发 /ʌ/，结尾 mp 要读清楚。",
+                "actionChallenge": "安全地原地轻跳一下，说 jump!",
+                "audio": "audio/mnemonics/u3_jump.mp3"
+              }
+            }
+          ],
+          "id": "p26_s4",
+          "audioId": "s_u3_f486dc05cc6c"
+        },
+        {
+          "text": "ten",
+          "trans": "十",
+          "box": {
+            "left": 14.805,
+            "top": 35.948,
+            "width": 4.293,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "ten",
+              "cleanText": "ten",
+              "box": {
+                "left": 14.805,
+                "top": 35.948,
+                "width": 4.293,
+                "height": 2.546
+              },
+              "phonetic": "/ten/",
+              "trans": "十",
+              "audioId": "w_ten",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "ten"
+                ],
+                "formula": "两只小手 ten，十根手指全展开！",
+                "breakdown": "ten 中 e 发短音 /e/，与 pen 和 red 中的 e 相同。",
+                "actionChallenge": "展开双手十根手指，说 ten!",
+                "audio": "audio/mnemonics/u3_ten.mp3"
+              }
+            }
+          ],
+          "id": "p26_s5",
+          "audioId": "s_u3_e4432baa9081"
+        },
+        {
+          "text": "nine",
+          "trans": "九",
+          "box": {
+            "left": 27.889,
+            "top": 38.17,
+            "width": 5.59,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "nine",
+              "cleanText": "nine",
+              "box": {
+                "left": 27.889,
+                "top": 38.17,
+                "width": 5.59,
+                "height": 2.546
+              },
+              "phonetic": "/naɪn/",
+              "trans": "九",
+              "audioId": "w_nine",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "nine"
+                ],
+                "formula": "九颗星星 nine，夜空闪闪亮晶晶！",
+                "breakdown": "nine 中 i 发 /aɪ/，末尾 e 不发音。",
+                "actionChallenge": "画九颗星星，说 nine!",
+                "audio": "audio/mnemonics/u3_nine.mp3"
+              }
+            }
+          ],
+          "id": "p26_s6",
+          "audioId": "s_u3_edcd8e701a2d"
+        },
+        {
+          "text": "eight",
+          "trans": "八",
+          "box": {
+            "left": 42.463,
+            "top": 37.491,
+            "width": 6.754,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "eight",
+              "cleanText": "eight",
+              "box": {
+                "left": 42.463,
+                "top": 37.491,
+                "width": 6.754,
+                "height": 2.546
+              },
+              "phonetic": "/eɪt/",
+              "trans": "八",
+              "audioId": "w_eight",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "eight"
+                ],
+                "formula": "八只小鸭 eight，排队游过小池塘！",
+                "breakdown": "eight 中 eigh 发 /eɪ/，gh 不单独发音。",
+                "actionChallenge": "数八个小物品，说 eight!",
+                "audio": "audio/mnemonics/u3_eight.mp3"
+              }
+            }
+          ],
+          "id": "p26_s7",
+          "audioId": "s_u3_c195d2d87562"
+        },
+        {
+          "text": "seven",
+          "trans": "七",
+          "box": {
+            "left": 59.419,
+            "top": 38.09,
+            "width": 7.411,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "seven",
+              "cleanText": "seven",
+              "box": {
+                "left": 59.419,
+                "top": 38.09,
+                "width": 7.411,
+                "height": 2.546
+              },
+              "phonetic": "/ˈsevn/",
+              "trans": "七",
+              "audioId": "w_seven",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "sev",
+                  "en"
+                ],
+                "formula": "一周七天 seven，每天学习一点点！",
+                "breakdown": "seven 有两个音节，重音在第一个音节。",
+                "actionChallenge": "数一数一周的七天，说 seven!",
+                "audio": "audio/mnemonics/u3_seven.mp3"
+              }
+            }
+          ],
+          "id": "p26_s8",
+          "audioId": "s_u3_3ba8d02b16fd"
+        },
+        {
+          "text": "six",
+          "trans": "六",
+          "box": {
+            "left": 78.055,
+            "top": 37.861,
+            "width": 3.551,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "six",
+              "cleanText": "six",
+              "box": {
+                "left": 78.055,
+                "top": 37.861,
+                "width": 3.551,
+                "height": 2.546
+              },
+              "phonetic": "/sɪks/",
+              "trans": "六",
+              "audioId": "w_six",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "six"
+                ],
+                "formula": "六个点点 six，数数骰子这一面！",
+                "breakdown": "six 中 i 发 /ɪ/，x 发 /ks/。",
+                "actionChallenge": "画六个点，数到 six!",
+                "audio": "audio/mnemonics/u3_six.mp3"
+              }
+            }
+          ],
+          "id": "p26_s9",
+          "audioId": "s_u3_44778d82365e"
+        },
+        {
+          "text": "five",
+          "trans": "五",
+          "box": {
+            "left": 14.24,
+            "top": 66.186,
+            "width": 4.744,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "five",
+              "cleanText": "five",
+              "box": {
+                "left": 14.24,
+                "top": 66.186,
+                "width": 4.744,
+                "height": 2.546
+              },
+              "phonetic": "/faɪv/",
+              "trans": "五",
+              "audioId": "w_five",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "five"
+                ],
+                "formula": "五根手指 five，伸出小手打招呼！",
+                "breakdown": "five 中 i 发 /aɪ/，末尾 e 不发音。",
+                "actionChallenge": "张开五根手指，说 five!",
+                "audio": "audio/mnemonics/u3_five.mp3"
+              }
+            }
+          ],
+          "id": "p26_s10",
+          "audioId": "s_u3_222b0bd51fce"
+        },
+        {
+          "text": "four",
+          "trans": "四",
+          "box": {
+            "left": 26.518,
+            "top": 65.978,
+            "width": 5.43,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "four",
+              "cleanText": "four",
+              "box": {
+                "left": 26.518,
+                "top": 65.978,
+                "width": 5.43,
+                "height": 2.546
+              },
+              "phonetic": "/fɔː(r)/",
+              "trans": "四",
+              "audioId": "w_four",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "four"
+                ],
+                "formula": "桌子四条腿 four，稳稳站在地面上！",
+                "breakdown": "four 的发音是 /fɔː/，开始时上齿轻碰下唇。",
+                "actionChallenge": "数一数桌腿，说 four!",
+                "audio": "audio/mnemonics/u3_four.mp3"
+              }
+            }
+          ],
+          "id": "p26_s11",
+          "audioId": "s_u3_04efaf080f5a"
+        },
+        {
+          "text": "three",
+          "trans": "三",
+          "box": {
+            "left": 40.948,
+            "top": 68.475,
+            "width": 6.848,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "three",
+              "cleanText": "three",
+              "box": {
+                "left": 40.948,
+                "top": 68.475,
+                "width": 6.848,
+                "height": 2.546
+              },
+              "phonetic": "/θriː/",
+              "trans": "三",
+              "audioId": "w_three",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "three"
+                ],
+                "formula": "三片花瓣 three，小花开得真美丽！",
+                "breakdown": "three 中的 th 发 /θ/，舌尖轻轻放在上下齿之间。",
+                "actionChallenge": "伸出三根手指，说 three!",
+                "audio": "audio/mnemonics/u3_three.mp3"
+              }
+            }
+          ],
+          "id": "p26_s12",
+          "audioId": "s_u3_8b5b9db0c13d"
+        },
+        {
+          "text": "two",
+          "trans": "二",
+          "box": {
+            "left": 55.088,
+            "top": 68.753,
+            "width": 5.104,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "two",
+              "cleanText": "two",
+              "box": {
+                "left": 55.088,
+                "top": 68.753,
+                "width": 5.104,
+                "height": 2.546
+              },
+              "phonetic": "/tuː/",
+              "trans": "二",
+              "audioId": "w_two",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "two"
+                ],
+                "formula": "两只眼睛 two，两只耳朵听一听！",
+                "breakdown": "two 中的 w 不发音，结尾发 /uː/。",
+                "actionChallenge": "伸出两根手指，说 two!",
+                "audio": "audio/mnemonics/u3_two.mp3"
+              }
+            }
+          ],
+          "id": "p26_s13",
+          "audioId": "s_u3_3fc4ccfe7458"
+        },
+        {
+          "text": "one",
+          "trans": "一",
+          "box": {
+            "left": 67.124,
+            "top": 69.802,
+            "width": 4.843,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "one",
+              "cleanText": "one",
+              "box": {
+                "left": 67.124,
+                "top": 69.802,
+                "width": 4.843,
+                "height": 2.546
+              },
+              "phonetic": "/wʌn/",
+              "trans": "一",
+              "audioId": "w_one",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "one"
+                ],
+                "formula": "一根手指 one，一个太阳挂天边！",
+                "breakdown": "one 的发音是 /wʌn/，用一根手指把声音和数量连起来。",
+                "actionChallenge": "伸出一根手指，说 one!",
+                "audio": "audio/mnemonics/u3_one.mp3"
+              }
+            }
+          ],
+          "id": "p26_s14",
+          "audioId": "s_u3_7692c3ad3540"
+        },
+        {
+          "text": "Hooray!",
+          "trans": "好耶！",
+          "box": {
+            "left": 77.604,
+            "top": 61.589,
+            "width": 10.577,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "Hooray!",
+              "cleanText": "Hooray",
+              "box": {
+                "left": 77.604,
+                "top": 61.589,
+                "width": 9.678,
+                "height": 2.546
+              },
+              "phonetic": "/hʊˈreɪ/",
+              "trans": "好耶；万岁",
+              "audioId": "w_u3_hooray"
+            }
+          ],
+          "id": "p26_s15",
+          "audioId": "s_u3_88811e4e6e9d"
+        },
+        {
+          "text": "2 Listen again and act.",
+          "trans": "2 再听一遍，演一演。",
+          "box": {
+            "left": 11.244,
+            "top": 90.027,
+            "width": 37.719,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "2",
+              "cleanText": "2",
+              "box": {
+                "left": 11.244,
+                "top": 90.171,
+                "width": 1.821,
+                "height": 2.909
+              },
+              "phonetic": "/tuː/",
+              "trans": "二",
+              "audioId": "w_two",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "two"
+                ],
+                "formula": "两只眼睛 two，两只耳朵听一听！",
+                "breakdown": "two 中的 w 不发音，结尾发 /uː/。",
+                "actionChallenge": "伸出两根手指，说 two!",
+                "audio": "audio/mnemonics/u3_two.mp3"
+              }
+            },
+            {
+              "text": "Listen",
+              "cleanText": "Listen",
+              "box": {
+                "left": 16.215,
+                "top": 90.222,
+                "width": 9.31,
+                "height": 3.091
+              },
+              "phonetic": "/ˈlɪsn/",
+              "trans": "听",
+              "audioId": "w_listen"
+            },
+            {
+              "text": "again",
+              "cleanText": "again",
+              "box": {
+                "left": 26.157,
+                "top": 90.222,
+                "width": 9.158,
+                "height": 3.091
+              },
+              "phonetic": "/əˈɡen/",
+              "trans": "再一次",
+              "audioId": "w_u2_again"
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 35.948,
+                "top": 90.222,
+                "width": 6.182,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "act.",
+              "cleanText": "act",
+              "box": {
+                "left": 42.762,
+                "top": 90.222,
+                "width": 5.167,
+                "height": 3.091
+              },
+              "phonetic": "/ækt/",
+              "trans": "表演",
+              "audioId": "w_act"
+            }
+          ],
+          "id": "p26_s16",
+          "audioId": "s_u3_a7932aff6fc6"
+        }
+      ]
+    },
+    {
+      "pageNumber": 23,
+      "pageIndex": 27,
+      "title": "Unit 3 - Ready to learn: Number game",
+      "image": "pages/page_27.png",
+      "sentences": [
+        {
+          "text": "3 Look and colour the numbers.",
+          "trans": "3 看一看，给数字涂色。",
+          "box": {
+            "left": 13.406,
+            "top": 5.657,
+            "width": 51.283,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "3",
+              "cleanText": "3",
+              "box": {
+                "left": 13.406,
+                "top": 5.801,
+                "width": 1.821,
+                "height": 2.909
+              },
+              "phonetic": "/θriː/",
+              "trans": "三",
+              "audioId": "w_three",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "three"
+                ],
+                "formula": "三片花瓣 three，小花开得真美丽！",
+                "breakdown": "three 中的 th 发 /θ/，舌尖轻轻放在上下齿之间。",
+                "actionChallenge": "伸出三根手指，说 three!",
+                "audio": "audio/mnemonics/u3_three.mp3"
+              }
+            },
+            {
+              "text": "Look",
+              "cleanText": "Look",
+              "box": {
+                "left": 18.377,
+                "top": 5.851,
+                "width": 7.589,
+                "height": 3.091
+              },
+              "phonetic": "/lʊk/",
+              "trans": "看",
+              "audioId": "w_look"
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 26.592,
+                "top": 5.851,
+                "width": 6.176,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "colour",
+              "cleanText": "colour",
+              "box": {
+                "left": 33.393,
+                "top": 5.851,
+                "width": 10.063,
+                "height": 3.091
+              },
+              "phonetic": "/ˈkʌlə(r)/",
+              "trans": "颜色；给……涂色",
+              "audioId": "w_colour",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "col",
+                  "our"
+                ],
+                "formula": "看见颜色说 colour，彩笔涂色也用它！",
+                "breakdown": "colour 既可作名词表示颜色，也可作动词表示涂色。",
+                "actionChallenge": "拿起彩笔，说 My favourite colour is red!",
+                "audio": "audio/mnemonics/u2_colour.mp3"
+              }
+            },
+            {
+              "text": "the",
+              "cleanText": "the",
+              "box": {
+                "left": 44.081,
+                "top": 5.851,
+                "width": 5.187,
+                "height": 3.091
+              },
+              "phonetic": "/ðə/",
+              "trans": "这；那（定冠词）",
+              "audioId": "w_the"
+            },
+            {
+              "text": "numbers.",
+              "cleanText": "numbers",
+              "box": {
+                "left": 49.894,
+                "top": 5.851,
+                "width": 13.813,
+                "height": 3.091
+              },
+              "phonetic": "/ˈnʌmbəz/",
+              "trans": "数字（复数）",
+              "audioId": "w_u3_numbers"
+            }
+          ],
+          "id": "p27_s0",
+          "audioId": "s_u3_6174239f2af8"
+        },
+        {
+          "text": "one",
+          "trans": "一",
+          "box": {
+            "left": 21.694,
+            "top": 14.055,
+            "width": 5.535,
+            "height": 2.909
+          },
+          "words": [
+            {
+              "text": "one",
+              "cleanText": "one",
+              "box": {
+                "left": 21.694,
+                "top": 14.055,
+                "width": 5.535,
+                "height": 2.909
+              },
+              "phonetic": "/wʌn/",
+              "trans": "一",
+              "audioId": "w_one",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "one"
+                ],
+                "formula": "一根手指 one，一个太阳挂天边！",
+                "breakdown": "one 的发音是 /wʌn/，用一根手指把声音和数量连起来。",
+                "actionChallenge": "伸出一根手指，说 one!",
+                "audio": "audio/mnemonics/u3_one.mp3"
+              }
+            }
+          ],
+          "id": "p27_s1",
+          "audioId": "s_u3_7692c3ad3540"
+        },
+        {
+          "text": "two",
+          "trans": "二",
+          "box": {
+            "left": 35.944,
+            "top": 14.055,
+            "width": 5.834,
+            "height": 2.909
+          },
+          "words": [
+            {
+              "text": "two",
+              "cleanText": "two",
+              "box": {
+                "left": 35.944,
+                "top": 14.055,
+                "width": 5.834,
+                "height": 2.909
+              },
+              "phonetic": "/tuː/",
+              "trans": "二",
+              "audioId": "w_two",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "two"
+                ],
+                "formula": "两只眼睛 two，两只耳朵听一听！",
+                "breakdown": "two 中的 w 不发音，结尾发 /uː/。",
+                "actionChallenge": "伸出两根手指，说 two!",
+                "audio": "audio/mnemonics/u3_two.mp3"
+              }
+            }
+          ],
+          "id": "p27_s2",
+          "audioId": "s_u3_3fc4ccfe7458"
+        },
+        {
+          "text": "three",
+          "trans": "三",
+          "box": {
+            "left": 50.49,
+            "top": 14.055,
+            "width": 7.826,
+            "height": 2.909
+          },
+          "words": [
+            {
+              "text": "three",
+              "cleanText": "three",
+              "box": {
+                "left": 50.49,
+                "top": 14.055,
+                "width": 7.826,
+                "height": 2.909
+              },
+              "phonetic": "/θriː/",
+              "trans": "三",
+              "audioId": "w_three",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "three"
+                ],
+                "formula": "三片花瓣 three，小花开得真美丽！",
+                "breakdown": "three 中的 th 发 /θ/，舌尖轻轻放在上下齿之间。",
+                "actionChallenge": "伸出三根手指，说 three!",
+                "audio": "audio/mnemonics/u3_three.mp3"
+              }
+            }
+          ],
+          "id": "p27_s3",
+          "audioId": "s_u3_8b5b9db0c13d"
+        },
+        {
+          "text": "four",
+          "trans": "四",
+          "box": {
+            "left": 65.508,
+            "top": 14.055,
+            "width": 6.206,
+            "height": 2.909
+          },
+          "words": [
+            {
+              "text": "four",
+              "cleanText": "four",
+              "box": {
+                "left": 65.508,
+                "top": 14.055,
+                "width": 6.206,
+                "height": 2.909
+              },
+              "phonetic": "/fɔː(r)/",
+              "trans": "四",
+              "audioId": "w_four",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "four"
+                ],
+                "formula": "桌子四条腿 four，稳稳站在地面上！",
+                "breakdown": "four 的发音是 /fɔː/，开始时上齿轻碰下唇。",
+                "actionChallenge": "数一数桌腿，说 four!",
+                "audio": "audio/mnemonics/u3_four.mp3"
+              }
+            }
+          ],
+          "id": "p27_s4",
+          "audioId": "s_u3_04efaf080f5a"
+        },
+        {
+          "text": "five",
+          "trans": "五",
+          "box": {
+            "left": 78.869,
+            "top": 14.055,
+            "width": 5.422,
+            "height": 2.909
+          },
+          "words": [
+            {
+              "text": "five",
+              "cleanText": "five",
+              "box": {
+                "left": 78.869,
+                "top": 14.055,
+                "width": 5.422,
+                "height": 2.909
+              },
+              "phonetic": "/faɪv/",
+              "trans": "五",
+              "audioId": "w_five",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "five"
+                ],
+                "formula": "五根手指 five，伸出小手打招呼！",
+                "breakdown": "five 中 i 发 /aɪ/，末尾 e 不发音。",
+                "actionChallenge": "张开五根手指，说 five!",
+                "audio": "audio/mnemonics/u3_five.mp3"
+              }
+            }
+          ],
+          "id": "p27_s5",
+          "audioId": "s_u3_222b0bd51fce"
+        },
+        {
+          "text": "six",
+          "trans": "六",
+          "box": {
+            "left": 22.433,
+            "top": 19.718,
+            "width": 4.058,
+            "height": 2.909
+          },
+          "words": [
+            {
+              "text": "six",
+              "cleanText": "six",
+              "box": {
+                "left": 22.433,
+                "top": 19.718,
+                "width": 4.058,
+                "height": 2.909
+              },
+              "phonetic": "/sɪks/",
+              "trans": "六",
+              "audioId": "w_six",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "six"
+                ],
+                "formula": "六个点点 six，数数骰子这一面！",
+                "breakdown": "six 中 i 发 /ɪ/，x 发 /ks/。",
+                "actionChallenge": "画六个点，数到 six!",
+                "audio": "audio/mnemonics/u3_six.mp3"
+              }
+            }
+          ],
+          "id": "p27_s6",
+          "audioId": "s_u3_44778d82365e"
+        },
+        {
+          "text": "seven",
+          "trans": "七",
+          "box": {
+            "left": 34.626,
+            "top": 19.718,
+            "width": 8.47,
+            "height": 2.909
+          },
+          "words": [
+            {
+              "text": "seven",
+              "cleanText": "seven",
+              "box": {
+                "left": 34.626,
+                "top": 19.718,
+                "width": 8.47,
+                "height": 2.909
+              },
+              "phonetic": "/ˈsevn/",
+              "trans": "七",
+              "audioId": "w_seven",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "sev",
+                  "en"
+                ],
+                "formula": "一周七天 seven，每天学习一点点！",
+                "breakdown": "seven 有两个音节，重音在第一个音节。",
+                "actionChallenge": "数一数一周的七天，说 seven!",
+                "audio": "audio/mnemonics/u3_seven.mp3"
+              }
+            }
+          ],
+          "id": "p27_s7",
+          "audioId": "s_u3_3ba8d02b16fd"
+        },
+        {
+          "text": "eight",
+          "trans": "八",
+          "box": {
+            "left": 50.544,
+            "top": 19.718,
+            "width": 7.719,
+            "height": 2.909
+          },
+          "words": [
+            {
+              "text": "eight",
+              "cleanText": "eight",
+              "box": {
+                "left": 50.544,
+                "top": 19.718,
+                "width": 7.719,
+                "height": 2.909
+              },
+              "phonetic": "/eɪt/",
+              "trans": "八",
+              "audioId": "w_eight",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "eight"
+                ],
+                "formula": "八只小鸭 eight，排队游过小池塘！",
+                "breakdown": "eight 中 eigh 发 /eɪ/，gh 不单独发音。",
+                "actionChallenge": "数八个小物品，说 eight!",
+                "audio": "audio/mnemonics/u3_eight.mp3"
+              }
+            }
+          ],
+          "id": "p27_s8",
+          "audioId": "s_u3_c195d2d87562"
+        },
+        {
+          "text": "nine",
+          "trans": "九",
+          "box": {
+            "left": 65.417,
+            "top": 19.718,
+            "width": 6.389,
+            "height": 2.909
+          },
+          "words": [
+            {
+              "text": "nine",
+              "cleanText": "nine",
+              "box": {
+                "left": 65.417,
+                "top": 19.718,
+                "width": 6.389,
+                "height": 2.909
+              },
+              "phonetic": "/naɪn/",
+              "trans": "九",
+              "audioId": "w_nine",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "nine"
+                ],
+                "formula": "九颗星星 nine，夜空闪闪亮晶晶！",
+                "breakdown": "nine 中 i 发 /aɪ/，末尾 e 不发音。",
+                "actionChallenge": "画九颗星星，说 nine!",
+                "audio": "audio/mnemonics/u3_nine.mp3"
+              }
+            }
+          ],
+          "id": "p27_s9",
+          "audioId": "s_u3_edcd8e701a2d"
+        },
+        {
+          "text": "ten",
+          "trans": "十",
+          "box": {
+            "left": 79.127,
+            "top": 19.718,
+            "width": 4.906,
+            "height": 2.909
+          },
+          "words": [
+            {
+              "text": "ten",
+              "cleanText": "ten",
+              "box": {
+                "left": 79.127,
+                "top": 19.718,
+                "width": 4.906,
+                "height": 2.909
+              },
+              "phonetic": "/ten/",
+              "trans": "十",
+              "audioId": "w_ten",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "ten"
+                ],
+                "formula": "两只小手 ten，十根手指全展开！",
+                "breakdown": "ten 中 e 发短音 /e/，与 pen 和 red 中的 e 相同。",
+                "actionChallenge": "展开双手十根手指，说 ten!",
+                "audio": "audio/mnemonics/u3_ten.mp3"
+              }
+            }
+          ],
+          "id": "p27_s10",
+          "audioId": "s_u3_e4432baa9081"
+        },
+        {
+          "text": "4 Work in pairs. Play the game.",
+          "trans": "4 两人一组，玩游戏。",
+          "box": {
+            "left": 13.406,
+            "top": 64.029,
+            "width": 50.897,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "4",
+              "cleanText": "4",
+              "box": {
+                "left": 13.406,
+                "top": 64.173,
+                "width": 1.821,
+                "height": 2.909
+              },
+              "phonetic": "/fɔː(r)/",
+              "trans": "四",
+              "audioId": "w_four",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "four"
+                ],
+                "formula": "桌子四条腿 four，稳稳站在地面上！",
+                "breakdown": "four 的发音是 /fɔː/，开始时上齿轻碰下唇。",
+                "actionChallenge": "数一数桌腿，说 four!",
+                "audio": "audio/mnemonics/u3_four.mp3"
+              }
+            },
+            {
+              "text": "Work",
+              "cleanText": "Work",
+              "box": {
+                "left": 18.377,
+                "top": 64.223,
+                "width": 8.539,
+                "height": 3.091
+              },
+              "phonetic": "/wɜːk/",
+              "trans": "练习",
+              "audioId": "w_work"
+            },
+            {
+              "text": "in",
+              "cleanText": "in",
+              "box": {
+                "left": 27.574,
+                "top": 64.223,
+                "width": 2.931,
+                "height": 3.091
+              },
+              "phonetic": "/ɪn/",
+              "trans": "在……中",
+              "audioId": "w_in"
+            },
+            {
+              "text": "pairs.",
+              "cleanText": "pairs",
+              "box": {
+                "left": 31.163,
+                "top": 64.223,
+                "width": 7.946,
+                "height": 3.091
+              },
+              "phonetic": "/peəz/",
+              "trans": "搭档",
+              "audioId": "w_pairs"
+            },
+            {
+              "text": "Play",
+              "cleanText": "Play",
+              "box": {
+                "left": 40.765,
+                "top": 64.223,
+                "width": 6.918,
+                "height": 3.091
+              },
+              "phonetic": "/pleɪ/",
+              "trans": "玩；玩耍",
+              "audioId": "w_play",
+              "mnemonic": {
+                "type": "story",
+                "syllables": [
+                  "play"
+                ],
+                "formula": "完成作业真开心，奔向草地开怀 play！",
+                "breakdown": "p 像举起的小彩旗，lay 像躺在草地上看蓝天！",
+                "actionChallenge": "开心地蹦跳一下，拍拍手说 play！",
+                "audio": "audio/mnemonics/play.mp3"
+              }
+            },
+            {
+              "text": "the",
+              "cleanText": "the",
+              "box": {
+                "left": 48.341,
+                "top": 64.223,
+                "width": 5.219,
+                "height": 3.091
+              },
+              "phonetic": "/ðə/",
+              "trans": "这；那（定冠词）",
+              "audioId": "w_the"
+            },
+            {
+              "text": "game.",
+              "cleanText": "game",
+              "box": {
+                "left": 54.218,
+                "top": 64.223,
+                "width": 9.087,
+                "height": 3.091
+              },
+              "phonetic": "/ɡeɪm/",
+              "trans": "游戏",
+              "audioId": "w_u3_game"
+            }
+          ],
+          "id": "p27_s11",
+          "audioId": "s_u3_9370f45f9aca"
+        },
+        {
+          "text": "Five and three.",
+          "trans": "五和三。",
+          "box": {
+            "left": 33.771,
+            "top": 70.586,
+            "width": 15.913,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Five",
+              "cleanText": "Five",
+              "box": {
+                "left": 33.771,
+                "top": 70.586,
+                "width": 4.291,
+                "height": 2.536
+              },
+              "phonetic": "/faɪv/",
+              "trans": "五",
+              "audioId": "w_five",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "five"
+                ],
+                "formula": "五根手指 five，伸出小手打招呼！",
+                "breakdown": "five 中 i 发 /aɪ/，末尾 e 不发音。",
+                "actionChallenge": "张开五根手指，说 five!",
+                "audio": "audio/mnemonics/u3_five.mp3"
+              }
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 38.782,
+                "top": 70.586,
+                "width": 4.069,
+                "height": 2.536
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "three.",
+              "cleanText": "three",
+              "box": {
+                "left": 43.573,
+                "top": 70.586,
+                "width": 5.562,
+                "height": 2.536
+              },
+              "phonetic": "/θriː/",
+              "trans": "三",
+              "audioId": "w_three",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "three"
+                ],
+                "formula": "三片花瓣 three，小花开得真美丽！",
+                "breakdown": "three 中的 th 发 /θ/，舌尖轻轻放在上下齿之间。",
+                "actionChallenge": "伸出三根手指，说 three!",
+                "audio": "audio/mnemonics/u3_three.mp3"
+              }
+            }
+          ],
+          "id": "p27_s12",
+          "audioId": "s_u3_0f90be0f8380"
+        },
+        {
+          "text": "Eight.",
+          "trans": "八。",
+          "box": {
+            "left": 61.268,
+            "top": 71.77,
+            "width": 6.065,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Eight.",
+              "cleanText": "Eight",
+              "box": {
+                "left": 61.268,
+                "top": 71.77,
+                "width": 5.429,
+                "height": 2.536
+              },
+              "phonetic": "/eɪt/",
+              "trans": "八",
+              "audioId": "w_eight",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "eight"
+                ],
+                "formula": "八只小鸭 eight，排队游过小池塘！",
+                "breakdown": "eight 中 eigh 发 /eɪ/，gh 不单独发音。",
+                "actionChallenge": "数八个小物品，说 eight!",
+                "audio": "audio/mnemonics/u3_eight.mp3"
+              }
+            }
+          ],
+          "id": "p27_s13",
+          "audioId": "s_u3_ef1fc97b3963"
+        },
+        {
+          "text": "1",
+          "trans": "one：一",
+          "box": {
+            "left": 61.82,
+            "top": 28.864,
+            "width": 6.384,
+            "height": 7.483
+          },
+          "words": [
+            {
+              "text": "1",
+              "cleanText": "1",
+              "box": {
+                "left": 61.82,
+                "top": 28.864,
+                "width": 6.384,
+                "height": 7.483
+              },
+              "phonetic": "/wʌn/",
+              "trans": "一",
+              "audioId": "w_one",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "one"
+                ],
+                "formula": "一根手指 one，一个太阳挂天边！",
+                "breakdown": "one 的发音是 /wʌn/，用一根手指把声音和数量连起来。",
+                "actionChallenge": "伸出一根手指，说 one!",
+                "audio": "audio/mnemonics/u3_one.mp3"
+              }
+            }
+          ],
+          "id": "p27_s14",
+          "audioId": "s_u3_7692c3ad3540"
+        },
+        {
+          "text": "2",
+          "trans": "two：二",
+          "box": {
+            "left": 24.862,
+            "top": 54.401,
+            "width": 10.079,
+            "height": 7.602
+          },
+          "words": [
+            {
+              "text": "2",
+              "cleanText": "2",
+              "box": {
+                "left": 24.862,
+                "top": 54.401,
+                "width": 10.079,
+                "height": 7.602
+              },
+              "phonetic": "/tuː/",
+              "trans": "二",
+              "audioId": "w_two",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "two"
+                ],
+                "formula": "两只眼睛 two，两只耳朵听一听！",
+                "breakdown": "two 中的 w 不发音，结尾发 /uː/。",
+                "actionChallenge": "伸出两根手指，说 two!",
+                "audio": "audio/mnemonics/u3_two.mp3"
+              }
+            }
+          ],
+          "id": "p27_s15",
+          "audioId": "s_u3_3fc4ccfe7458"
+        },
+        {
+          "text": "3",
+          "trans": "three：三",
+          "box": {
+            "left": 47.541,
+            "top": 34.921,
+            "width": 7.56,
+            "height": 7.008
+          },
+          "words": [
+            {
+              "text": "3",
+              "cleanText": "3",
+              "box": {
+                "left": 47.541,
+                "top": 34.921,
+                "width": 7.56,
+                "height": 7.008
+              },
+              "phonetic": "/θriː/",
+              "trans": "三",
+              "audioId": "w_three",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "three"
+                ],
+                "formula": "三片花瓣 three，小花开得真美丽！",
+                "breakdown": "three 中的 th 发 /θ/，舌尖轻轻放在上下齿之间。",
+                "actionChallenge": "伸出三根手指，说 three!",
+                "audio": "audio/mnemonics/u3_three.mp3"
+              }
+            }
+          ],
+          "id": "p27_s16",
+          "audioId": "s_u3_8b5b9db0c13d"
+        },
+        {
+          "text": "4",
+          "trans": "four：四",
+          "box": {
+            "left": 63.164,
+            "top": 54.045,
+            "width": 9.071,
+            "height": 7.483
+          },
+          "words": [
+            {
+              "text": "4",
+              "cleanText": "4",
+              "box": {
+                "left": 63.164,
+                "top": 54.045,
+                "width": 9.071,
+                "height": 7.483
+              },
+              "phonetic": "/fɔː(r)/",
+              "trans": "四",
+              "audioId": "w_four",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "four"
+                ],
+                "formula": "桌子四条腿 four，稳稳站在地面上！",
+                "breakdown": "four 的发音是 /fɔː/，开始时上齿轻碰下唇。",
+                "actionChallenge": "数一数桌腿，说 four!",
+                "audio": "audio/mnemonics/u3_four.mp3"
+              }
+            }
+          ],
+          "id": "p27_s17",
+          "audioId": "s_u3_04efaf080f5a"
+        },
+        {
+          "text": "5",
+          "trans": "five：五",
+          "box": {
+            "left": 36.454,
+            "top": 42.523,
+            "width": 7.056,
+            "height": 7.008
+          },
+          "words": [
+            {
+              "text": "5",
+              "cleanText": "5",
+              "box": {
+                "left": 36.454,
+                "top": 42.523,
+                "width": 7.056,
+                "height": 7.008
+              },
+              "phonetic": "/faɪv/",
+              "trans": "五",
+              "audioId": "w_five",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "five"
+                ],
+                "formula": "五根手指 five，伸出小手打招呼！",
+                "breakdown": "five 中 i 发 /aɪ/，末尾 e 不发音。",
+                "actionChallenge": "张开五根手指，说 five!",
+                "audio": "audio/mnemonics/u3_five.mp3"
+              }
+            }
+          ],
+          "id": "p27_s18",
+          "audioId": "s_u3_ef2d127de37b"
+        },
+        {
+          "text": "6",
+          "trans": "six：六",
+          "box": {
+            "left": 35.11,
+            "top": 28.27,
+            "width": 8.567,
+            "height": 7.127
+          },
+          "words": [
+            {
+              "text": "6",
+              "cleanText": "6",
+              "box": {
+                "left": 35.11,
+                "top": 28.27,
+                "width": 8.567,
+                "height": 7.127
+              },
+              "phonetic": "/sɪks/",
+              "trans": "六",
+              "audioId": "w_six",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "six"
+                ],
+                "formula": "六个点点 six，数数骰子这一面！",
+                "breakdown": "six 中 i 发 /ɪ/，x 发 /ks/。",
+                "actionChallenge": "画六个点，数到 six!",
+                "audio": "audio/mnemonics/u3_six.mp3"
+              }
+            }
+          ],
+          "id": "p27_s19",
+          "audioId": "s_u3_e7f6c011776e"
+        },
+        {
+          "text": "7",
+          "trans": "seven：七",
+          "box": {
+            "left": 78.787,
+            "top": 51.313,
+            "width": 9.407,
+            "height": 7.127
+          },
+          "words": [
+            {
+              "text": "7",
+              "cleanText": "7",
+              "box": {
+                "left": 78.787,
+                "top": 51.313,
+                "width": 9.407,
+                "height": 7.127
+              },
+              "phonetic": "/ˈsevn/",
+              "trans": "七",
+              "audioId": "w_seven",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "sev",
+                  "en"
+                ],
+                "formula": "一周七天 seven，每天学习一点点！",
+                "breakdown": "seven 有两个音节，重音在第一个音节。",
+                "actionChallenge": "数一数一周的七天，说 seven!",
+                "audio": "audio/mnemonics/u3_seven.mp3"
+              }
+            }
+          ],
+          "id": "p27_s20",
+          "audioId": "s_u3_3ba8d02b16fd"
+        },
+        {
+          "text": "8",
+          "trans": "eight：八",
+          "box": {
+            "left": 18.311,
+            "top": 44.78,
+            "width": 9.239,
+            "height": 7.246
+          },
+          "words": [
+            {
+              "text": "8",
+              "cleanText": "8",
+              "box": {
+                "left": 18.311,
+                "top": 44.78,
+                "width": 9.239,
+                "height": 7.246
+              },
+              "phonetic": "/eɪt/",
+              "trans": "八",
+              "audioId": "w_eight",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "eight"
+                ],
+                "formula": "八只小鸭 eight，排队游过小池塘！",
+                "breakdown": "eight 中 eigh 发 /eɪ/，gh 不单独发音。",
+                "actionChallenge": "数八个小物品，说 eight!",
+                "audio": "audio/mnemonics/u3_eight.mp3"
+              }
+            }
+          ],
+          "id": "p27_s21",
+          "audioId": "s_u3_2c624232cdd2"
+        },
+        {
+          "text": "9",
+          "trans": "nine：九",
+          "box": {
+            "left": 47.037,
+            "top": 50.363,
+            "width": 8.735,
+            "height": 7.364
+          },
+          "words": [
+            {
+              "text": "9",
+              "cleanText": "9",
+              "box": {
+                "left": 47.037,
+                "top": 50.363,
+                "width": 8.735,
+                "height": 7.364
+              },
+              "phonetic": "/naɪn/",
+              "trans": "九",
+              "audioId": "w_nine",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "nine"
+                ],
+                "formula": "九颗星星 nine，夜空闪闪亮晶晶！",
+                "breakdown": "nine 中 i 发 /aɪ/，末尾 e 不发音。",
+                "actionChallenge": "画九颗星星，说 nine!",
+                "audio": "audio/mnemonics/u3_nine.mp3"
+              }
+            }
+          ],
+          "id": "p27_s22",
+          "audioId": "s_u3_19581e27de7c"
+        },
+        {
+          "text": "10",
+          "trans": "ten：十",
+          "box": {
+            "left": 58.796,
+            "top": 41.692,
+            "width": 15.287,
+            "height": 7.602
+          },
+          "words": [
+            {
+              "text": "10",
+              "cleanText": "10",
+              "box": {
+                "left": 58.796,
+                "top": 41.692,
+                "width": 15.287,
+                "height": 7.602
+              },
+              "phonetic": "/ten/",
+              "trans": "十",
+              "audioId": "w_ten",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "ten"
+                ],
+                "formula": "两只小手 ten，十根手指全展开！",
+                "breakdown": "ten 中 e 发短音 /e/，与 pen 和 red 中的 e 相同。",
+                "actionChallenge": "展开双手十根手指，说 ten!",
+                "audio": "audio/mnemonics/u3_ten.mp3"
+              }
+            }
+          ],
+          "id": "p27_s23",
+          "audioId": "s_u3_4a44dc153642"
+        }
+      ]
+    },
+    {
+      "pageNumber": 24,
+      "pageIndex": 28,
+      "title": "Unit 3 - Story time: The ducks (Part 1)",
+      "image": "pages/page_28.png",
+      "sentences": [
+        {
+          "text": "The ducks",
+          "trans": "鸭子们",
+          "box": {
+            "left": 41.122,
+            "top": 3.023,
+            "width": 35.127,
+            "height": 9.882
+          },
+          "words": [
+            {
+              "text": "The",
+              "cleanText": "The",
+              "box": {
+                "left": 41.122,
+                "top": 3.543,
+                "width": 13.489,
+                "height": 9.331
+              },
+              "phonetic": "/ðə/",
+              "trans": "这；那（定冠词）",
+              "audioId": "w_the"
+            },
+            {
+              "text": "ducks",
+              "cleanText": "ducks",
+              "box": {
+                "left": 56.648,
+                "top": 3.023,
+                "width": 19.6,
+                "height": 9.882
+              },
+              "phonetic": "/dʌks/",
+              "trans": "鸭子（复数）",
+              "audioId": "w_u3_ducks",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "ducks"
+                ],
+                "formula": "小鸭 ducks 排排游，一只两只数清楚！",
+                "breakdown": "duck 是一只鸭子，加 s 变成 ducks，结尾发 /s/。",
+                "actionChallenge": "模仿小鸭，问 How many ducks?",
+                "audio": "audio/mnemonics/u3_ducks.mp3"
+              }
+            }
+          ],
+          "id": "p28_s0",
+          "audioId": "s_u3_77e08bbc78aa"
+        },
+        {
+          "text": "5 Read the story.",
+          "trans": "5 读一读这个故事。",
+          "box": {
+            "left": 11.244,
+            "top": 8.824,
+            "width": 28.535,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "5",
+              "cleanText": "5",
+              "box": {
+                "left": 11.244,
+                "top": 8.968,
+                "width": 1.821,
+                "height": 2.909
+              },
+              "phonetic": "/faɪv/",
+              "trans": "五",
+              "audioId": "w_five",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "five"
+                ],
+                "formula": "五根手指 five，伸出小手打招呼！",
+                "breakdown": "five 中 i 发 /aɪ/，末尾 e 不发音。",
+                "actionChallenge": "张开五根手指，说 five!",
+                "audio": "audio/mnemonics/u3_five.mp3"
+              }
+            },
+            {
+              "text": "Read",
+              "cleanText": "Read",
+              "box": {
+                "left": 16.215,
+                "top": 9.018,
+                "width": 8.14,
+                "height": 3.091
+              },
+              "phonetic": "/riːd/",
+              "trans": "读",
+              "audioId": "w_read"
+            },
+            {
+              "text": "the",
+              "cleanText": "the",
+              "box": {
+                "left": 25.013,
+                "top": 9.018,
+                "width": 5.219,
+                "height": 3.091
+              },
+              "phonetic": "/ðə/",
+              "trans": "这；那（定冠词）",
+              "audioId": "w_the"
+            },
+            {
+              "text": "story.",
+              "cleanText": "story",
+              "box": {
+                "left": 30.89,
+                "top": 9.018,
+                "width": 8.02,
+                "height": 3.091
+              },
+              "phonetic": "/ˈstɔːri/",
+              "trans": "故事",
+              "audioId": "w_story"
+            }
+          ],
+          "id": "p28_s1",
+          "audioId": "s_u3_a6d519a9c5c7"
+        },
+        {
+          "text": "The show is about to begin.",
+          "trans": "演出就要开始了。",
+          "box": {
+            "left": 10.899,
+            "top": 20.492,
+            "width": 16.264,
+            "height": 5.099
+          },
+          "words": [
+            {
+              "text": "The",
+              "cleanText": "The",
+              "box": {
+                "left": 12.69,
+                "top": 20.492,
+                "width": 4.153,
+                "height": 2.536
+              },
+              "phonetic": "/ðə/",
+              "trans": "这；那（定冠词）",
+              "audioId": "w_the"
+            },
+            {
+              "text": "show",
+              "cleanText": "show",
+              "box": {
+                "left": 17.587,
+                "top": 20.492,
+                "width": 5.578,
+                "height": 2.536
+              },
+              "phonetic": "/ʃəʊ/",
+              "trans": "演出；展示",
+              "audioId": "w_show"
+            },
+            {
+              "text": "is",
+              "cleanText": "is",
+              "box": {
+                "left": 23.908,
+                "top": 20.492,
+                "width": 1.628,
+                "height": 2.536
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is"
+            },
+            {
+              "text": "about",
+              "cleanText": "about",
+              "box": {
+                "left": 10.899,
+                "top": 23.055,
+                "width": 6.207,
+                "height": 2.536
+              },
+              "phonetic": "/əˈbaʊt/",
+              "trans": "关于",
+              "audioId": "w_u2_about"
+            },
+            {
+              "text": "to",
+              "cleanText": "to",
+              "box": {
+                "left": 17.85,
+                "top": 23.055,
+                "width": 2.148,
+                "height": 2.536
+              },
+              "phonetic": "/tuː/",
+              "trans": "到；用于动词前",
+              "audioId": "w_to"
+            },
+            {
+              "text": "begin.",
+              "cleanText": "begin",
+              "box": {
+                "left": 20.742,
+                "top": 23.055,
+                "width": 5.869,
+                "height": 2.536
+              },
+              "phonetic": "/bɪˈɡɪn/",
+              "trans": "开始",
+              "audioId": "w_begin",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "be",
+                  "gin"
+                ],
+                "formula": "倒数三二一，Let's begin 立即开始！",
+                "breakdown": "be (必) + gin (劲)，必须加把劲，马上就要开始啦！",
+                "actionChallenge": "拍拍手倒数 3-2-1，大喊 begin！",
+                "audio": "audio/mnemonics/begin.mp3"
+              }
+            }
+          ],
+          "id": "p28_s2",
+          "audioId": "s_u3_77b99dbfd991"
+        },
+        {
+          "text": "Dad, what's wrong?",
+          "trans": "爸爸，怎么了？",
+          "box": {
+            "left": 67.576,
+            "top": 12.865,
+            "width": 21.358,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Dad,",
+              "cleanText": "Dad",
+              "box": {
+                "left": 67.576,
+                "top": 12.865,
+                "width": 4.482,
+                "height": 2.536
+              },
+              "phonetic": "/dæd/",
+              "trans": "爸爸",
+              "audioId": "w_u3_dad"
+            },
+            {
+              "text": "what's",
+              "cleanText": "what's",
+              "box": {
+                "left": 73.336,
+                "top": 12.865,
+                "width": 6.882,
+                "height": 2.536
+              },
+              "phonetic": "/wɒts/",
+              "trans": "是什么",
+              "audioId": "w_whats"
+            },
+            {
+              "text": "wrong?",
+              "cleanText": "wrong",
+              "box": {
+                "left": 80.962,
+                "top": 12.865,
+                "width": 6.962,
+                "height": 2.536
+              },
+              "phonetic": "/rɒŋ/",
+              "trans": "不对的；出问题的",
+              "audioId": "w_u3_wrong"
+            }
+          ],
+          "id": "p28_s3",
+          "audioId": "s_u3_6b20bc9fb88b"
+        },
+        {
+          "text": "Dad, please hurry up.",
+          "trans": "爸爸，请快一点。",
+          "box": {
+            "left": 38.214,
+            "top": 23.061,
+            "width": 23.445,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Dad,",
+              "cleanText": "Dad",
+              "box": {
+                "left": 38.214,
+                "top": 23.061,
+                "width": 4.465,
+                "height": 2.536
+              },
+              "phonetic": "/dæd/",
+              "trans": "爸爸",
+              "audioId": "w_u3_dad"
+            },
+            {
+              "text": "please",
+              "cleanText": "please",
+              "box": {
+                "left": 43.932,
+                "top": 23.061,
+                "width": 6.824,
+                "height": 2.536
+              },
+              "phonetic": "/pliːz/",
+              "trans": "请",
+              "audioId": "w_u3_please"
+            },
+            {
+              "text": "hurry",
+              "cleanText": "hurry",
+              "box": {
+                "left": 51.482,
+                "top": 23.061,
+                "width": 6.236,
+                "height": 2.536
+              },
+              "phonetic": "/ˈhʌri/",
+              "trans": "赶快",
+              "audioId": "w_u3_hurry"
+            },
+            {
+              "text": "up.",
+              "cleanText": "up",
+              "box": {
+                "left": 58.444,
+                "top": 23.061,
+                "width": 2.735,
+                "height": 2.536
+              },
+              "phonetic": "/ʌp/",
+              "trans": "向上；hurry up 表示快一点",
+              "audioId": "w_u3_up"
+            }
+          ],
+          "id": "p28_s4",
+          "audioId": "s_u3_ba10c332eb24"
+        },
+        {
+          "text": "Look!",
+          "trans": "看！",
+          "box": {
+            "left": 76.451,
+            "top": 20.966,
+            "width": 5.718,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Look!",
+              "cleanText": "Look",
+              "box": {
+                "left": 76.451,
+                "top": 20.966,
+                "width": 5.08,
+                "height": 2.536
+              },
+              "phonetic": "/lʊk/",
+              "trans": "看",
+              "audioId": "w_look"
+            }
+          ],
+          "id": "p28_s5",
+          "audioId": "s_u3_2b2e6386fdfb"
+        },
+        {
+          "text": "I see ducks!",
+          "trans": "我看见鸭子了！",
+          "box": {
+            "left": 10.507,
+            "top": 40.171,
+            "width": 12.451,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "I",
+              "cleanText": "I",
+              "box": {
+                "left": 10.507,
+                "top": 40.184,
+                "width": 0.927,
+                "height": 2.434
+              },
+              "phonetic": "/aɪ/",
+              "trans": "我",
+              "audioId": "w_i"
+            },
+            {
+              "text": "see",
+              "cleanText": "see",
+              "box": {
+                "left": 12.137,
+                "top": 40.171,
+                "width": 3.349,
+                "height": 2.536
+              },
+              "phonetic": "/siː/",
+              "trans": "看见；明白",
+              "audioId": "w_see"
+            },
+            {
+              "text": "ducks!",
+              "cleanText": "ducks",
+              "box": {
+                "left": 16.19,
+                "top": 40.171,
+                "width": 6.207,
+                "height": 2.536
+              },
+              "phonetic": "/dʌks/",
+              "trans": "鸭子（复数）",
+              "audioId": "w_u3_ducks",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "ducks"
+                ],
+                "formula": "小鸭 ducks 排排游，一只两只数清楚！",
+                "breakdown": "duck 是一只鸭子，加 s 变成 ducks，结尾发 /s/。",
+                "actionChallenge": "模仿小鸭，问 How many ducks?",
+                "audio": "audio/mnemonics/u3_ducks.mp3"
+              }
+            }
+          ],
+          "id": "p28_s6",
+          "audioId": "s_u3_0913e7d6997c"
+        },
+        {
+          "text": "One, two, three, four, five, six, seven, eight, nine, ten!",
+          "trans": "一、二、三、四、五、六、七、八、九、十！",
+          "box": {
+            "left": 37.109,
+            "top": 45.236,
+            "width": 28.652,
+            "height": 5.099
+          },
+          "words": [
+            {
+              "text": "One,",
+              "cleanText": "One",
+              "box": {
+                "left": 37.255,
+                "top": 45.236,
+                "width": 4.442,
+                "height": 2.536
+              },
+              "phonetic": "/wʌn/",
+              "trans": "一",
+              "audioId": "w_one",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "one"
+                ],
+                "formula": "一根手指 one，一个太阳挂天边！",
+                "breakdown": "one 的发音是 /wʌn/，用一根手指把声音和数量连起来。",
+                "actionChallenge": "伸出一根手指，说 one!",
+                "audio": "audio/mnemonics/u3_one.mp3"
+              }
+            },
+            {
+              "text": "two,",
+              "cleanText": "two",
+              "box": {
+                "left": 42.979,
+                "top": 45.236,
+                "width": 4.039,
+                "height": 2.536
+              },
+              "phonetic": "/tuː/",
+              "trans": "二",
+              "audioId": "w_two",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "two"
+                ],
+                "formula": "两只眼睛 two，两只耳朵听一听！",
+                "breakdown": "two 中的 w 不发音，结尾发 /uː/。",
+                "actionChallenge": "伸出两根手指，说 two!",
+                "audio": "audio/mnemonics/u3_two.mp3"
+              }
+            },
+            {
+              "text": "three,",
+              "cleanText": "three",
+              "box": {
+                "left": 48.256,
+                "top": 45.236,
+                "width": 5.606,
+                "height": 2.536
+              },
+              "phonetic": "/θriː/",
+              "trans": "三",
+              "audioId": "w_three",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "three"
+                ],
+                "formula": "三片花瓣 three，小花开得真美丽！",
+                "breakdown": "three 中的 th 发 /θ/，舌尖轻轻放在上下齿之间。",
+                "actionChallenge": "伸出三根手指，说 three!",
+                "audio": "audio/mnemonics/u3_three.mp3"
+              }
+            },
+            {
+              "text": "four,",
+              "cleanText": "four",
+              "box": {
+                "left": 55.144,
+                "top": 45.236,
+                "width": 4.434,
+                "height": 2.536
+              },
+              "phonetic": "/fɔː(r)/",
+              "trans": "四",
+              "audioId": "w_four",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "four"
+                ],
+                "formula": "桌子四条腿 four，稳稳站在地面上！",
+                "breakdown": "four 的发音是 /fɔː/，开始时上齿轻碰下唇。",
+                "actionChallenge": "数一数桌腿，说 four!",
+                "audio": "audio/mnemonics/u3_four.mp3"
+              }
+            },
+            {
+              "text": "five,",
+              "cleanText": "five",
+              "box": {
+                "left": 60.667,
+                "top": 45.236,
+                "width": 3.813,
+                "height": 2.536
+              },
+              "phonetic": "/faɪv/",
+              "trans": "五",
+              "audioId": "w_five",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "five"
+                ],
+                "formula": "五根手指 five，伸出小手打招呼！",
+                "breakdown": "five 中 i 发 /aɪ/，末尾 e 不发音。",
+                "actionChallenge": "张开五根手指，说 five!",
+                "audio": "audio/mnemonics/u3_five.mp3"
+              }
+            },
+            {
+              "text": "six,",
+              "cleanText": "six",
+              "box": {
+                "left": 37.109,
+                "top": 47.799,
+                "width": 2.86,
+                "height": 2.536
+              },
+              "phonetic": "/sɪks/",
+              "trans": "六",
+              "audioId": "w_six",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "six"
+                ],
+                "formula": "六个点点 six，数数骰子这一面！",
+                "breakdown": "six 中 i 发 /ɪ/，x 发 /ks/。",
+                "actionChallenge": "画六个点，数到 six!",
+                "audio": "audio/mnemonics/u3_six.mp3"
+              }
+            },
+            {
+              "text": "seven,",
+              "cleanText": "seven",
+              "box": {
+                "left": 41.262,
+                "top": 47.799,
+                "width": 5.978,
+                "height": 2.536
+              },
+              "phonetic": "/ˈsevn/",
+              "trans": "七",
+              "audioId": "w_seven",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "sev",
+                  "en"
+                ],
+                "formula": "一周七天 seven，每天学习一点点！",
+                "breakdown": "seven 有两个音节，重音在第一个音节。",
+                "actionChallenge": "数一数一周的七天，说 seven!",
+                "audio": "audio/mnemonics/u3_seven.mp3"
+              }
+            },
+            {
+              "text": "eight,",
+              "cleanText": "eight",
+              "box": {
+                "left": 48.513,
+                "top": 47.799,
+                "width": 5.295,
+                "height": 2.536
+              },
+              "phonetic": "/eɪt/",
+              "trans": "八",
+              "audioId": "w_eight",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "eight"
+                ],
+                "formula": "八只小鸭 eight，排队游过小池塘！",
+                "breakdown": "eight 中 eigh 发 /eɪ/，gh 不单独发音。",
+                "actionChallenge": "数八个小物品，说 eight!",
+                "audio": "audio/mnemonics/u3_eight.mp3"
+              }
+            },
+            {
+              "text": "nine,",
+              "cleanText": "nine",
+              "box": {
+                "left": 55.17,
+                "top": 47.799,
+                "width": 4.562,
+                "height": 2.536
+              },
+              "phonetic": "/naɪn/",
+              "trans": "九",
+              "audioId": "w_nine",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "nine"
+                ],
+                "formula": "九颗星星 nine，夜空闪闪亮晶晶！",
+                "breakdown": "nine 中 i 发 /aɪ/，末尾 e 不发音。",
+                "actionChallenge": "画九颗星星，说 nine!",
+                "audio": "audio/mnemonics/u3_nine.mp3"
+              }
+            },
+            {
+              "text": "ten!",
+              "cleanText": "ten",
+              "box": {
+                "left": 61.013,
+                "top": 47.799,
+                "width": 3.412,
+                "height": 2.536
+              },
+              "phonetic": "/ten/",
+              "trans": "十",
+              "audioId": "w_ten",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "ten"
+                ],
+                "formula": "两只小手 ten，十根手指全展开！",
+                "breakdown": "ten 中 e 发短音 /e/，与 pen 和 red 中的 e 相同。",
+                "actionChallenge": "展开双手十根手指，说 ten!",
+                "audio": "audio/mnemonics/u3_ten.mp3"
+              }
+            }
+          ],
+          "id": "p28_s7",
+          "audioId": "s_u3_8ddf74a04abf"
+        },
+        {
+          "text": "Ducks! How many?",
+          "trans": "鸭子！有多少只？",
+          "box": {
+            "left": 18.529,
+            "top": 61.964,
+            "width": 21.613,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Ducks!",
+              "cleanText": "Ducks",
+              "box": {
+                "left": 19.264,
+                "top": 61.964,
+                "width": 6.696,
+                "height": 2.536
+              },
+              "phonetic": "/dʌks/",
+              "trans": "鸭子（复数）",
+              "audioId": "w_u3_ducks",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "ducks"
+                ],
+                "formula": "小鸭 ducks 排排游，一只两只数清楚！",
+                "breakdown": "duck 是一只鸭子，加 s 变成 ducks，结尾发 /s/。",
+                "actionChallenge": "模仿小鸭，问 How many ducks?",
+                "audio": "audio/mnemonics/u3_ducks.mp3"
+              }
+            },
+            {
+              "text": "How",
+              "cleanText": "How",
+              "box": {
+                "left": 27.253,
+                "top": 61.964,
+                "width": 4.908,
+                "height": 2.536
+              },
+              "phonetic": "/haʊ/",
+              "trans": "怎样",
+              "audioId": "w_how"
+            },
+            {
+              "text": "many?",
+              "cleanText": "many",
+              "box": {
+                "left": 32.885,
+                "top": 61.964,
+                "width": 6.264,
+                "height": 2.536
+              },
+              "phonetic": "/ˈmeni/",
+              "trans": "多少；许多",
+              "audioId": "w_u3_many",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "man",
+                  "y"
+                ],
+                "formula": "想问多少用 many，数一数就知道！",
+                "breakdown": "How many 用来问数量，后面接可数名词的复数形式。",
+                "actionChallenge": "指向几支笔，问 How many pens?",
+                "audio": "audio/mnemonics/u3_many.mp3"
+              }
+            }
+          ],
+          "id": "p28_s8",
+          "audioId": "s_u3_45ba8a321a34"
+        },
+        {
+          "text": "One, two, three, four, five, six.",
+          "trans": "一、二、三、四、五、六。",
+          "box": {
+            "left": 15.278,
+            "top": 77.088,
+            "width": 17.889,
+            "height": 5.099
+          },
+          "words": [
+            {
+              "text": "One,",
+              "cleanText": "One",
+              "box": {
+                "left": 15.278,
+                "top": 77.088,
+                "width": 4.442,
+                "height": 2.536
+              },
+              "phonetic": "/wʌn/",
+              "trans": "一",
+              "audioId": "w_one",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "one"
+                ],
+                "formula": "一根手指 one，一个太阳挂天边！",
+                "breakdown": "one 的发音是 /wʌn/，用一根手指把声音和数量连起来。",
+                "actionChallenge": "伸出一根手指，说 one!",
+                "audio": "audio/mnemonics/u3_one.mp3"
+              }
+            },
+            {
+              "text": "two,",
+              "cleanText": "two",
+              "box": {
+                "left": 21.002,
+                "top": 77.088,
+                "width": 4.039,
+                "height": 2.536
+              },
+              "phonetic": "/tuː/",
+              "trans": "二",
+              "audioId": "w_two",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "two"
+                ],
+                "formula": "两只眼睛 two，两只耳朵听一听！",
+                "breakdown": "two 中的 w 不发音，结尾发 /uː/。",
+                "actionChallenge": "伸出两根手指，说 two!",
+                "audio": "audio/mnemonics/u3_two.mp3"
+              }
+            },
+            {
+              "text": "three,",
+              "cleanText": "three",
+              "box": {
+                "left": 26.279,
+                "top": 77.088,
+                "width": 5.606,
+                "height": 2.536
+              },
+              "phonetic": "/θriː/",
+              "trans": "三",
+              "audioId": "w_three",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "three"
+                ],
+                "formula": "三片花瓣 three，小花开得真美丽！",
+                "breakdown": "three 中的 th 发 /θ/，舌尖轻轻放在上下齿之间。",
+                "actionChallenge": "伸出三根手指，说 three!",
+                "audio": "audio/mnemonics/u3_three.mp3"
+              }
+            },
+            {
+              "text": "four,",
+              "cleanText": "four",
+              "box": {
+                "left": 16.742,
+                "top": 79.651,
+                "width": 4.434,
+                "height": 2.536
+              },
+              "phonetic": "/fɔː(r)/",
+              "trans": "四",
+              "audioId": "w_four",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "four"
+                ],
+                "formula": "桌子四条腿 four，稳稳站在地面上！",
+                "breakdown": "four 的发音是 /fɔː/，开始时上齿轻碰下唇。",
+                "actionChallenge": "数一数桌腿，说 four!",
+                "audio": "audio/mnemonics/u3_four.mp3"
+              }
+            },
+            {
+              "text": "five,",
+              "cleanText": "five",
+              "box": {
+                "left": 22.266,
+                "top": 79.651,
+                "width": 3.813,
+                "height": 2.536
+              },
+              "phonetic": "/faɪv/",
+              "trans": "五",
+              "audioId": "w_five",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "five"
+                ],
+                "formula": "五根手指 five，伸出小手打招呼！",
+                "breakdown": "five 中 i 发 /aɪ/，末尾 e 不发音。",
+                "actionChallenge": "张开五根手指，说 five!",
+                "audio": "audio/mnemonics/u3_five.mp3"
+              }
+            },
+            {
+              "text": "six.",
+              "cleanText": "six",
+              "box": {
+                "left": 27.36,
+                "top": 79.651,
+                "width": 2.86,
+                "height": 2.536
+              },
+              "phonetic": "/sɪks/",
+              "trans": "六",
+              "audioId": "w_six",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "six"
+                ],
+                "formula": "六个点点 six，数数骰子这一面！",
+                "breakdown": "six 中 i 发 /ɪ/，x 发 /ks/。",
+                "actionChallenge": "画六个点，数到 six!",
+                "audio": "audio/mnemonics/u3_six.mp3"
+              }
+            }
+          ],
+          "id": "p28_s9",
+          "audioId": "s_u3_ff8685c92fad"
+        },
+        {
+          "text": "Only six?",
+          "trans": "只有六只？",
+          "box": {
+            "left": 77.176,
+            "top": 69.472,
+            "width": 9.873,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Only",
+              "cleanText": "Only",
+              "box": {
+                "left": 77.176,
+                "top": 69.472,
+                "width": 5.354,
+                "height": 2.536
+              },
+              "phonetic": "/ˈəʊnli/",
+              "trans": "只有；仅仅",
+              "audioId": "w_u2_only"
+            },
+            {
+              "text": "six?",
+              "cleanText": "six",
+              "box": {
+                "left": 83.234,
+                "top": 69.472,
+                "width": 2.82,
+                "height": 2.536
+              },
+              "phonetic": "/sɪks/",
+              "trans": "六",
+              "audioId": "w_six",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "six"
+                ],
+                "formula": "六个点点 six，数数骰子这一面！",
+                "breakdown": "six 中 i 发 /ɪ/，x 发 /ks/。",
+                "actionChallenge": "画六个点，数到 six!",
+                "audio": "audio/mnemonics/u3_six.mp3"
+              }
+            }
+          ],
+          "id": "p28_s10",
+          "audioId": "s_u3_d11420b92c02"
+        },
+        {
+          "text": "Let's get out and have a look.",
+          "trans": "我们下车看一看吧。",
+          "box": {
+            "left": 66.489,
+            "top": 86.718,
+            "width": 18.587,
+            "height": 5.099
+          },
+          "words": [
+            {
+              "text": "Let's",
+              "cleanText": "Let's",
+              "box": {
+                "left": 66.489,
+                "top": 86.718,
+                "width": 4.671,
+                "height": 2.536
+              },
+              "phonetic": "/lets/",
+              "trans": "让我们",
+              "audioId": "w_lets"
+            },
+            {
+              "text": "get",
+              "cleanText": "get",
+              "box": {
+                "left": 71.903,
+                "top": 86.718,
+                "width": 3.347,
+                "height": 2.536
+              },
+              "phonetic": "/ɡet/",
+              "trans": "到达；get out 表示出去或下车",
+              "audioId": "w_u3_get"
+            },
+            {
+              "text": "out",
+              "cleanText": "out",
+              "box": {
+                "left": 75.994,
+                "top": 86.718,
+                "width": 3.501,
+                "height": 2.536
+              },
+              "phonetic": "/aʊt/",
+              "trans": "出来",
+              "audioId": "w_out"
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 80.238,
+                "top": 86.718,
+                "width": 4.093,
+                "height": 2.536
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "have",
+              "cleanText": "have",
+              "box": {
+                "left": 68.754,
+                "top": 89.281,
+                "width": 5.083,
+                "height": 2.536
+              },
+              "phonetic": "/hæv/",
+              "trans": "有；have a look 表示看一看",
+              "audioId": "w_u3_have"
+            },
+            {
+              "text": "a",
+              "cleanText": "a",
+              "box": {
+                "left": 74.581,
+                "top": 89.281,
+                "width": 1.353,
+                "height": 2.536
+              },
+              "phonetic": "/eɪ/",
+              "trans": "字母 A",
+              "audioId": "w_u2_letter_a"
+            },
+            {
+              "text": "look.",
+              "cleanText": "look",
+              "box": {
+                "left": 76.671,
+                "top": 89.28,
+                "width": 4.606,
+                "height": 2.536
+              },
+              "phonetic": "/lʊk/",
+              "trans": "看",
+              "audioId": "w_look"
+            }
+          ],
+          "id": "p28_s11",
+          "audioId": "s_u3_7915c6a9fc0d"
+        }
+      ]
+    },
+    {
+      "pageNumber": 25,
+      "pageIndex": 29,
+      "title": "Unit 3 - Story time: The ducks (Part 2)",
+      "image": "pages/page_29.png",
+      "sentences": [
+        {
+          "text": "Let's help.",
+          "trans": "我们来帮忙吧。",
+          "box": {
+            "left": 11.243,
+            "top": 16.664,
+            "width": 10.414,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Let's",
+              "cleanText": "Let's",
+              "box": {
+                "left": 11.243,
+                "top": 16.664,
+                "width": 4.605,
+                "height": 2.536
+              },
+              "phonetic": "/lets/",
+              "trans": "让我们",
+              "audioId": "w_lets"
+            },
+            {
+              "text": "help.",
+              "cleanText": "help",
+              "box": {
+                "left": 16.557,
+                "top": 16.664,
+                "width": 4.625,
+                "height": 2.536
+              },
+              "phonetic": "/help/",
+              "trans": "帮助",
+              "audioId": "w_u3_help",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "help"
+                ],
+                "formula": "伸出小手 help，帮帮朋友真开心！",
+                "breakdown": "help 中 e 发 /e/，与 ten 中的 e 相同。",
+                "actionChallenge": "做伸手帮忙的动作，说 Let's help!",
+                "audio": "audio/mnemonics/u3_help.mp3"
+              }
+            }
+          ],
+          "id": "p29_s0",
+          "audioId": "s_u3_7065275f78d5"
+        },
+        {
+          "text": "OK.",
+          "trans": "好的。",
+          "box": {
+            "left": 28.214,
+            "top": 25.612,
+            "width": 4.047,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "OK.",
+              "cleanText": "OK",
+              "box": {
+                "left": 28.214,
+                "top": 25.612,
+                "width": 3.372,
+                "height": 2.536
+              },
+              "phonetic": "/ˌəʊˈkeɪ/",
+              "trans": "好的；顺利的",
+              "audioId": "w_ok"
+            }
+          ],
+          "id": "p29_s1",
+          "audioId": "s_u3_b814aabdde11"
+        },
+        {
+          "text": "Oh, no!",
+          "trans": "哦，不！",
+          "box": {
+            "left": 36.064,
+            "top": 14.043,
+            "width": 8.367,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Oh,",
+              "cleanText": "Oh",
+              "box": {
+                "left": 36.064,
+                "top": 14.043,
+                "width": 3.201,
+                "height": 2.536
+              },
+              "phonetic": "/əʊ/",
+              "trans": "哦",
+              "audioId": "w_u2_oh"
+            },
+            {
+              "text": "no!",
+              "cleanText": "no",
+              "box": {
+                "left": 40.478,
+                "top": 14.043,
+                "width": 2.669,
+                "height": 2.536
+              },
+              "phonetic": "/nəʊ/",
+              "trans": "不；不是",
+              "audioId": "w_u2_no"
+            }
+          ],
+          "id": "p29_s2",
+          "audioId": "s_u3_65bc5db552ba"
+        },
+        {
+          "text": "One, two, three, four!",
+          "trans": "一、二、三、四！",
+          "box": {
+            "left": 58.19,
+            "top": 13.518,
+            "width": 22.797,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "One,",
+              "cleanText": "One",
+              "box": {
+                "left": 58.19,
+                "top": 13.518,
+                "width": 4.425,
+                "height": 2.536
+              },
+              "phonetic": "/wʌn/",
+              "trans": "一",
+              "audioId": "w_one",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "one"
+                ],
+                "formula": "一根手指 one，一个太阳挂天边！",
+                "breakdown": "one 的发音是 /wʌn/，用一根手指把声音和数量连起来。",
+                "actionChallenge": "伸出一根手指，说 one!",
+                "audio": "audio/mnemonics/u3_one.mp3"
+              }
+            },
+            {
+              "text": "two,",
+              "cleanText": "two",
+              "box": {
+                "left": 63.87,
+                "top": 13.518,
+                "width": 4.025,
+                "height": 2.536
+              },
+              "phonetic": "/tuː/",
+              "trans": "二",
+              "audioId": "w_two",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "two"
+                ],
+                "formula": "两只眼睛 two，两只耳朵听一听！",
+                "breakdown": "two 中的 w 不发音，结尾发 /uː/。",
+                "actionChallenge": "伸出两根手指，说 two!",
+                "audio": "audio/mnemonics/u3_two.mp3"
+              }
+            },
+            {
+              "text": "three,",
+              "cleanText": "three",
+              "box": {
+                "left": 69.108,
+                "top": 13.518,
+                "width": 5.578,
+                "height": 2.536
+              },
+              "phonetic": "/θriː/",
+              "trans": "三",
+              "audioId": "w_three",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "three"
+                ],
+                "formula": "三片花瓣 three，小花开得真美丽！",
+                "breakdown": "three 中的 th 发 /θ/，舌尖轻轻放在上下齿之间。",
+                "actionChallenge": "伸出三根手指，说 three!",
+                "audio": "audio/mnemonics/u3_three.mp3"
+              }
+            },
+            {
+              "text": "four!",
+              "cleanText": "four",
+              "box": {
+                "left": 75.941,
+                "top": 13.518,
+                "width": 4.414,
+                "height": 2.536
+              },
+              "phonetic": "/fɔː(r)/",
+              "trans": "四",
+              "audioId": "w_four",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "four"
+                ],
+                "formula": "桌子四条腿 four，稳稳站在地面上！",
+                "breakdown": "four 的发音是 /fɔː/，开始时上齿轻碰下唇。",
+                "actionChallenge": "数一数桌腿，说 four!",
+                "audio": "audio/mnemonics/u3_four.mp3"
+              }
+            }
+          ],
+          "id": "p29_s3",
+          "audioId": "s_u3_9d551782157b"
+        },
+        {
+          "text": "Great!",
+          "trans": "太棒了！",
+          "box": {
+            "left": 60.223,
+            "top": 18.594,
+            "width": 7.336,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Great!",
+              "cleanText": "Great",
+              "box": {
+                "left": 60.223,
+                "top": 18.594,
+                "width": 6.684,
+                "height": 2.536
+              },
+              "phonetic": "/ɡreɪt/",
+              "trans": "很棒的",
+              "audioId": "w_u3_great"
+            }
+          ],
+          "id": "p29_s4",
+          "audioId": "s_u3_3765ea16037b"
+        },
+        {
+          "text": "Goodbye, ducks!",
+          "trans": "再见，鸭子们！",
+          "box": {
+            "left": 18.629,
+            "top": 42.512,
+            "width": 18.204,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Goodbye,",
+              "cleanText": "Goodbye",
+              "box": {
+                "left": 18.629,
+                "top": 42.512,
+                "width": 10.147,
+                "height": 2.536
+              },
+              "phonetic": "/ˌɡʊdˈbaɪ/",
+              "trans": "再见",
+              "audioId": "w_goodbye",
+              "mnemonic": {
+                "type": "action",
+                "syllables": [
+                  "good",
+                  "bye"
+                ],
+                "formula": "挥挥小手道声别，goodbye 下次再相见！",
+                "breakdown": "good (美好祝愿) + bye (再见)，祝你一切都好！",
+                "actionChallenge": "左右轻轻摆手，大声说 goodbye！",
+                "audio": "audio/mnemonics/goodbye.mp3"
+              }
+            },
+            {
+              "text": "ducks!",
+              "cleanText": "ducks",
+              "box": {
+                "left": 30.023,
+                "top": 42.512,
+                "width": 6.241,
+                "height": 2.536
+              },
+              "phonetic": "/dʌks/",
+              "trans": "鸭子（复数）",
+              "audioId": "w_u3_ducks",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "ducks"
+                ],
+                "formula": "小鸭 ducks 排排游，一只两只数清楚！",
+                "breakdown": "duck 是一只鸭子，加 s 变成 ducks，结尾发 /s/。",
+                "actionChallenge": "模仿小鸭，问 How many ducks?",
+                "audio": "audio/mnemonics/u3_ducks.mp3"
+              }
+            }
+          ],
+          "id": "p29_s5",
+          "audioId": "s_u3_eaf311d4d875"
+        },
+        {
+          "text": "Oh, we're late.",
+          "trans": "哦，我们迟到了。",
+          "box": {
+            "left": 12.857,
+            "top": 69.18,
+            "width": 15.336,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Oh,",
+              "cleanText": "Oh",
+              "box": {
+                "left": 12.857,
+                "top": 69.18,
+                "width": 3.212,
+                "height": 2.536
+              },
+              "phonetic": "/əʊ/",
+              "trans": "哦",
+              "audioId": "w_u2_oh"
+            },
+            {
+              "text": "we're",
+              "cleanText": "we're",
+              "box": {
+                "left": 17.32,
+                "top": 69.18,
+                "width": 5.538,
+                "height": 2.536
+              },
+              "phonetic": "/wɪə(r)/",
+              "trans": "我们是（we are 的缩写）",
+              "audioId": "w_u3_were"
+            },
+            {
+              "text": "late.",
+              "cleanText": "late",
+              "box": {
+                "left": 23.575,
+                "top": 69.18,
+                "width": 4.072,
+                "height": 2.536
+              },
+              "phonetic": "/leɪt/",
+              "trans": "迟到的",
+              "audioId": "w_u3_late",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "late"
+                ],
+                "formula": "赶到教室 late，时钟提醒别迟到！",
+                "breakdown": "late 中 a 发 /eɪ/，末尾 e 不发音。",
+                "actionChallenge": "指指想象的手表，说 We're late!",
+                "audio": "audio/mnemonics/u3_late.mp3"
+              }
+            }
+          ],
+          "id": "p29_s6",
+          "audioId": "s_u3_c9c903bee54d"
+        },
+        {
+          "text": "That's OK.",
+          "trans": "没关系。",
+          "box": {
+            "left": 51.878,
+            "top": 67.705,
+            "width": 12.142,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "That's",
+              "cleanText": "That's",
+              "box": {
+                "left": 51.878,
+                "top": 67.705,
+                "width": 6.607,
+                "height": 2.536
+              },
+              "phonetic": "/ðæts/",
+              "trans": "那是（that is 的缩写）",
+              "audioId": "w_u2_thats"
+            },
+            {
+              "text": "OK.",
+              "cleanText": "OK",
+              "box": {
+                "left": 59.229,
+                "top": 67.705,
+                "width": 3.372,
+                "height": 2.536
+              },
+              "phonetic": "/ˌəʊˈkeɪ/",
+              "trans": "好的；顺利的",
+              "audioId": "w_ok"
+            }
+          ],
+          "id": "p29_s7",
+          "audioId": "s_u3_7d6fdfc9205e"
+        },
+        {
+          "text": "The ducks are safe!",
+          "trans": "鸭子们安全了！",
+          "box": {
+            "left": 46.989,
+            "top": 70.268,
+            "width": 21.178,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "The",
+              "cleanText": "The",
+              "box": {
+                "left": 46.989,
+                "top": 70.268,
+                "width": 4.153,
+                "height": 2.536
+              },
+              "phonetic": "/ðə/",
+              "trans": "这；那（定冠词）",
+              "audioId": "w_the"
+            },
+            {
+              "text": "ducks",
+              "cleanText": "ducks",
+              "box": {
+                "left": 51.886,
+                "top": 70.268,
+                "width": 6.287,
+                "height": 2.536
+              },
+              "phonetic": "/dʌks/",
+              "trans": "鸭子（复数）",
+              "audioId": "w_u3_ducks",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "ducks"
+                ],
+                "formula": "小鸭 ducks 排排游，一只两只数清楚！",
+                "breakdown": "duck 是一只鸭子，加 s 变成 ducks，结尾发 /s/。",
+                "actionChallenge": "模仿小鸭，问 How many ducks?",
+                "audio": "audio/mnemonics/u3_ducks.mp3"
+              }
+            },
+            {
+              "text": "are",
+              "cleanText": "are",
+              "box": {
+                "left": 58.917,
+                "top": 70.268,
+                "width": 3.57,
+                "height": 2.536
+              },
+              "phonetic": "/ɑː(r)/",
+              "trans": "是",
+              "audioId": "w_are"
+            },
+            {
+              "text": "safe!",
+              "cleanText": "safe",
+              "box": {
+                "left": 63.23,
+                "top": 70.268,
+                "width": 4.353,
+                "height": 2.536
+              },
+              "phonetic": "/seɪf/",
+              "trans": "安全的",
+              "audioId": "w_u3_safe",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "safe"
+                ],
+                "formula": "小鸭上岸 safe，大家安心笑一笑！",
+                "breakdown": "safe 中 a 发 /eɪ/，末尾 e 不发音。",
+                "actionChallenge": "双手护住小鸭，说 The ducks are safe!",
+                "audio": "audio/mnemonics/u3_safe.mp3"
+              }
+            }
+          ],
+          "id": "p29_s8",
+          "audioId": "s_u3_e6cdbdcc63a2"
+        }
+      ]
+    },
+    {
+      "pageNumber": 26,
+      "pageIndex": 30,
+      "title": "Unit 3 - Practice: How many?",
+      "image": "pages/page_30.png",
+      "sentences": [
+        {
+          "text": "6 Look and say.",
+          "trans": "6 看一看，说一说。",
+          "box": {
+            "left": 11.244,
+            "top": 5.657,
+            "width": 26.412,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "6",
+              "cleanText": "6",
+              "box": {
+                "left": 11.244,
+                "top": 5.801,
+                "width": 1.821,
+                "height": 2.909
+              },
+              "phonetic": "/sɪks/",
+              "trans": "六",
+              "audioId": "w_six",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "six"
+                ],
+                "formula": "六个点点 six，数数骰子这一面！",
+                "breakdown": "six 中 i 发 /ɪ/，x 发 /ks/。",
+                "actionChallenge": "画六个点，数到 six!",
+                "audio": "audio/mnemonics/u3_six.mp3"
+              }
+            },
+            {
+              "text": "Look",
+              "cleanText": "Look",
+              "box": {
+                "left": 16.215,
+                "top": 5.851,
+                "width": 7.638,
+                "height": 3.091
+              },
+              "phonetic": "/lʊk/",
+              "trans": "看",
+              "audioId": "w_look"
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 24.511,
+                "top": 5.851,
+                "width": 6.208,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "say.",
+              "cleanText": "say",
+              "box": {
+                "left": 31.377,
+                "top": 5.851,
+                "width": 5.41,
+                "height": 3.091
+              },
+              "phonetic": "/seɪ/",
+              "trans": "说出",
+              "audioId": "w_say"
+            }
+          ],
+          "id": "p30_s0",
+          "audioId": "s_u3_f05004da5f1a"
+        },
+        {
+          "text": "7 Look, think and say. How many people are in the show?",
+          "trans": "7 看一看，想一想，说一说。演出中有多少人？",
+          "box": {
+            "left": 11.244,
+            "top": 57.289,
+            "width": 75.628,
+            "height": 6.175
+          },
+          "words": [
+            {
+              "text": "7",
+              "cleanText": "7",
+              "box": {
+                "left": 11.244,
+                "top": 57.433,
+                "width": 1.821,
+                "height": 2.909
+              },
+              "phonetic": "/ˈsevn/",
+              "trans": "七",
+              "audioId": "w_seven",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "sev",
+                  "en"
+                ],
+                "formula": "一周七天 seven，每天学习一点点！",
+                "breakdown": "seven 有两个音节，重音在第一个音节。",
+                "actionChallenge": "数一数一周的七天，说 seven!",
+                "audio": "audio/mnemonics/u3_seven.mp3"
+              }
+            },
+            {
+              "text": "Look,",
+              "cleanText": "Look",
+              "box": {
+                "left": 16.215,
+                "top": 57.484,
+                "width": 7.638,
+                "height": 3.091
+              },
+              "phonetic": "/lʊk/",
+              "trans": "看",
+              "audioId": "w_look"
+            },
+            {
+              "text": "think",
+              "cleanText": "think",
+              "box": {
+                "left": 25.525,
+                "top": 57.484,
+                "width": 8.179,
+                "height": 3.091
+              },
+              "phonetic": "/θɪŋk/",
+              "trans": "思考；想",
+              "audioId": "w_think",
+              "mnemonic": {
+                "type": "action",
+                "syllables": [
+                  "think"
+                ],
+                "formula": "小脑袋瓜转得快，think 动脑想办法！",
+                "breakdown": "th 轻咬舌头，ink 像智慧的墨水在脑海里涌现！",
+                "actionChallenge": "用食指轻轻点点太阳穴，说 think...",
+                "audio": "audio/mnemonics/think.mp3"
+              }
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 34.362,
+                "top": 57.484,
+                "width": 6.208,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "say.",
+              "cleanText": "say",
+              "box": {
+                "left": 41.228,
+                "top": 57.484,
+                "width": 5.41,
+                "height": 3.091
+              },
+              "phonetic": "/seɪ/",
+              "trans": "说出",
+              "audioId": "w_say"
+            },
+            {
+              "text": "How",
+              "cleanText": "How",
+              "box": {
+                "left": 48.166,
+                "top": 57.484,
+                "width": 7.427,
+                "height": 3.091
+              },
+              "phonetic": "/haʊ/",
+              "trans": "怎样",
+              "audioId": "w_how"
+            },
+            {
+              "text": "many",
+              "cleanText": "many",
+              "box": {
+                "left": 56.25,
+                "top": 57.484,
+                "width": 8.95,
+                "height": 3.091
+              },
+              "phonetic": "/ˈmeni/",
+              "trans": "多少；许多",
+              "audioId": "w_u3_many",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "man",
+                  "y"
+                ],
+                "formula": "想问多少用 many，数一数就知道！",
+                "breakdown": "How many 用来问数量，后面接可数名词的复数形式。",
+                "actionChallenge": "指向几支笔，问 How many pens?",
+                "audio": "audio/mnemonics/u3_many.mp3"
+              }
+            },
+            {
+              "text": "people",
+              "cleanText": "people",
+              "box": {
+                "left": 65.859,
+                "top": 57.484,
+                "width": 10.915,
+                "height": 3.091
+              },
+              "phonetic": "/ˈpiːpl/",
+              "trans": "人；人们",
+              "audioId": "w_u3_people",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "peo",
+                  "ple"
+                ],
+                "formula": "身边人们 people，一起看场好演出！",
+                "breakdown": "people 表示人们，通常按复数使用。",
+                "actionChallenge": "看看身边的人，问 How many people?",
+                "audio": "audio/mnemonics/u3_people.mp3"
+              }
+            },
+            {
+              "text": "are",
+              "cleanText": "are",
+              "box": {
+                "left": 77.432,
+                "top": 57.484,
+                "width": 5.193,
+                "height": 3.091
+              },
+              "phonetic": "/ɑː(r)/",
+              "trans": "是",
+              "audioId": "w_are"
+            },
+            {
+              "text": "in",
+              "cleanText": "in",
+              "box": {
+                "left": 83.283,
+                "top": 57.484,
+                "width": 2.931,
+                "height": 3.091
+              },
+              "phonetic": "/ɪn/",
+              "trans": "在……中",
+              "audioId": "w_in"
+            },
+            {
+              "text": "the",
+              "cleanText": "the",
+              "box": {
+                "left": 16.215,
+                "top": 60.373,
+                "width": 5.219,
+                "height": 3.091
+              },
+              "phonetic": "/ðə/",
+              "trans": "这；那（定冠词）",
+              "audioId": "w_the"
+            },
+            {
+              "text": "show?",
+              "cleanText": "show",
+              "box": {
+                "left": 22.092,
+                "top": 60.373,
+                "width": 8.422,
+                "height": 3.091
+              },
+              "phonetic": "/ʃəʊ/",
+              "trans": "演出；展示",
+              "audioId": "w_show"
+            }
+          ],
+          "id": "p30_s1",
+          "audioId": "s_u3_06b33fe63082"
+        },
+        {
+          "text": "How many little ducks?",
+          "trans": "有多少只小鸭子？",
+          "box": {
+            "left": 13.103,
+            "top": 14.135,
+            "width": 30.238,
+            "height": 8.433
+          },
+          "words": [
+            {
+              "text": "How",
+              "cleanText": "How",
+              "box": {
+                "left": 13.103,
+                "top": 15.085,
+                "width": 9.239,
+                "height": 3.445
+              },
+              "phonetic": "/haʊ/",
+              "trans": "怎样",
+              "audioId": "w_how"
+            },
+            {
+              "text": "many",
+              "cleanText": "many",
+              "box": {
+                "left": 23.351,
+                "top": 14.135,
+                "width": 12.095,
+                "height": 4.039
+              },
+              "phonetic": "/ˈmeni/",
+              "trans": "多少；许多",
+              "audioId": "w_u3_many",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "man",
+                  "y"
+                ],
+                "formula": "想问多少用 many，数一数就知道！",
+                "breakdown": "How many 用来问数量，后面接可数名词的复数形式。",
+                "actionChallenge": "指向几支笔，问 How many pens?",
+                "audio": "audio/mnemonics/u3_many.mp3"
+              }
+            },
+            {
+              "text": "little",
+              "cleanText": "little",
+              "box": {
+                "left": 17.303,
+                "top": 19.005,
+                "width": 9.911,
+                "height": 3.207
+              },
+              "phonetic": "/ˈlɪtl/",
+              "trans": "小的",
+              "audioId": "w_u2_little"
+            },
+            {
+              "text": "ducks?",
+              "cleanText": "ducks",
+              "box": {
+                "left": 27.718,
+                "top": 18.886,
+                "width": 15.623,
+                "height": 3.682
+              },
+              "phonetic": "/dʌks/",
+              "trans": "鸭子（复数）",
+              "audioId": "w_u3_ducks",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "ducks"
+                ],
+                "formula": "小鸭 ducks 排排游，一只两只数清楚！",
+                "breakdown": "duck 是一只鸭子，加 s 变成 ducks，结尾发 /s/。",
+                "actionChallenge": "模仿小鸭，问 How many ducks?",
+                "audio": "audio/mnemonics/u3_ducks.mp3"
+              }
+            }
+          ],
+          "id": "p30_s2",
+          "audioId": "s_u3_ec45db442eb4"
+        }
+      ]
+    },
+    {
+      "pageNumber": 27,
+      "pageIndex": 31,
+      "title": "Unit 3 - Language in use: Number puzzles & Phone numbers",
+      "image": "pages/page_31.png",
+      "sentences": [
+        {
+          "text": "8 Read, write and say. Then make a puzzle.",
+          "trans": "8 读一读，写一写，说一说，然后编一个数字谜题。",
+          "box": {
+            "left": 13.406,
+            "top": 10.247,
+            "width": 69.109,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "8",
+              "cleanText": "8",
+              "box": {
+                "left": 13.406,
+                "top": 10.391,
+                "width": 1.821,
+                "height": 2.909
+              },
+              "phonetic": "/eɪt/",
+              "trans": "八",
+              "audioId": "w_eight",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "eight"
+                ],
+                "formula": "八只小鸭 eight，排队游过小池塘！",
+                "breakdown": "eight 中 eigh 发 /eɪ/，gh 不单独发音。",
+                "actionChallenge": "数八个小物品，说 eight!",
+                "audio": "audio/mnemonics/u3_eight.mp3"
+              }
+            },
+            {
+              "text": "Read,",
+              "cleanText": "Read",
+              "box": {
+                "left": 18.377,
+                "top": 10.442,
+                "width": 8.101,
+                "height": 3.091
+              },
+              "phonetic": "/riːd/",
+              "trans": "读",
+              "audioId": "w_read"
+            },
+            {
+              "text": "write",
+              "cleanText": "write",
+              "box": {
+                "left": 28.096,
+                "top": 10.442,
+                "width": 8.189,
+                "height": 3.091
+              },
+              "phonetic": "/raɪt/",
+              "trans": "写字",
+              "audioId": "w_write",
+              "mnemonic": {
+                "type": "action",
+                "syllables": [
+                  "write"
+                ],
+                "formula": "握紧铅笔沙沙响，write 认真写名字！",
+                "breakdown": "开头的 w 不发音，rite 像笔尖在纸上流利滑过！",
+                "actionChallenge": "用食指在手心里一笔一划写字，大声说 write！",
+                "audio": "audio/mnemonics/write.mp3"
+              }
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 36.917,
+                "top": 10.442,
+                "width": 6.182,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "say.",
+              "cleanText": "say",
+              "box": {
+                "left": 43.731,
+                "top": 10.442,
+                "width": 5.385,
+                "height": 3.091
+              },
+              "phonetic": "/seɪ/",
+              "trans": "说出",
+              "audioId": "w_say"
+            },
+            {
+              "text": "Then",
+              "cleanText": "Then",
+              "box": {
+                "left": 50.603,
+                "top": 10.442,
+                "width": 7.689,
+                "height": 3.091
+              },
+              "phonetic": "/ðen/",
+              "trans": "然后",
+              "audioId": "w_then"
+            },
+            {
+              "text": "make",
+              "cleanText": "make",
+              "box": {
+                "left": 58.925,
+                "top": 10.442,
+                "width": 8.788,
+                "height": 3.091
+              },
+              "phonetic": "/meɪk/",
+              "trans": "制作",
+              "audioId": "w_make"
+            },
+            {
+              "text": "a",
+              "cleanText": "a",
+              "box": {
+                "left": 68.345,
+                "top": 10.442,
+                "width": 2.097,
+                "height": 3.091
+              },
+              "phonetic": "/eɪ/",
+              "trans": "字母 A",
+              "audioId": "w_u2_letter_a"
+            },
+            {
+              "text": "puzzle.",
+              "cleanText": "puzzle",
+              "box": {
+                "left": 71.075,
+                "top": 10.442,
+                "width": 10.455,
+                "height": 3.091
+              },
+              "phonetic": "/ˈpʌzl/",
+              "trans": "谜题",
+              "audioId": "w_u3_puzzle"
+            }
+          ],
+          "id": "p31_s0",
+          "audioId": "s_u3_74414598d74e"
+        },
+        {
+          "text": "1 3 5 7 9 7 5",
+          "trans": "一、三、五、七、九、七、五。",
+          "box": {
+            "left": 24.019,
+            "top": 20.435,
+            "width": 33.63,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "1",
+              "cleanText": "1",
+              "box": {
+                "left": 24.019,
+                "top": 20.435,
+                "width": 1.193,
+                "height": 2.546
+              },
+              "phonetic": "/wʌn/",
+              "trans": "一",
+              "audioId": "w_one",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "one"
+                ],
+                "formula": "一根手指 one，一个太阳挂天边！",
+                "breakdown": "one 的发音是 /wʌn/，用一根手指把声音和数量连起来。",
+                "actionChallenge": "伸出一根手指，说 one!",
+                "audio": "audio/mnemonics/u3_one.mp3"
+              }
+            },
+            {
+              "text": "3",
+              "cleanText": "3",
+              "box": {
+                "left": 29.359,
+                "top": 20.435,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/θriː/",
+              "trans": "三",
+              "audioId": "w_three",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "three"
+                ],
+                "formula": "三片花瓣 three，小花开得真美丽！",
+                "breakdown": "three 中的 th 发 /θ/，舌尖轻轻放在上下齿之间。",
+                "actionChallenge": "伸出三根手指，说 three!",
+                "audio": "audio/mnemonics/u3_three.mp3"
+              }
+            },
+            {
+              "text": "5",
+              "cleanText": "5",
+              "box": {
+                "left": 34.698,
+                "top": 20.435,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/faɪv/",
+              "trans": "五",
+              "audioId": "w_five",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "five"
+                ],
+                "formula": "五根手指 five，伸出小手打招呼！",
+                "breakdown": "five 中 i 发 /aɪ/，末尾 e 不发音。",
+                "actionChallenge": "张开五根手指，说 five!",
+                "audio": "audio/mnemonics/u3_five.mp3"
+              }
+            },
+            {
+              "text": "7",
+              "cleanText": "7",
+              "box": {
+                "left": 40.037,
+                "top": 20.435,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/ˈsevn/",
+              "trans": "七",
+              "audioId": "w_seven",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "sev",
+                  "en"
+                ],
+                "formula": "一周七天 seven，每天学习一点点！",
+                "breakdown": "seven 有两个音节，重音在第一个音节。",
+                "actionChallenge": "数一数一周的七天，说 seven!",
+                "audio": "audio/mnemonics/u3_seven.mp3"
+              }
+            },
+            {
+              "text": "9",
+              "cleanText": "9",
+              "box": {
+                "left": 45.377,
+                "top": 20.435,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/naɪn/",
+              "trans": "九",
+              "audioId": "w_nine",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "nine"
+                ],
+                "formula": "九颗星星 nine，夜空闪闪亮晶晶！",
+                "breakdown": "nine 中 i 发 /aɪ/，末尾 e 不发音。",
+                "actionChallenge": "画九颗星星，说 nine!",
+                "audio": "audio/mnemonics/u3_nine.mp3"
+              }
+            },
+            {
+              "text": "7",
+              "cleanText": "7",
+              "box": {
+                "left": 50.716,
+                "top": 20.435,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/ˈsevn/",
+              "trans": "七",
+              "audioId": "w_seven",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "sev",
+                  "en"
+                ],
+                "formula": "一周七天 seven，每天学习一点点！",
+                "breakdown": "seven 有两个音节，重音在第一个音节。",
+                "actionChallenge": "数一数一周的七天，说 seven!",
+                "audio": "audio/mnemonics/u3_seven.mp3"
+              }
+            },
+            {
+              "text": "5",
+              "cleanText": "5",
+              "box": {
+                "left": 56.055,
+                "top": 20.435,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/faɪv/",
+              "trans": "五",
+              "audioId": "w_five",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "five"
+                ],
+                "formula": "五根手指 five，伸出小手打招呼！",
+                "breakdown": "five 中 i 发 /aɪ/，末尾 e 不发音。",
+                "actionChallenge": "张开五根手指，说 five!",
+                "audio": "audio/mnemonics/u3_five.mp3"
+              }
+            }
+          ],
+          "id": "p31_s1",
+          "audioId": "s_u3_d4f3a52c7c3d"
+        },
+        {
+          "text": "1 4 7 10 7",
+          "trans": "一、四、七、十、七。",
+          "box": {
+            "left": 23.884,
+            "top": 24.566,
+            "width": 22.951,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "1",
+              "cleanText": "1",
+              "box": {
+                "left": 23.884,
+                "top": 24.566,
+                "width": 1.193,
+                "height": 2.546
+              },
+              "phonetic": "/wʌn/",
+              "trans": "一",
+              "audioId": "w_one",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "one"
+                ],
+                "formula": "一根手指 one，一个太阳挂天边！",
+                "breakdown": "one 的发音是 /wʌn/，用一根手指把声音和数量连起来。",
+                "actionChallenge": "伸出一根手指，说 one!",
+                "audio": "audio/mnemonics/u3_one.mp3"
+              }
+            },
+            {
+              "text": "4",
+              "cleanText": "4",
+              "box": {
+                "left": 29.223,
+                "top": 24.566,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/fɔː(r)/",
+              "trans": "四",
+              "audioId": "w_four",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "four"
+                ],
+                "formula": "桌子四条腿 four，稳稳站在地面上！",
+                "breakdown": "four 的发音是 /fɔː/，开始时上齿轻碰下唇。",
+                "actionChallenge": "数一数桌腿，说 four!",
+                "audio": "audio/mnemonics/u3_four.mp3"
+              }
+            },
+            {
+              "text": "7",
+              "cleanText": "7",
+              "box": {
+                "left": 34.563,
+                "top": 24.566,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/ˈsevn/",
+              "trans": "七",
+              "audioId": "w_seven",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "sev",
+                  "en"
+                ],
+                "formula": "一周七天 seven，每天学习一点点！",
+                "breakdown": "seven 有两个音节，重音在第一个音节。",
+                "actionChallenge": "数一数一周的七天，说 seven!",
+                "audio": "audio/mnemonics/u3_seven.mp3"
+              }
+            },
+            {
+              "text": "10",
+              "cleanText": "10",
+              "box": {
+                "left": 39.363,
+                "top": 24.566,
+                "width": 2.787,
+                "height": 2.546
+              },
+              "phonetic": "/ten/",
+              "trans": "十",
+              "audioId": "w_ten",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "ten"
+                ],
+                "formula": "两只小手 ten，十根手指全展开！",
+                "breakdown": "ten 中 e 发短音 /e/，与 pen 和 red 中的 e 相同。",
+                "actionChallenge": "展开双手十根手指，说 ten!",
+                "audio": "audio/mnemonics/u3_ten.mp3"
+              }
+            },
+            {
+              "text": "7",
+              "cleanText": "7",
+              "box": {
+                "left": 45.241,
+                "top": 24.566,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/ˈsevn/",
+              "trans": "七",
+              "audioId": "w_seven",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "sev",
+                  "en"
+                ],
+                "formula": "一周七天 seven，每天学习一点点！",
+                "breakdown": "seven 有两个音节，重音在第一个音节。",
+                "actionChallenge": "数一数一周的七天，说 seven!",
+                "audio": "audio/mnemonics/u3_seven.mp3"
+              }
+            }
+          ],
+          "id": "p31_s2",
+          "audioId": "s_u3_e73667538a7f"
+        },
+        {
+          "text": "1 2 3 2",
+          "trans": "一、二、三、二。",
+          "box": {
+            "left": 24.019,
+            "top": 28.688,
+            "width": 17.612,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "1",
+              "cleanText": "1",
+              "box": {
+                "left": 24.019,
+                "top": 28.688,
+                "width": 1.193,
+                "height": 2.546
+              },
+              "phonetic": "/wʌn/",
+              "trans": "一",
+              "audioId": "w_one",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "one"
+                ],
+                "formula": "一根手指 one，一个太阳挂天边！",
+                "breakdown": "one 的发音是 /wʌn/，用一根手指把声音和数量连起来。",
+                "actionChallenge": "伸出一根手指，说 one!",
+                "audio": "audio/mnemonics/u3_one.mp3"
+              }
+            },
+            {
+              "text": "2",
+              "cleanText": "2",
+              "box": {
+                "left": 29.359,
+                "top": 28.688,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/tuː/",
+              "trans": "二",
+              "audioId": "w_two",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "two"
+                ],
+                "formula": "两只眼睛 two，两只耳朵听一听！",
+                "breakdown": "two 中的 w 不发音，结尾发 /uː/。",
+                "actionChallenge": "伸出两根手指，说 two!",
+                "audio": "audio/mnemonics/u3_two.mp3"
+              }
+            },
+            {
+              "text": "3",
+              "cleanText": "3",
+              "box": {
+                "left": 34.698,
+                "top": 28.688,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/θriː/",
+              "trans": "三",
+              "audioId": "w_three",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "three"
+                ],
+                "formula": "三片花瓣 three，小花开得真美丽！",
+                "breakdown": "three 中的 th 发 /θ/，舌尖轻轻放在上下齿之间。",
+                "actionChallenge": "伸出三根手指，说 three!",
+                "audio": "audio/mnemonics/u3_three.mp3"
+              }
+            },
+            {
+              "text": "2",
+              "cleanText": "2",
+              "box": {
+                "left": 40.037,
+                "top": 28.688,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/tuː/",
+              "trans": "二",
+              "audioId": "w_two",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "two"
+                ],
+                "formula": "两只眼睛 two，两只耳朵听一听！",
+                "breakdown": "two 中的 w 不发音，结尾发 /uː/。",
+                "actionChallenge": "伸出两根手指，说 two!",
+                "audio": "audio/mnemonics/u3_two.mp3"
+              }
+            }
+          ],
+          "id": "p31_s3",
+          "audioId": "s_u3_edec49a68bfe"
+        },
+        {
+          "text": "1 2 1 2 3 2 3 4 3 4",
+          "trans": "一、二、一、二、三、二、三、四、三、四。",
+          "box": {
+            "left": 24.019,
+            "top": 32.808,
+            "width": 49.405,
+            "height": 2.566
+          },
+          "words": [
+            {
+              "text": "1",
+              "cleanText": "1",
+              "box": {
+                "left": 24.019,
+                "top": 32.828,
+                "width": 1.193,
+                "height": 2.546
+              },
+              "phonetic": "/wʌn/",
+              "trans": "一",
+              "audioId": "w_one",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "one"
+                ],
+                "formula": "一根手指 one，一个太阳挂天边！",
+                "breakdown": "one 的发音是 /wʌn/，用一根手指把声音和数量连起来。",
+                "actionChallenge": "伸出一根手指，说 one!",
+                "audio": "audio/mnemonics/u3_one.mp3"
+              }
+            },
+            {
+              "text": "2",
+              "cleanText": "2",
+              "box": {
+                "left": 29.359,
+                "top": 32.828,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/tuː/",
+              "trans": "二",
+              "audioId": "w_two",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "two"
+                ],
+                "formula": "两只眼睛 two，两只耳朵听一听！",
+                "breakdown": "two 中的 w 不发音，结尾发 /uː/。",
+                "actionChallenge": "伸出两根手指，说 two!",
+                "audio": "audio/mnemonics/u3_two.mp3"
+              }
+            },
+            {
+              "text": "1",
+              "cleanText": "1",
+              "box": {
+                "left": 34.698,
+                "top": 32.828,
+                "width": 1.193,
+                "height": 2.546
+              },
+              "phonetic": "/wʌn/",
+              "trans": "一",
+              "audioId": "w_one",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "one"
+                ],
+                "formula": "一根手指 one，一个太阳挂天边！",
+                "breakdown": "one 的发音是 /wʌn/，用一根手指把声音和数量连起来。",
+                "actionChallenge": "伸出一根手指，说 one!",
+                "audio": "audio/mnemonics/u3_one.mp3"
+              }
+            },
+            {
+              "text": "2",
+              "cleanText": "2",
+              "box": {
+                "left": 40.037,
+                "top": 32.828,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/tuː/",
+              "trans": "二",
+              "audioId": "w_two",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "two"
+                ],
+                "formula": "两只眼睛 two，两只耳朵听一听！",
+                "breakdown": "two 中的 w 不发音，结尾发 /uː/。",
+                "actionChallenge": "伸出两根手指，说 two!",
+                "audio": "audio/mnemonics/u3_two.mp3"
+              }
+            },
+            {
+              "text": "3",
+              "cleanText": "3",
+              "box": {
+                "left": 45.377,
+                "top": 32.828,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/θriː/",
+              "trans": "三",
+              "audioId": "w_three",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "three"
+                ],
+                "formula": "三片花瓣 three，小花开得真美丽！",
+                "breakdown": "three 中的 th 发 /θ/，舌尖轻轻放在上下齿之间。",
+                "actionChallenge": "伸出三根手指，说 three!",
+                "audio": "audio/mnemonics/u3_three.mp3"
+              }
+            },
+            {
+              "text": "2",
+              "cleanText": "2",
+              "box": {
+                "left": 50.716,
+                "top": 32.828,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/tuː/",
+              "trans": "二",
+              "audioId": "w_two",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "two"
+                ],
+                "formula": "两只眼睛 two，两只耳朵听一听！",
+                "breakdown": "two 中的 w 不发音，结尾发 /uː/。",
+                "actionChallenge": "伸出两根手指，说 two!",
+                "audio": "audio/mnemonics/u3_two.mp3"
+              }
+            },
+            {
+              "text": "3",
+              "cleanText": "3",
+              "box": {
+                "left": 56.055,
+                "top": 32.828,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/θriː/",
+              "trans": "三",
+              "audioId": "w_three",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "three"
+                ],
+                "formula": "三片花瓣 three，小花开得真美丽！",
+                "breakdown": "three 中的 th 发 /θ/，舌尖轻轻放在上下齿之间。",
+                "actionChallenge": "伸出三根手指，说 three!",
+                "audio": "audio/mnemonics/u3_three.mp3"
+              }
+            },
+            {
+              "text": "4",
+              "cleanText": "4",
+              "box": {
+                "left": 61.395,
+                "top": 32.828,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/fɔː(r)/",
+              "trans": "四",
+              "audioId": "w_four",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "four"
+                ],
+                "formula": "桌子四条腿 four，稳稳站在地面上！",
+                "breakdown": "four 的发音是 /fɔː/，开始时上齿轻碰下唇。",
+                "actionChallenge": "数一数桌腿，说 four!",
+                "audio": "audio/mnemonics/u3_four.mp3"
+              }
+            },
+            {
+              "text": "3",
+              "cleanText": "3",
+              "box": {
+                "left": 66.734,
+                "top": 32.828,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/θriː/",
+              "trans": "三",
+              "audioId": "w_three",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "three"
+                ],
+                "formula": "三片花瓣 three，小花开得真美丽！",
+                "breakdown": "three 中的 th 发 /θ/，舌尖轻轻放在上下齿之间。",
+                "actionChallenge": "伸出三根手指，说 three!",
+                "audio": "audio/mnemonics/u3_three.mp3"
+              }
+            },
+            {
+              "text": "4",
+              "cleanText": "4",
+              "box": {
+                "left": 71.83,
+                "top": 32.808,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/fɔː(r)/",
+              "trans": "四",
+              "audioId": "w_four",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "four"
+                ],
+                "formula": "桌子四条腿 four，稳稳站在地面上！",
+                "breakdown": "four 的发音是 /fɔː/，开始时上齿轻碰下唇。",
+                "actionChallenge": "数一数桌腿，说 four!",
+                "audio": "audio/mnemonics/u3_four.mp3"
+              }
+            }
+          ],
+          "id": "p31_s4",
+          "audioId": "s_u3_c40ad237cccb"
+        },
+        {
+          "text": "2 4 6 8",
+          "trans": "二、四、六、八。",
+          "box": {
+            "left": 23.884,
+            "top": 36.959,
+            "width": 17.612,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "2",
+              "cleanText": "2",
+              "box": {
+                "left": 23.884,
+                "top": 36.959,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/tuː/",
+              "trans": "二",
+              "audioId": "w_two",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "two"
+                ],
+                "formula": "两只眼睛 two，两只耳朵听一听！",
+                "breakdown": "two 中的 w 不发音，结尾发 /uː/。",
+                "actionChallenge": "伸出两根手指，说 two!",
+                "audio": "audio/mnemonics/u3_two.mp3"
+              }
+            },
+            {
+              "text": "4",
+              "cleanText": "4",
+              "box": {
+                "left": 29.223,
+                "top": 36.959,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/fɔː(r)/",
+              "trans": "四",
+              "audioId": "w_four",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "four"
+                ],
+                "formula": "桌子四条腿 four，稳稳站在地面上！",
+                "breakdown": "four 的发音是 /fɔː/，开始时上齿轻碰下唇。",
+                "actionChallenge": "数一数桌腿，说 four!",
+                "audio": "audio/mnemonics/u3_four.mp3"
+              }
+            },
+            {
+              "text": "6",
+              "cleanText": "6",
+              "box": {
+                "left": 34.563,
+                "top": 36.959,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/sɪks/",
+              "trans": "六",
+              "audioId": "w_six",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "six"
+                ],
+                "formula": "六个点点 six，数数骰子这一面！",
+                "breakdown": "six 中 i 发 /ɪ/，x 发 /ks/。",
+                "actionChallenge": "画六个点，数到 six!",
+                "audio": "audio/mnemonics/u3_six.mp3"
+              }
+            },
+            {
+              "text": "8",
+              "cleanText": "8",
+              "box": {
+                "left": 39.902,
+                "top": 36.959,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/eɪt/",
+              "trans": "八",
+              "audioId": "w_eight",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "eight"
+                ],
+                "formula": "八只小鸭 eight，排队游过小池塘！",
+                "breakdown": "eight 中 eigh 发 /eɪ/，gh 不单独发音。",
+                "actionChallenge": "数八个小物品，说 eight!",
+                "audio": "audio/mnemonics/u3_eight.mp3"
+              }
+            }
+          ],
+          "id": "p31_s5",
+          "audioId": "s_u3_01f96535b1e9"
+        },
+        {
+          "text": "1 10 2 9",
+          "trans": "一、十、二、九。",
+          "box": {
+            "left": 23.884,
+            "top": 41.09,
+            "width": 17.612,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "1",
+              "cleanText": "1",
+              "box": {
+                "left": 23.884,
+                "top": 41.09,
+                "width": 1.193,
+                "height": 2.546
+              },
+              "phonetic": "/wʌn/",
+              "trans": "一",
+              "audioId": "w_one",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "one"
+                ],
+                "formula": "一根手指 one，一个太阳挂天边！",
+                "breakdown": "one 的发音是 /wʌn/，用一根手指把声音和数量连起来。",
+                "actionChallenge": "伸出一根手指，说 one!",
+                "audio": "audio/mnemonics/u3_one.mp3"
+              }
+            },
+            {
+              "text": "10",
+              "cleanText": "10",
+              "box": {
+                "left": 28.818,
+                "top": 41.09,
+                "width": 2.787,
+                "height": 2.546
+              },
+              "phonetic": "/ten/",
+              "trans": "十",
+              "audioId": "w_ten",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "ten"
+                ],
+                "formula": "两只小手 ten，十根手指全展开！",
+                "breakdown": "ten 中 e 发短音 /e/，与 pen 和 red 中的 e 相同。",
+                "actionChallenge": "展开双手十根手指，说 ten!",
+                "audio": "audio/mnemonics/u3_ten.mp3"
+              }
+            },
+            {
+              "text": "2",
+              "cleanText": "2",
+              "box": {
+                "left": 34.563,
+                "top": 41.09,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/tuː/",
+              "trans": "二",
+              "audioId": "w_two",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "two"
+                ],
+                "formula": "两只眼睛 two，两只耳朵听一听！",
+                "breakdown": "two 中的 w 不发音，结尾发 /uː/。",
+                "actionChallenge": "伸出两根手指，说 two!",
+                "audio": "audio/mnemonics/u3_two.mp3"
+              }
+            },
+            {
+              "text": "9",
+              "cleanText": "9",
+              "box": {
+                "left": 39.902,
+                "top": 41.09,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/naɪn/",
+              "trans": "九",
+              "audioId": "w_nine",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "nine"
+                ],
+                "formula": "九颗星星 nine，夜空闪闪亮晶晶！",
+                "breakdown": "nine 中 i 发 /aɪ/，末尾 e 不发音。",
+                "actionChallenge": "画九颗星星，说 nine!",
+                "audio": "audio/mnemonics/u3_nine.mp3"
+              }
+            }
+          ],
+          "id": "p31_s6",
+          "audioId": "s_u3_4ea9c3241b92"
+        },
+        {
+          "text": "10 7 9 6 8",
+          "trans": "十、七、九、六、八。",
+          "box": {
+            "left": 23.344,
+            "top": 45.221,
+            "width": 23.49,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "10",
+              "cleanText": "10",
+              "box": {
+                "left": 23.344,
+                "top": 45.221,
+                "width": 2.787,
+                "height": 2.546
+              },
+              "phonetic": "/ten/",
+              "trans": "十",
+              "audioId": "w_ten",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "ten"
+                ],
+                "formula": "两只小手 ten，十根手指全展开！",
+                "breakdown": "ten 中 e 发短音 /e/，与 pen 和 red 中的 e 相同。",
+                "actionChallenge": "展开双手十根手指，说 ten!",
+                "audio": "audio/mnemonics/u3_ten.mp3"
+              }
+            },
+            {
+              "text": "7",
+              "cleanText": "7",
+              "box": {
+                "left": 29.222,
+                "top": 45.221,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/ˈsevn/",
+              "trans": "七",
+              "audioId": "w_seven",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "sev",
+                  "en"
+                ],
+                "formula": "一周七天 seven，每天学习一点点！",
+                "breakdown": "seven 有两个音节，重音在第一个音节。",
+                "actionChallenge": "数一数一周的七天，说 seven!",
+                "audio": "audio/mnemonics/u3_seven.mp3"
+              }
+            },
+            {
+              "text": "9",
+              "cleanText": "9",
+              "box": {
+                "left": 34.561,
+                "top": 45.221,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/naɪn/",
+              "trans": "九",
+              "audioId": "w_nine",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "nine"
+                ],
+                "formula": "九颗星星 nine，夜空闪闪亮晶晶！",
+                "breakdown": "nine 中 i 发 /aɪ/，末尾 e 不发音。",
+                "actionChallenge": "画九颗星星，说 nine!",
+                "audio": "audio/mnemonics/u3_nine.mp3"
+              }
+            },
+            {
+              "text": "6",
+              "cleanText": "6",
+              "box": {
+                "left": 39.901,
+                "top": 45.221,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/sɪks/",
+              "trans": "六",
+              "audioId": "w_six",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "six"
+                ],
+                "formula": "六个点点 six，数数骰子这一面！",
+                "breakdown": "six 中 i 发 /ɪ/，x 发 /ks/。",
+                "actionChallenge": "画六个点，数到 six!",
+                "audio": "audio/mnemonics/u3_six.mp3"
+              }
+            },
+            {
+              "text": "8",
+              "cleanText": "8",
+              "box": {
+                "left": 45.24,
+                "top": 45.221,
+                "width": 1.594,
+                "height": 2.546
+              },
+              "phonetic": "/eɪt/",
+              "trans": "八",
+              "audioId": "w_eight",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "eight"
+                ],
+                "formula": "八只小鸭 eight，排队游过小池塘！",
+                "breakdown": "eight 中 eigh 发 /eɪ/，gh 不单独发音。",
+                "actionChallenge": "数八个小物品，说 eight!",
+                "audio": "audio/mnemonics/u3_eight.mp3"
+              }
+            }
+          ],
+          "id": "p31_s7",
+          "audioId": "s_u3_f58fa9da9dd6"
+        },
+        {
+          "text": "9 Look and write. Then say.",
+          "trans": "9 看一看，写一写，然后说一说。",
+          "box": {
+            "left": 13.406,
+            "top": 57.289,
+            "width": 45.12,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "9",
+              "cleanText": "9",
+              "box": {
+                "left": 13.406,
+                "top": 57.433,
+                "width": 1.821,
+                "height": 2.909
+              },
+              "phonetic": "/naɪn/",
+              "trans": "九",
+              "audioId": "w_nine",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "nine"
+                ],
+                "formula": "九颗星星 nine，夜空闪闪亮晶晶！",
+                "breakdown": "nine 中 i 发 /aɪ/，末尾 e 不发音。",
+                "actionChallenge": "画九颗星星，说 nine!",
+                "audio": "audio/mnemonics/u3_nine.mp3"
+              }
+            },
+            {
+              "text": "Look",
+              "cleanText": "Look",
+              "box": {
+                "left": 18.377,
+                "top": 57.484,
+                "width": 7.608,
+                "height": 3.091
+              },
+              "phonetic": "/lʊk/",
+              "trans": "看",
+              "audioId": "w_look"
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 26.624,
+                "top": 57.484,
+                "width": 6.188,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "write.",
+              "cleanText": "write",
+              "box": {
+                "left": 33.451,
+                "top": 57.484,
+                "width": 8.202,
+                "height": 3.091
+              },
+              "phonetic": "/raɪt/",
+              "trans": "写字",
+              "audioId": "w_write",
+              "mnemonic": {
+                "type": "action",
+                "syllables": [
+                  "write"
+                ],
+                "formula": "握紧铅笔沙沙响，write 认真写名字！",
+                "breakdown": "开头的 w 不发音，rite 像笔尖在纸上流利滑过！",
+                "actionChallenge": "用食指在手心里一笔一划写字，大声说 write！",
+                "audio": "audio/mnemonics/write.mp3"
+              }
+            },
+            {
+              "text": "Then",
+              "cleanText": "Then",
+              "box": {
+                "left": 43.28,
+                "top": 57.484,
+                "width": 7.699,
+                "height": 3.091
+              },
+              "phonetic": "/ðen/",
+              "trans": "然后",
+              "audioId": "w_then"
+            },
+            {
+              "text": "say.",
+              "cleanText": "say",
+              "box": {
+                "left": 51.618,
+                "top": 57.484,
+                "width": 5.391,
+                "height": 3.091
+              },
+              "phonetic": "/seɪ/",
+              "trans": "说出",
+              "audioId": "w_say"
+            }
+          ],
+          "id": "p31_s8",
+          "audioId": "s_u3_e1b4cb27b34f"
+        },
+        {
+          "text": "1",
+          "trans": "第1幅图",
+          "box": {
+            "left": 20.42,
+            "top": 61.611,
+            "width": 0.852,
+            "height": 1.787
+          },
+          "words": [
+            {
+              "text": "1",
+              "cleanText": "1",
+              "box": {
+                "left": 20.42,
+                "top": 61.611,
+                "width": 0.852,
+                "height": 1.787
+              },
+              "phonetic": "/wʌn/",
+              "trans": "一",
+              "audioId": "w_one",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "one"
+                ],
+                "formula": "一根手指 one，一个太阳挂天边！",
+                "breakdown": "one 的发音是 /wʌn/，用一根手指把声音和数量连起来。",
+                "actionChallenge": "伸出一根手指，说 one!",
+                "audio": "audio/mnemonics/u3_one.mp3"
+              }
+            }
+          ],
+          "id": "p31_s9",
+          "audioId": "s_u3_7692c3ad3540"
+        },
+        {
+          "text": "2",
+          "trans": "第2幅图",
+          "box": {
+            "left": 49.94,
+            "top": 61.611,
+            "width": 1.124,
+            "height": 1.787
+          },
+          "words": [
+            {
+              "text": "2",
+              "cleanText": "2",
+              "box": {
+                "left": 49.94,
+                "top": 61.611,
+                "width": 1.124,
+                "height": 1.787
+              },
+              "phonetic": "/tuː/",
+              "trans": "二",
+              "audioId": "w_two",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "two"
+                ],
+                "formula": "两只眼睛 two，两只耳朵听一听！",
+                "breakdown": "two 中的 w 不发音，结尾发 /uː/。",
+                "actionChallenge": "伸出两根手指，说 two!",
+                "audio": "audio/mnemonics/u3_two.mp3"
+              }
+            }
+          ],
+          "id": "p31_s10",
+          "audioId": "s_u3_3fc4ccfe7458"
+        },
+        {
+          "text": "3",
+          "trans": "第3幅图",
+          "box": {
+            "left": 20.689,
+            "top": 78.425,
+            "width": 1.124,
+            "height": 1.787
+          },
+          "words": [
+            {
+              "text": "3",
+              "cleanText": "3",
+              "box": {
+                "left": 20.689,
+                "top": 78.425,
+                "width": 1.124,
+                "height": 1.787
+              },
+              "phonetic": "/θriː/",
+              "trans": "三",
+              "audioId": "w_three",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "three"
+                ],
+                "formula": "三片花瓣 three，小花开得真美丽！",
+                "breakdown": "three 中的 th 发 /θ/，舌尖轻轻放在上下齿之间。",
+                "actionChallenge": "伸出三根手指，说 three!",
+                "audio": "audio/mnemonics/u3_three.mp3"
+              }
+            }
+          ],
+          "id": "p31_s11",
+          "audioId": "s_u3_8b5b9db0c13d"
+        },
+        {
+          "text": "4",
+          "trans": "第4幅图",
+          "box": {
+            "left": 48.637,
+            "top": 78.425,
+            "width": 1.124,
+            "height": 1.787
+          },
+          "words": [
+            {
+              "text": "4",
+              "cleanText": "4",
+              "box": {
+                "left": 48.637,
+                "top": 78.425,
+                "width": 1.124,
+                "height": 1.787
+              },
+              "phonetic": "/fɔː(r)/",
+              "trans": "四",
+              "audioId": "w_four",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "four"
+                ],
+                "formula": "桌子四条腿 four，稳稳站在地面上！",
+                "breakdown": "four 的发音是 /fɔː/，开始时上齿轻碰下唇。",
+                "actionChallenge": "数一数桌腿，说 four!",
+                "audio": "audio/mnemonics/u3_four.mp3"
+              }
+            }
+          ],
+          "id": "p31_s12",
+          "audioId": "s_u3_04efaf080f5a"
+        },
+        {
+          "text": "Call...",
+          "trans": "拨打……",
+          "box": {
+            "left": 20.874,
+            "top": 74.178,
+            "width": 18.439,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "Call...",
+              "cleanText": "Call",
+              "box": {
+                "left": 20.874,
+                "top": 74.178,
+                "width": 5.123,
+                "height": 2.471
+              },
+              "phonetic": "/kɔːl/",
+              "trans": "打电话；拨打",
+              "audioId": "w_u3_call"
+            }
+          ],
+          "id": "p31_s13",
+          "audioId": "s_u3_c4f6e9b3163a"
+        },
+        {
+          "text": "Call...",
+          "trans": "拨打……",
+          "box": {
+            "left": 49.808,
+            "top": 73.987,
+            "width": 18.439,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "Call...",
+              "cleanText": "Call",
+              "box": {
+                "left": 49.808,
+                "top": 73.987,
+                "width": 5.123,
+                "height": 2.471
+              },
+              "phonetic": "/kɔːl/",
+              "trans": "打电话；拨打",
+              "audioId": "w_u3_call"
+            }
+          ],
+          "id": "p31_s14",
+          "audioId": "s_u3_c4f6e9b3163a"
+        },
+        {
+          "text": "Call...",
+          "trans": "拨打……",
+          "box": {
+            "left": 20.874,
+            "top": 91.27,
+            "width": 18.439,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "Call...",
+              "cleanText": "Call",
+              "box": {
+                "left": 20.874,
+                "top": 91.27,
+                "width": 5.123,
+                "height": 2.471
+              },
+              "phonetic": "/kɔːl/",
+              "trans": "打电话；拨打",
+              "audioId": "w_u3_call"
+            }
+          ],
+          "id": "p31_s15",
+          "audioId": "s_u3_c4f6e9b3163a"
+        },
+        {
+          "text": "Call...",
+          "trans": "拨打……",
+          "box": {
+            "left": 49.808,
+            "top": 91.27,
+            "width": 18.439,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "Call...",
+              "cleanText": "Call",
+              "box": {
+                "left": 49.808,
+                "top": 91.27,
+                "width": 5.123,
+                "height": 2.471
+              },
+              "phonetic": "/kɔːl/",
+              "trans": "打电话；拨打",
+              "audioId": "w_u3_call"
+            }
+          ],
+          "id": "p31_s16",
+          "audioId": "s_u3_c4f6e9b3163a"
+        },
+        {
+          "text": "110",
+          "trans": "号码110：一、一、零",
+          "box": {
+            "left": 79.624,
+            "top": 65.65,
+            "width": 4.442,
+            "height": 2.872
+          },
+          "words": [
+            {
+              "text": "110",
+              "cleanText": "110",
+              "box": {
+                "left": 79.624,
+                "top": 65.65,
+                "width": 4.442,
+                "height": 2.872
+              },
+              "phonetic": "/wʌn wʌn ˈzɪərəʊ/",
+              "trans": "号码110：一、一、零",
+              "audioId": "w_u3_110"
+            }
+          ],
+          "id": "p31_s17",
+          "audioId": "s_u3_1cb9fdbec0b9"
+        },
+        {
+          "text": "120",
+          "trans": "号码120：一、二、零",
+          "box": {
+            "left": 79.093,
+            "top": 73.47,
+            "width": 5.533,
+            "height": 2.872
+          },
+          "words": [
+            {
+              "text": "120",
+              "cleanText": "120",
+              "box": {
+                "left": 79.093,
+                "top": 73.47,
+                "width": 5.533,
+                "height": 2.872
+              },
+              "phonetic": "/wʌn tuː ˈzɪərəʊ/",
+              "trans": "号码120：一、二、零",
+              "audioId": "w_u3_120"
+            }
+          ],
+          "id": "p31_s18",
+          "audioId": "s_u3_06157dbb03f8"
+        },
+        {
+          "text": "119",
+          "trans": "号码119：一、一、九",
+          "box": {
+            "left": 79.676,
+            "top": 81.386,
+            "width": 4.46,
+            "height": 2.872
+          },
+          "words": [
+            {
+              "text": "119",
+              "cleanText": "119",
+              "box": {
+                "left": 79.676,
+                "top": 81.386,
+                "width": 4.46,
+                "height": 2.872
+              },
+              "phonetic": "/wʌn wʌn naɪn/",
+              "trans": "号码119：一、一、九",
+              "audioId": "w_u3_119"
+            }
+          ],
+          "id": "p31_s19",
+          "audioId": "s_u3_0c0e4905ce76"
+        },
+        {
+          "text": "122",
+          "trans": "号码122：一、二、二",
+          "box": {
+            "left": 79.142,
+            "top": 89.111,
+            "width": 5.431,
+            "height": 2.872
+          },
+          "words": [
+            {
+              "text": "122",
+              "cleanText": "122",
+              "box": {
+                "left": 79.142,
+                "top": 89.111,
+                "width": 5.431,
+                "height": 2.872
+              },
+              "phonetic": "/wʌn tuː tuː/",
+              "trans": "号码122：一、二、二",
+              "audioId": "w_u3_122"
+            }
+          ],
+          "id": "p31_s20",
+          "audioId": "s_u3_e139a6cb73f6"
+        }
+      ]
+    },
+    {
+      "pageNumber": 28,
+      "pageIndex": 32,
+      "title": "Unit 3 - Let's do it!: Numbers in life",
+      "image": "pages/page_32.png",
+      "sentences": [
+        {
+          "text": "10 Find numbers in your life.",
+          "trans": "10 找找生活中的数字。",
+          "box": {
+            "left": 10.513,
+            "top": 10.247,
+            "width": 44.966,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "10",
+              "cleanText": "10",
+              "box": {
+                "left": 10.513,
+                "top": 10.391,
+                "width": 3.185,
+                "height": 2.909
+              },
+              "phonetic": "/ten/",
+              "trans": "十",
+              "audioId": "w_ten",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "ten"
+                ],
+                "formula": "两只小手 ten，十根手指全展开！",
+                "breakdown": "ten 中 e 发短音 /e/，与 pen 和 red 中的 e 相同。",
+                "actionChallenge": "展开双手十根手指，说 ten!",
+                "audio": "audio/mnemonics/u3_ten.mp3"
+              }
+            },
+            {
+              "text": "Find",
+              "cleanText": "Find",
+              "box": {
+                "left": 16.215,
+                "top": 10.442,
+                "width": 6.778,
+                "height": 3.091
+              },
+              "phonetic": "/faɪnd/",
+              "trans": "找到；发现",
+              "audioId": "w_u2_find"
+            },
+            {
+              "text": "numbers",
+              "cleanText": "numbers",
+              "box": {
+                "left": 23.639,
+                "top": 10.442,
+                "width": 13.871,
+                "height": 3.091
+              },
+              "phonetic": "/ˈnʌmbəz/",
+              "trans": "数字（复数）",
+              "audioId": "w_u3_numbers"
+            },
+            {
+              "text": "in",
+              "cleanText": "in",
+              "box": {
+                "left": 38.155,
+                "top": 10.442,
+                "width": 2.924,
+                "height": 3.091
+              },
+              "phonetic": "/ɪn/",
+              "trans": "在……中",
+              "audioId": "w_in"
+            },
+            {
+              "text": "your",
+              "cleanText": "your",
+              "box": {
+                "left": 41.724,
+                "top": 10.442,
+                "width": 7.086,
+                "height": 3.091
+              },
+              "phonetic": "/jɔː(r)/",
+              "trans": "你的",
+              "audioId": "w_your",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "your"
+                ],
+                "formula": "手指前方指向你，your 就是你的东西！",
+                "breakdown": "you (你) 加上 r，变成‘你的’！",
+                "actionChallenge": "伸出食指亲切指向面前，大声念 your！",
+                "audio": "audio/mnemonics/your.mp3"
+              }
+            },
+            {
+              "text": "life.",
+              "cleanText": "life",
+              "box": {
+                "left": 49.456,
+                "top": 10.442,
+                "width": 5.031,
+                "height": 3.091
+              },
+              "phonetic": "/laɪf/",
+              "trans": "生活",
+              "audioId": "w_u2_life"
+            }
+          ],
+          "id": "p32_s0",
+          "audioId": "s_u3_b2a7b821f266"
+        },
+        {
+          "text": "11 Make a poster. Then work in pairs and talk.",
+          "trans": "11 制作一张海报，然后两人一组，说一说。",
+          "box": {
+            "left": 10.705,
+            "top": 61.501,
+            "width": 72.472,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "11",
+              "cleanText": "11",
+              "box": {
+                "left": 10.705,
+                "top": 61.645,
+                "width": 2.728,
+                "height": 2.909
+              },
+              "phonetic": "/ɪˈlevn/",
+              "trans": "第十一项",
+              "audioId": "w_u2_11"
+            },
+            {
+              "text": "Make",
+              "cleanText": "Make",
+              "box": {
+                "left": 16.215,
+                "top": 61.696,
+                "width": 8.808,
+                "height": 3.091
+              },
+              "phonetic": "/meɪk/",
+              "trans": "制作",
+              "audioId": "w_make"
+            },
+            {
+              "text": "a",
+              "cleanText": "a",
+              "box": {
+                "left": 25.661,
+                "top": 61.696,
+                "width": 2.097,
+                "height": 3.091
+              },
+              "phonetic": "/eɪ/",
+              "trans": "字母 A",
+              "audioId": "w_u2_letter_a"
+            },
+            {
+              "text": "poster.",
+              "cleanText": "poster",
+              "box": {
+                "left": 28.397,
+                "top": 61.696,
+                "width": 10.072,
+                "height": 3.091
+              },
+              "phonetic": "/ˈpəʊstə(r)/",
+              "trans": "海报",
+              "audioId": "w_u3_poster"
+            },
+            {
+              "text": "Then",
+              "cleanText": "Then",
+              "box": {
+                "left": 39.935,
+                "top": 61.696,
+                "width": 7.699,
+                "height": 3.091
+              },
+              "phonetic": "/ðen/",
+              "trans": "然后",
+              "audioId": "w_then"
+            },
+            {
+              "text": "work",
+              "cleanText": "work",
+              "box": {
+                "left": 48.273,
+                "top": 61.696,
+                "width": 7.971,
+                "height": 3.091
+              },
+              "phonetic": "/wɜːk/",
+              "trans": "练习",
+              "audioId": "w_work"
+            },
+            {
+              "text": "in",
+              "cleanText": "in",
+              "box": {
+                "left": 56.883,
+                "top": 61.696,
+                "width": 2.921,
+                "height": 3.091
+              },
+              "phonetic": "/ɪn/",
+              "trans": "在……中",
+              "audioId": "w_in"
+            },
+            {
+              "text": "pairs",
+              "cleanText": "pairs",
+              "box": {
+                "left": 60.442,
+                "top": 61.696,
+                "width": 7.907,
+                "height": 3.091
+              },
+              "phonetic": "/peəz/",
+              "trans": "搭档",
+              "audioId": "w_pairs"
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 68.987,
+                "top": 61.696,
+                "width": 6.188,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "talk.",
+              "cleanText": "talk",
+              "box": {
+                "left": 75.814,
+                "top": 61.696,
+                "width": 6.357,
+                "height": 3.091
+              },
+              "phonetic": "/tɔːk/",
+              "trans": "谈论；说话",
+              "audioId": "w_u2_talk"
+            }
+          ],
+          "id": "p32_s1",
+          "audioId": "s_u3_52eecab82473"
+        },
+        {
+          "text": "What's the number?",
+          "trans": "这个数字是多少？",
+          "box": {
+            "left": 13.002,
+            "top": 68.653,
+            "width": 21.765,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "What's",
+              "cleanText": "What's",
+              "box": {
+                "left": 13.002,
+                "top": 68.653,
+                "width": 7.368,
+                "height": 2.536
+              },
+              "phonetic": "/wɒts/",
+              "trans": "是什么",
+              "audioId": "w_whats"
+            },
+            {
+              "text": "the",
+              "cleanText": "the",
+              "box": {
+                "left": 21.114,
+                "top": 68.653,
+                "width": 3.398,
+                "height": 2.536
+              },
+              "phonetic": "/ðə/",
+              "trans": "这；那（定冠词）",
+              "audioId": "w_the"
+            },
+            {
+              "text": "number?",
+              "cleanText": "number",
+              "box": {
+                "left": 25.256,
+                "top": 68.653,
+                "width": 8.472,
+                "height": 2.536
+              },
+              "phonetic": "/ˈnʌmbə(r)/",
+              "trans": "标数字",
+              "audioId": "w_number"
+            }
+          ],
+          "id": "p32_s2",
+          "audioId": "s_u3_e0cbd879dcc8"
+        },
+        {
+          "text": "It's ten.",
+          "trans": "是十。",
+          "box": {
+            "left": 75.261,
+            "top": 70.182,
+            "width": 7.929,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "It's",
+              "cleanText": "It's",
+              "box": {
+                "left": 75.261,
+                "top": 70.182,
+                "width": 3.221,
+                "height": 2.536
+              },
+              "phonetic": "/ɪts/",
+              "trans": "它是（it is 的缩写）",
+              "audioId": "w_u2_its"
+            },
+            {
+              "text": "ten.",
+              "cleanText": "ten",
+              "box": {
+                "left": 79.225,
+                "top": 70.182,
+                "width": 3.412,
+                "height": 2.536
+              },
+              "phonetic": "/ten/",
+              "trans": "十",
+              "audioId": "w_ten",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "ten"
+                ],
+                "formula": "两只小手 ten，十根手指全展开！",
+                "breakdown": "ten 中 e 发短音 /e/，与 pen 和 red 中的 e 相同。",
+                "actionChallenge": "展开双手十根手指，说 ten!",
+                "audio": "audio/mnemonics/u3_ten.mp3"
+              }
+            }
+          ],
+          "id": "p32_s3",
+          "audioId": "s_u3_bd4134a0250a"
+        },
+        {
+          "text": "7",
+          "trans": "七",
+          "box": {
+            "left": 16.533,
+            "top": 87.477,
+            "width": 2.967,
+            "height": 3.237
+          },
+          "words": [
+            {
+              "text": "7",
+              "cleanText": "7",
+              "box": {
+                "left": 16.533,
+                "top": 87.477,
+                "width": 2.967,
+                "height": 3.237
+              },
+              "phonetic": "/ˈsevn/",
+              "trans": "七",
+              "audioId": "w_seven",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "sev",
+                  "en"
+                ],
+                "formula": "一周七天 seven，每天学习一点点！",
+                "breakdown": "seven 有两个音节，重音在第一个音节。",
+                "actionChallenge": "数一数一周的七天，说 seven!",
+                "audio": "audio/mnemonics/u3_seven.mp3"
+              }
+            }
+          ],
+          "id": "p32_s4",
+          "audioId": "s_u3_3ba8d02b16fd"
+        },
+        {
+          "text": "1",
+          "trans": "一",
+          "box": {
+            "left": 10.919,
+            "top": 89.679,
+            "width": 2.856,
+            "height": 3.326
+          },
+          "words": [
+            {
+              "text": "1",
+              "cleanText": "1",
+              "box": {
+                "left": 10.919,
+                "top": 89.679,
+                "width": 2.856,
+                "height": 3.326
+              },
+              "phonetic": "/wʌn/",
+              "trans": "一",
+              "audioId": "w_one",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "one"
+                ],
+                "formula": "一根手指 one，一个太阳挂天边！",
+                "breakdown": "one 的发音是 /wʌn/，用一根手指把声音和数量连起来。",
+                "actionChallenge": "伸出一根手指，说 one!",
+                "audio": "audio/mnemonics/u3_one.mp3"
+              }
+            }
+          ],
+          "id": "p32_s5",
+          "audioId": "s_u3_7692c3ad3540"
+        },
+        {
+          "text": "2",
+          "trans": "二",
+          "box": {
+            "left": 83.491,
+            "top": 92.53,
+            "width": 3.864,
+            "height": 3.563
+          },
+          "words": [
+            {
+              "text": "2",
+              "cleanText": "2",
+              "box": {
+                "left": 83.491,
+                "top": 92.53,
+                "width": 3.864,
+                "height": 3.563
+              },
+              "phonetic": "/tuː/",
+              "trans": "二",
+              "audioId": "w_two",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "two"
+                ],
+                "formula": "两只眼睛 two，两只耳朵听一听！",
+                "breakdown": "two 中的 w 不发音，结尾发 /uː/。",
+                "actionChallenge": "伸出两根手指，说 two!",
+                "audio": "audio/mnemonics/u3_two.mp3"
+              }
+            }
+          ],
+          "id": "p32_s6",
+          "audioId": "s_u3_3fc4ccfe7458"
+        },
+        {
+          "text": "3",
+          "trans": "三",
+          "box": {
+            "left": 85.171,
+            "top": 83.74,
+            "width": 3.36,
+            "height": 3.445
+          },
+          "words": [
+            {
+              "text": "3",
+              "cleanText": "3",
+              "box": {
+                "left": 85.171,
+                "top": 83.74,
+                "width": 3.36,
+                "height": 3.445
+              },
+              "phonetic": "/θriː/",
+              "trans": "三",
+              "audioId": "w_three",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "three"
+                ],
+                "formula": "三片花瓣 three，小花开得真美丽！",
+                "breakdown": "three 中的 th 发 /θ/，舌尖轻轻放在上下齿之间。",
+                "actionChallenge": "伸出三根手指，说 three!",
+                "audio": "audio/mnemonics/u3_three.mp3"
+              }
+            }
+          ],
+          "id": "p32_s7",
+          "audioId": "s_u3_8b5b9db0c13d"
+        },
+        {
+          "text": "4",
+          "trans": "四",
+          "box": {
+            "left": 15.287,
+            "top": 80.296,
+            "width": 3.024,
+            "height": 3.445
+          },
+          "words": [
+            {
+              "text": "4",
+              "cleanText": "4",
+              "box": {
+                "left": 15.287,
+                "top": 80.296,
+                "width": 3.024,
+                "height": 3.445
+              },
+              "phonetic": "/fɔː(r)/",
+              "trans": "四",
+              "audioId": "w_four",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "four"
+                ],
+                "formula": "桌子四条腿 four，稳稳站在地面上！",
+                "breakdown": "four 的发音是 /fɔː/，开始时上齿轻碰下唇。",
+                "actionChallenge": "数一数桌腿，说 four!",
+                "audio": "audio/mnemonics/u3_four.mp3"
+              }
+            }
+          ],
+          "id": "p32_s8",
+          "audioId": "s_u3_04efaf080f5a"
+        },
+        {
+          "text": "5",
+          "trans": "五",
+          "box": {
+            "left": 78.283,
+            "top": 87.779,
+            "width": 3.528,
+            "height": 3.682
+          },
+          "words": [
+            {
+              "text": "5",
+              "cleanText": "5",
+              "box": {
+                "left": 78.283,
+                "top": 87.779,
+                "width": 3.528,
+                "height": 3.682
+              },
+              "phonetic": "/faɪv/",
+              "trans": "五",
+              "audioId": "w_five",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "five"
+                ],
+                "formula": "五根手指 five，伸出小手打招呼！",
+                "breakdown": "five 中 i 发 /aɪ/，末尾 e 不发音。",
+                "actionChallenge": "张开五根手指，说 five!",
+                "audio": "audio/mnemonics/u3_five.mp3"
+              }
+            }
+          ],
+          "id": "p32_s9",
+          "audioId": "s_u3_ef2d127de37b"
+        },
+        {
+          "text": "6",
+          "trans": "六",
+          "box": {
+            "left": 8.063,
+            "top": 85.047,
+            "width": 3.528,
+            "height": 3.445
+          },
+          "words": [
+            {
+              "text": "6",
+              "cleanText": "6",
+              "box": {
+                "left": 8.063,
+                "top": 85.047,
+                "width": 3.528,
+                "height": 3.445
+              },
+              "phonetic": "/sɪks/",
+              "trans": "六",
+              "audioId": "w_six",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "six"
+                ],
+                "formula": "六个点点 six，数数骰子这一面！",
+                "breakdown": "six 中 i 发 /ɪ/，x 发 /ks/。",
+                "actionChallenge": "画六个点，数到 six!",
+                "audio": "audio/mnemonics/u3_six.mp3"
+              }
+            }
+          ],
+          "id": "p32_s10",
+          "audioId": "s_u3_e7f6c011776e"
+        },
+        {
+          "text": "8",
+          "trans": "八",
+          "box": {
+            "left": 13.943,
+            "top": 84.928,
+            "width": 2.688,
+            "height": 3.088
+          },
+          "words": [
+            {
+              "text": "8",
+              "cleanText": "8",
+              "box": {
+                "left": 13.943,
+                "top": 84.928,
+                "width": 2.688,
+                "height": 3.088
+              },
+              "phonetic": "/eɪt/",
+              "trans": "八",
+              "audioId": "w_eight",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "eight"
+                ],
+                "formula": "八只小鸭 eight，排队游过小池塘！",
+                "breakdown": "eight 中 eigh 发 /eɪ/，gh 不单独发音。",
+                "actionChallenge": "数八个小物品，说 eight!",
+                "audio": "audio/mnemonics/u3_eight.mp3"
+              }
+            }
+          ],
+          "id": "p32_s11",
+          "audioId": "s_u3_2c624232cdd2"
+        },
+        {
+          "text": "9",
+          "trans": "九",
+          "box": {
+            "left": 73.747,
+            "top": 79.345,
+            "width": 3.864,
+            "height": 3.801
+          },
+          "words": [
+            {
+              "text": "9",
+              "cleanText": "9",
+              "box": {
+                "left": 73.747,
+                "top": 79.345,
+                "width": 3.864,
+                "height": 3.801
+              },
+              "phonetic": "/naɪn/",
+              "trans": "九",
+              "audioId": "w_nine",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "nine"
+                ],
+                "formula": "九颗星星 nine，夜空闪闪亮晶晶！",
+                "breakdown": "nine 中 i 发 /aɪ/，末尾 e 不发音。",
+                "actionChallenge": "画九颗星星，说 nine!",
+                "audio": "audio/mnemonics/u3_nine.mp3"
+              }
+            }
+          ],
+          "id": "p32_s12",
+          "audioId": "s_u3_19581e27de7c"
+        }
+      ]
+    },
+    {
+      "pageNumber": 29,
+      "pageIndex": 33,
+      "title": "Unit 3 - Phonics: Letter E & Self-check",
+      "image": "pages/page_33.png",
+      "sentences": [
+        {
+          "text": "12 Listen, point and say.",
+          "trans": "12 听一听，指一指，说一说。",
+          "box": {
+            "left": 12.567,
+            "top": 10.247,
+            "width": 39.034,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "12",
+              "cleanText": "12",
+              "box": {
+                "left": 12.567,
+                "top": 10.391,
+                "width": 3.185,
+                "height": 2.909
+              },
+              "phonetic": "/twelv/",
+              "trans": "第十二项",
+              "audioId": "w_u2_12"
+            },
+            {
+              "text": "Listen,",
+              "cleanText": "Listen",
+              "box": {
+                "left": 18.377,
+                "top": 10.442,
+                "width": 9.375,
+                "height": 3.091
+              },
+              "phonetic": "/ˈlɪsn/",
+              "trans": "听",
+              "audioId": "w_listen"
+            },
+            {
+              "text": "point",
+              "cleanText": "point",
+              "box": {
+                "left": 29.409,
+                "top": 10.442,
+                "width": 8.39,
+                "height": 3.091
+              },
+              "phonetic": "/pɔɪnt/",
+              "trans": "指",
+              "audioId": "w_point"
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 38.457,
+                "top": 10.442,
+                "width": 6.208,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "say.",
+              "cleanText": "say",
+              "box": {
+                "left": 45.323,
+                "top": 10.442,
+                "width": 5.41,
+                "height": 3.091
+              },
+              "phonetic": "/seɪ/",
+              "trans": "说出",
+              "audioId": "w_say"
+            }
+          ],
+          "id": "p33_s0",
+          "audioId": "s_u3_8793e8808c98"
+        },
+        {
+          "text": "e",
+          "trans": "字母 E",
+          "box": {
+            "left": 16.094,
+            "top": 24.819,
+            "width": 7.111,
+            "height": 12.001
+          },
+          "words": [
+            {
+              "text": "e",
+              "cleanText": "e",
+              "box": {
+                "left": 16.094,
+                "top": 24.819,
+                "width": 7.111,
+                "height": 12.001
+              },
+              "phonetic": "/iː/",
+              "trans": "字母 E",
+              "audioId": "w_u3_letter_e"
+            }
+          ],
+          "id": "p33_s1",
+          "audioId": "s_u3_3f79bb7b435b"
+        },
+        {
+          "text": "he",
+          "trans": "他",
+          "box": {
+            "left": 38.155,
+            "top": 25.137,
+            "width": 3.142,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "he",
+              "cleanText": "he",
+              "box": {
+                "left": 38.155,
+                "top": 25.137,
+                "width": 3.142,
+                "height": 2.508
+              },
+              "phonetic": "/hiː/",
+              "trans": "他",
+              "audioId": "w_u3_he"
+            }
+          ],
+          "id": "p33_s2",
+          "audioId": "s_u3_372f7e2fd2d0"
+        },
+        {
+          "text": "email",
+          "trans": "电子邮件",
+          "box": {
+            "left": 55.718,
+            "top": 25.136,
+            "width": 7.104,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "email",
+              "cleanText": "email",
+              "box": {
+                "left": 55.718,
+                "top": 25.136,
+                "width": 7.104,
+                "height": 2.508
+              },
+              "phonetic": "/ˈiːmeɪl/",
+              "trans": "电子邮件",
+              "audioId": "w_u3_email",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "e",
+                  "mail"
+                ],
+                "formula": "电子邮件 email，信封飞到电脑里！",
+                "breakdown": "email 开头 e 发 /iː/，mail 中 ai 发 /eɪ/。",
+                "actionChallenge": "做打开信封的动作，说 email!",
+                "audio": "audio/mnemonics/u3_email.mp3"
+              }
+            }
+          ],
+          "id": "p33_s3",
+          "audioId": "s_u3_82244417f956"
+        },
+        {
+          "text": "Chinese",
+          "trans": "中国的；汉语",
+          "box": {
+            "left": 73.511,
+            "top": 25.043,
+            "width": 10.139,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "Chinese",
+              "cleanText": "Chinese",
+              "box": {
+                "left": 73.511,
+                "top": 25.043,
+                "width": 10.139,
+                "height": 2.508
+              },
+              "phonetic": "/ˌtʃaɪˈniːz/",
+              "trans": "中国的；汉语",
+              "audioId": "w_u3_chinese"
+            }
+          ],
+          "id": "p33_s4",
+          "audioId": "s_u3_8a9779f42128"
+        },
+        {
+          "text": "ten",
+          "trans": "十",
+          "box": {
+            "left": 37.554,
+            "top": 40.699,
+            "width": 4.074,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "ten",
+              "cleanText": "ten",
+              "box": {
+                "left": 37.554,
+                "top": 40.699,
+                "width": 4.074,
+                "height": 2.508
+              },
+              "phonetic": "/ten/",
+              "trans": "十",
+              "audioId": "w_ten",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "ten"
+                ],
+                "formula": "两只小手 ten，十根手指全展开！",
+                "breakdown": "ten 中 e 发短音 /e/，与 pen 和 red 中的 e 相同。",
+                "actionChallenge": "展开双手十根手指，说 ten!",
+                "audio": "audio/mnemonics/u3_ten.mp3"
+              }
+            }
+          ],
+          "id": "p33_s5",
+          "audioId": "s_u3_e4432baa9081"
+        },
+        {
+          "text": "red",
+          "trans": "红色",
+          "box": {
+            "left": 57.2,
+            "top": 40.699,
+            "width": 4.143,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "red",
+              "cleanText": "red",
+              "box": {
+                "left": 57.2,
+                "top": 40.699,
+                "width": 4.143,
+                "height": 2.508
+              },
+              "phonetic": "/red/",
+              "trans": "红色；红色的",
+              "audioId": "w_u2_red",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "red"
+                ],
+                "formula": "红灯亮起 red，停一停再前进！",
+                "breakdown": "看到红色物品就说 red，结尾 /d/ 轻轻收住。",
+                "actionChallenge": "找到一个红色物品，说 It's red!",
+                "audio": "audio/mnemonics/u2_red.mp3"
+              }
+            }
+          ],
+          "id": "p33_s6",
+          "audioId": "s_u3_b1f51a511f1d"
+        },
+        {
+          "text": "pen",
+          "trans": "钢笔",
+          "box": {
+            "left": 76.208,
+            "top": 40.699,
+            "width": 4.773,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "pen",
+              "cleanText": "pen",
+              "box": {
+                "left": 76.208,
+                "top": 40.699,
+                "width": 4.773,
+                "height": 2.508
+              },
+              "phonetic": "/pen/",
+              "trans": "钢笔",
+              "audioId": "w_u3_pen",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "pen"
+                ],
+                "formula": "钢笔 pen 写字忙，短音 /e/ 要记牢！",
+                "breakdown": "pen 中 e 发 /e/，ten、red 也有这个声音。",
+                "actionChallenge": "拿起一支笔，说 pen!",
+                "audio": "audio/mnemonics/u3_pen.mp3"
+              }
+            }
+          ],
+          "id": "p33_s7",
+          "audioId": "s_u3_e21a6b0cb193"
+        },
+        {
+          "text": "13 Listen and point. Then read and write.",
+          "trans": "13 听一听，指一指，然后读一读，写一写。",
+          "box": {
+            "left": 12.597,
+            "top": 48.02,
+            "width": 64.786,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "13",
+              "cleanText": "13",
+              "box": {
+                "left": 12.597,
+                "top": 48.164,
+                "width": 3.185,
+                "height": 2.909
+              },
+              "phonetic": "/ˌθɜːˈtiːn/",
+              "trans": "第十三项",
+              "audioId": "w_u2_13"
+            },
+            {
+              "text": "Listen",
+              "cleanText": "Listen",
+              "box": {
+                "left": 18.377,
+                "top": 48.214,
+                "width": 9.32,
+                "height": 3.091
+              },
+              "phonetic": "/ˈlɪsn/",
+              "trans": "听",
+              "audioId": "w_listen"
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 28.333,
+                "top": 48.214,
+                "width": 6.185,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "point.",
+              "cleanText": "point",
+              "box": {
+                "left": 35.153,
+                "top": 48.214,
+                "width": 8.344,
+                "height": 3.091
+              },
+              "phonetic": "/pɔɪnt/",
+              "trans": "指",
+              "audioId": "w_point"
+            },
+            {
+              "text": "Then",
+              "cleanText": "Then",
+              "box": {
+                "left": 45.17,
+                "top": 48.214,
+                "width": 7.696,
+                "height": 3.091
+              },
+              "phonetic": "/ðen/",
+              "trans": "然后",
+              "audioId": "w_then"
+            },
+            {
+              "text": "read",
+              "cleanText": "read",
+              "box": {
+                "left": 53.501,
+                "top": 48.214,
+                "width": 7.245,
+                "height": 3.091
+              },
+              "phonetic": "/riːd/",
+              "trans": "读",
+              "audioId": "w_read"
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 61.382,
+                "top": 48.214,
+                "width": 6.185,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "write.",
+              "cleanText": "write",
+              "box": {
+                "left": 68.203,
+                "top": 48.214,
+                "width": 8.195,
+                "height": 3.091
+              },
+              "phonetic": "/raɪt/",
+              "trans": "写字",
+              "audioId": "w_write",
+              "mnemonic": {
+                "type": "action",
+                "syllables": [
+                  "write"
+                ],
+                "formula": "握紧铅笔沙沙响，write 认真写名字！",
+                "breakdown": "开头的 w 不发音，rite 像笔尖在纸上流利滑过！",
+                "actionChallenge": "用食指在手心里一笔一划写字，大声说 write！",
+                "audio": "audio/mnemonics/write.mp3"
+              }
+            }
+          ],
+          "id": "p33_s8",
+          "audioId": "s_u3_6f0b929356d1"
+        },
+        {
+          "text": "Now I can",
+          "trans": "现在我能",
+          "box": {
+            "left": 15.811,
+            "top": 77.149,
+            "width": 12.676,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "Now",
+              "cleanText": "Now",
+              "box": {
+                "left": 15.811,
+                "top": 77.149,
+                "width": 5.78,
+                "height": 2.471
+              },
+              "phonetic": "/naʊ/",
+              "trans": "现在",
+              "audioId": "w_now"
+            },
+            {
+              "text": "I",
+              "cleanText": "I",
+              "box": {
+                "left": 22.287,
+                "top": 77.149,
+                "width": 0.748,
+                "height": 2.471
+              },
+              "phonetic": "/aɪ/",
+              "trans": "我",
+              "audioId": "w_i"
+            },
+            {
+              "text": "can",
+              "cleanText": "can",
+              "box": {
+                "left": 23.732,
+                "top": 77.149,
+                "width": 4.755,
+                "height": 2.471
+              },
+              "phonetic": "/kæn/",
+              "trans": "能够",
+              "audioId": "w_can"
+            }
+          ],
+          "id": "p33_s9",
+          "audioId": "s_u3_d72c64e46eac"
+        },
+        {
+          "text": "say numbers from 1 to 10;",
+          "trans": "说出从一到十的数字；",
+          "box": {
+            "left": 18.243,
+            "top": 79.846,
+            "width": 33.374,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "say",
+              "cleanText": "say",
+              "box": {
+                "left": 19.637,
+                "top": 79.846,
+                "width": 4.194,
+                "height": 2.471
+              },
+              "phonetic": "/seɪ/",
+              "trans": "说出",
+              "audioId": "w_say"
+            },
+            {
+              "text": "numbers",
+              "cleanText": "numbers",
+              "box": {
+                "left": 24.528,
+                "top": 79.846,
+                "width": 11.122,
+                "height": 2.471
+              },
+              "phonetic": "/ˈnʌmbəz/",
+              "trans": "数字（复数）",
+              "audioId": "w_u3_numbers"
+            },
+            {
+              "text": "from",
+              "cleanText": "from",
+              "box": {
+                "left": 36.346,
+                "top": 79.846,
+                "width": 5.908,
+                "height": 2.471
+              },
+              "phonetic": "/frɒm/",
+              "trans": "从；来自",
+              "audioId": "w_u3_from"
+            },
+            {
+              "text": "1",
+              "cleanText": "1",
+              "box": {
+                "left": 42.951,
+                "top": 79.846,
+                "width": 1.199,
+                "height": 2.471
+              },
+              "phonetic": "/wʌn/",
+              "trans": "一",
+              "audioId": "w_one",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "one"
+                ],
+                "formula": "一根手指 one，一个太阳挂天边！",
+                "breakdown": "one 的发音是 /wʌn/，用一根手指把声音和数量连起来。",
+                "actionChallenge": "伸出一根手指，说 one!",
+                "audio": "audio/mnemonics/u3_one.mp3"
+              }
+            },
+            {
+              "text": "to",
+              "cleanText": "to",
+              "box": {
+                "left": 44.846,
+                "top": 79.846,
+                "width": 2.55,
+                "height": 2.471
+              },
+              "phonetic": "/tuː/",
+              "trans": "到；用于动词前",
+              "audioId": "w_to"
+            },
+            {
+              "text": "10;",
+              "cleanText": "10",
+              "box": {
+                "left": 48.093,
+                "top": 79.846,
+                "width": 2.752,
+                "height": 2.471
+              },
+              "phonetic": "/ten/",
+              "trans": "十",
+              "audioId": "w_ten",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "ten"
+                ],
+                "formula": "两只小手 ten，十根手指全展开！",
+                "breakdown": "ten 中 e 发短音 /e/，与 pen 和 red 中的 e 相同。",
+                "actionChallenge": "展开双手十根手指，说 ten!",
+                "audio": "audio/mnemonics/u3_ten.mp3"
+              }
+            }
+          ],
+          "id": "p33_s10",
+          "audioId": "s_u3_e3e8769540c5"
+        },
+        {
+          "text": "use How many...? and What's the number? to talk about numbers;",
+          "trans": "用 How many...? 和 What's the number? 来谈论数字；",
+          "box": {
+            "left": 18.243,
+            "top": 82.542,
+            "width": 43.649,
+            "height": 5.168
+          },
+          "words": [
+            {
+              "text": "use",
+              "cleanText": "use",
+              "box": {
+                "left": 19.637,
+                "top": 82.542,
+                "width": 4.362,
+                "height": 2.471
+              },
+              "phonetic": "/juːz/",
+              "trans": "使用",
+              "audioId": "w_u2_use"
+            },
+            {
+              "text": "How",
+              "cleanText": "How",
+              "box": {
+                "left": 24.696,
+                "top": 82.547,
+                "width": 5.75,
+                "height": 2.467
+              },
+              "phonetic": "/haʊ/",
+              "trans": "怎样",
+              "audioId": "w_how"
+            },
+            {
+              "text": "many...?",
+              "cleanText": "many",
+              "box": {
+                "left": 31.143,
+                "top": 82.547,
+                "width": 7.104,
+                "height": 2.467
+              },
+              "phonetic": "/ˈmeni/",
+              "trans": "多少；许多",
+              "audioId": "w_u3_many",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "man",
+                  "y"
+                ],
+                "formula": "想问多少用 many，数一数就知道！",
+                "breakdown": "How many 用来问数量，后面接可数名词的复数形式。",
+                "actionChallenge": "指向几支笔，问 How many pens?",
+                "audio": "audio/mnemonics/u3_many.mp3"
+              }
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 42.23,
+                "top": 82.542,
+                "width": 4.987,
+                "height": 2.471
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and"
+            },
+            {
+              "text": "What's",
+              "cleanText": "What's",
+              "box": {
+                "left": 47.914,
+                "top": 82.547,
+                "width": 8.524,
+                "height": 2.467
+              },
+              "phonetic": "/wɒts/",
+              "trans": "是什么",
+              "audioId": "w_whats"
+            },
+            {
+              "text": "the",
+              "cleanText": "the",
+              "box": {
+                "left": 57.135,
+                "top": 82.547,
+                "width": 4.061,
+                "height": 2.467
+              },
+              "phonetic": "/ðə/",
+              "trans": "这；那（定冠词）",
+              "audioId": "w_the"
+            },
+            {
+              "text": "number?",
+              "cleanText": "number",
+              "box": {
+                "left": 19.594,
+                "top": 85.244,
+                "width": 9.918,
+                "height": 2.467
+              },
+              "phonetic": "/ˈnʌmbə(r)/",
+              "trans": "标数字",
+              "audioId": "w_number"
+            },
+            {
+              "text": "to",
+              "cleanText": "to",
+              "box": {
+                "left": 31.546,
+                "top": 85.24,
+                "width": 2.55,
+                "height": 2.471
+              },
+              "phonetic": "/tuː/",
+              "trans": "到；用于动词前",
+              "audioId": "w_to"
+            },
+            {
+              "text": "talk",
+              "cleanText": "talk",
+              "box": {
+                "left": 34.792,
+                "top": 85.24,
+                "width": 4.723,
+                "height": 2.471
+              },
+              "phonetic": "/tɔːk/",
+              "trans": "谈论；说话",
+              "audioId": "w_u2_talk"
+            },
+            {
+              "text": "about",
+              "cleanText": "about",
+              "box": {
+                "left": 40.212,
+                "top": 85.24,
+                "width": 7.561,
+                "height": 2.471
+              },
+              "phonetic": "/əˈbaʊt/",
+              "trans": "关于",
+              "audioId": "w_u2_about"
+            },
+            {
+              "text": "numbers;",
+              "cleanText": "numbers",
+              "box": {
+                "left": 48.469,
+                "top": 85.24,
+                "width": 11.122,
+                "height": 2.471
+              },
+              "phonetic": "/ˈnʌmbəz/",
+              "trans": "数字（复数）",
+              "audioId": "w_u3_numbers"
+            }
+          ],
+          "id": "p33_s11",
+          "audioId": "s_u3_8fb3033cc102"
+        },
+        {
+          "text": "find numbers in life.",
+          "trans": "在生活中找到数字。",
+          "box": {
+            "left": 18.243,
+            "top": 87.936,
+            "width": 26.347,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "find",
+              "cleanText": "find",
+              "box": {
+                "left": 19.637,
+                "top": 87.936,
+                "width": 4.864,
+                "height": 2.471
+              },
+              "phonetic": "/faɪnd/",
+              "trans": "找到；发现",
+              "audioId": "w_u2_find"
+            },
+            {
+              "text": "numbers",
+              "cleanText": "numbers",
+              "box": {
+                "left": 25.198,
+                "top": 87.936,
+                "width": 11.122,
+                "height": 2.471
+              },
+              "phonetic": "/ˈnʌmbəz/",
+              "trans": "数字（复数）",
+              "audioId": "w_u3_numbers"
+            },
+            {
+              "text": "in",
+              "cleanText": "in",
+              "box": {
+                "left": 37.016,
+                "top": 87.936,
+                "width": 2.317,
+                "height": 2.471
+              },
+              "phonetic": "/ɪn/",
+              "trans": "在……中",
+              "audioId": "w_in"
+            },
+            {
+              "text": "life.",
+              "cleanText": "life",
+              "box": {
+                "left": 40.03,
+                "top": 87.936,
+                "width": 3.786,
+                "height": 2.471
+              },
+              "phonetic": "/laɪf/",
+              "trans": "生活",
+              "audioId": "w_u2_life"
+            }
+          ],
+          "id": "p33_s12",
+          "audioId": "s_u3_130546ae6d06"
+        },
+        {
+          "text": "E e",
+          "trans": "字母 E 的大写和小写",
+          "box": {
+            "left": 15.623,
+            "top": 56.896,
+            "width": 10.079,
+            "height": 5.464
+          },
+          "words": [
+            {
+              "text": "E",
+              "cleanText": "E",
+              "box": {
+                "left": 15.623,
+                "top": 56.896,
+                "width": 5.88,
+                "height": 5.226
+              },
+              "phonetic": "/iː/",
+              "trans": "字母 E",
+              "audioId": "w_u3_letter_e"
+            },
+            {
+              "text": "e",
+              "cleanText": "e",
+              "box": {
+                "left": 21.503,
+                "top": 59.034,
+                "width": 4.2,
+                "height": 3.326
+              },
+              "phonetic": "/iː/",
+              "trans": "字母 E",
+              "audioId": "w_u3_letter_e"
+            }
+          ],
+          "id": "p33_s13",
+          "audioId": "s_u3_f6aba1c8971c"
+        },
+        {
+          "text": "F f",
+          "trans": "字母 F 的大写和小写",
+          "box": {
+            "left": 36.118,
+            "top": 57.015,
+            "width": 11.255,
+            "height": 7.127
+          },
+          "words": [
+            {
+              "text": "F",
+              "cleanText": "F",
+              "box": {
+                "left": 36.118,
+                "top": 57.015,
+                "width": 5.88,
+                "height": 5.108
+              },
+              "phonetic": "/ef/",
+              "trans": "字母 F",
+              "audioId": "w_u3_letter_f"
+            },
+            {
+              "text": "f",
+              "cleanText": "f",
+              "box": {
+                "left": 43.005,
+                "top": 57.133,
+                "width": 4.368,
+                "height": 7.008
+              },
+              "phonetic": "/ef/",
+              "trans": "字母 F",
+              "audioId": "w_u3_letter_f"
+            }
+          ],
+          "id": "p33_s14",
+          "audioId": "s_u3_3595788ae6b1"
+        },
+        {
+          "text": "G g",
+          "trans": "字母 G 的大写和小写",
+          "box": {
+            "left": 56.948,
+            "top": 56.896,
+            "width": 12.767,
+            "height": 7.364
+          },
+          "words": [
+            {
+              "text": "G",
+              "cleanText": "G",
+              "box": {
+                "left": 56.948,
+                "top": 56.896,
+                "width": 6.72,
+                "height": 5.464
+              },
+              "phonetic": "/dʒiː/",
+              "trans": "字母 G",
+              "audioId": "w_u3_letter_g"
+            },
+            {
+              "text": "g",
+              "cleanText": "g",
+              "box": {
+                "left": 65.012,
+                "top": 59.034,
+                "width": 4.704,
+                "height": 5.226
+              },
+              "phonetic": "/dʒiː/",
+              "trans": "字母 G",
+              "audioId": "w_u3_letter_g"
+            }
+          ],
+          "id": "p33_s15",
+          "audioId": "s_u3_90c76fa8ab18"
+        },
+        {
+          "text": "H h",
+          "trans": "字母 H 的大写和小写",
+          "box": {
+            "left": 78.283,
+            "top": 57.015,
+            "width": 12.095,
+            "height": 5.345
+          },
+          "words": [
+            {
+              "text": "H",
+              "cleanText": "H",
+              "box": {
+                "left": 78.283,
+                "top": 57.015,
+                "width": 6.72,
+                "height": 5.108
+              },
+              "phonetic": "/eɪtʃ/",
+              "trans": "字母 H",
+              "audioId": "w_u3_letter_h"
+            },
+            {
+              "text": "h",
+              "cleanText": "h",
+              "box": {
+                "left": 85.339,
+                "top": 57.015,
+                "width": 5.04,
+                "height": 5.345
+              },
+              "phonetic": "/eɪtʃ/",
+              "trans": "字母 H",
+              "audioId": "w_u3_letter_h"
+            }
+          ],
+          "id": "p33_s16",
+          "audioId": "s_u3_4ff726b9ecac"
+        }
+      ]
     }
   ]
 };
