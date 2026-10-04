@@ -42495,6 +42495,11824 @@ window.BOOK_DATA = {
           "audioId": "s_u5_9ab16ab767c0"
         }
       ]
+    },
+    {
+      "pageNumber": 46,
+      "pageIndex": 50,
+      "title": "Unit 6 - Ready to learn: Meet my family",
+      "image": "pages/page_50.png",
+      "sentences": [
+        {
+          "text": "Meet my family",
+          "trans": "认识我的家人",
+          "box": {
+            "left": 25.712,
+            "top": 1.883,
+            "width": 45.77,
+            "height": 7.763
+          },
+          "words": [
+            {
+              "text": "Meet",
+              "cleanText": "Meet",
+              "box": {
+                "left": 25.712,
+                "top": 3.469,
+                "width": 15.593,
+                "height": 6.177
+              },
+              "phonetic": "/miːt/",
+              "trans": "结识",
+              "audioId": "w_meet",
+              "mnemonic": {
+                "type": "action",
+                "syllables": [
+                  "meet"
+                ],
+                "formula": "千里相会来握手，meet 遇见好朋友！",
+                "breakdown": "中间两个 ee 就像两个人紧紧握住的双手！",
+                "actionChallenge": "伸出右手做握手姿势，热情说 meet！",
+                "audio": "audio/mnemonics/meet.mp3"
+              }
+            },
+            {
+              "text": "my",
+              "cleanText": "my",
+              "box": {
+                "left": 42.3,
+                "top": 2.947,
+                "width": 8.932,
+                "height": 5.827
+              },
+              "phonetic": "/maɪ/",
+              "trans": "我的",
+              "audioId": "w_my",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "my"
+                ],
+                "formula": "指着自己说 my，我的名字 my name。",
+                "breakdown": "my 表示我的，后面通常接名词。My name 是我的名字，my book 是我的书，y 发 /aɪ/。",
+                "actionChallenge": "指着课本说 my book。",
+                "audio": "audio/mnemonics/full_my_03846851.mp3"
+              }
+            },
+            {
+              "text": "family",
+              "cleanText": "family",
+              "box": {
+                "left": 52.227,
+                "top": 1.883,
+                "width": 19.256,
+                "height": 6.37
+              },
+              "phonetic": "/ˈfæməli/",
+              "trans": "家庭；家人",
+              "audioId": "w_u6_family",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "fam",
+                  "i",
+                  "ly"
+                ],
+                "formula": "family 家人聚一起，相互关心多温暖。",
+                "breakdown": "family 表示家庭、家人，重音在前；Meet my family 是认识我的家人。family tree 是家谱。",
+                "actionChallenge": "指向家人的照片，说 my family。",
+                "audio": "audio/mnemonics/full_family_d34a569a.mp3"
+              }
+            }
+          ],
+          "id": "p50_s0",
+          "audioId": "s_u6_e29a9dc58552"
+        },
+        {
+          "text": "1 Listen and chant. Then point and say.",
+          "trans": "1 听一听，有节奏地念一念，然后指一指，说一说。",
+          "box": {
+            "left": 11.351,
+            "top": 25.149,
+            "width": 62.936,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "1",
+              "cleanText": "1",
+              "box": {
+                "left": 11.351,
+                "top": 25.293,
+                "width": 1.364,
+                "height": 2.909
+              },
+              "phonetic": "/wʌn/",
+              "trans": "一",
+              "audioId": "w_one",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "one"
+                ],
+                "formula": "一根手指 one，一个太阳挂天边！",
+                "breakdown": "one 的发音是 /wʌn/，用一根手指把声音和数量连起来。",
+                "actionChallenge": "伸出一根手指，说 one!",
+                "audio": "audio/mnemonics/u3_one.mp3"
+              }
+            },
+            {
+              "text": "Listen",
+              "cleanText": "Listen",
+              "box": {
+                "left": 16.215,
+                "top": 25.343,
+                "width": 9.326,
+                "height": 3.091
+              },
+              "phonetic": "/ˈlɪsn/",
+              "trans": "听",
+              "audioId": "w_listen",
+              "mnemonic": {
+                "type": "action",
+                "syllables": [
+                  "lis",
+                  "ten"
+                ],
+                "formula": "竖起耳朵立起来，listen 仔细听！",
+                "breakdown": "开头的 lis 谐音‘立起’耳朵，中间的 t 不发音哦！",
+                "actionChallenge": "双手放在耳边做大耳朵状，轻声说 listen...",
+                "audio": "audio/mnemonics/listen.mp3"
+              }
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 26.18,
+                "top": 25.343,
+                "width": 6.188,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "and"
+                ],
+                "formula": "你 and 我，好朋友手牵手！",
+                "breakdown": "and 就像两只握在一起的手，把两个好朋友连在一起！",
+                "actionChallenge": "伸出双手握一握，大声说 and！",
+                "audio": "audio/mnemonics/and.mp3"
+              }
+            },
+            {
+              "text": "chant.",
+              "cleanText": "chant",
+              "box": {
+                "left": 33.007,
+                "top": 25.343,
+                "width": 9.2,
+                "height": 3.091
+              },
+              "phonetic": "/tʃɑːnt/",
+              "trans": "说唱；有节奏地念",
+              "audioId": "w_u2_chant",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "chant"
+                ],
+                "formula": "拍着节奏 chant，词句跟着节拍念。",
+                "breakdown": "chant 是有节奏地念或说唱，和带旋律的 sing 不同。ch 发 /tʃ/，可以边拍手边念。",
+                "actionChallenge": "拍两下手，有节奏地说 red, blue。",
+                "audio": "audio/mnemonics/full_chant_2b9b466c.mp3"
+              }
+            },
+            {
+              "text": "Then",
+              "cleanText": "Then",
+              "box": {
+                "left": 43.883,
+                "top": 25.343,
+                "width": 7.699,
+                "height": 3.091
+              },
+              "phonetic": "/ðen/",
+              "trans": "然后",
+              "audioId": "w_then",
+              "mnemonic": {
+                "type": "story",
+                "syllables": [
+                  "then"
+                ],
+                "formula": "一步一步往前走，then 接着看下一步！",
+                "breakdown": "th 发咬舌音，en 像排队一个接一个往前走！",
+                "actionChallenge": "用双手做出一步一步前进的走动动作，说 then！",
+                "audio": "audio/mnemonics/then.mp3"
+              }
+            },
+            {
+              "text": "point",
+              "cleanText": "point",
+              "box": {
+                "left": 52.221,
+                "top": 25.343,
+                "width": 8.351,
+                "height": 3.091
+              },
+              "phonetic": "/pɔɪnt/",
+              "trans": "指",
+              "audioId": "w_point",
+              "mnemonic": {
+                "type": "shape",
+                "syllables": [
+                  "point"
+                ],
+                "formula": "伸出食指指一点，point 瞄准大目标！",
+                "breakdown": "字母 i 头顶上有一个小实心点，正对应伸出的食指尖！",
+                "actionChallenge": "伸出右手食指笔直指向前方，喊出 point！",
+                "audio": "audio/mnemonics/point.mp3"
+              }
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 61.21,
+                "top": 25.343,
+                "width": 6.188,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "and"
+                ],
+                "formula": "你 and 我，好朋友手牵手！",
+                "breakdown": "and 就像两只握在一起的手，把两个好朋友连在一起！",
+                "actionChallenge": "伸出双手握一握，大声说 and！",
+                "audio": "audio/mnemonics/and.mp3"
+              }
+            },
+            {
+              "text": "say.",
+              "cleanText": "say",
+              "box": {
+                "left": 68.038,
+                "top": 25.343,
+                "width": 5.391,
+                "height": 3.091
+              },
+              "phonetic": "/seɪ/",
+              "trans": "说出",
+              "audioId": "w_say",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "say"
+                ],
+                "formula": "把话 say 说出来，ay 发音记起来。",
+                "breakdown": "say 表示说，强调说出的内容。Say hello 是说你好；ay 发 /eɪ/，与 day 的韵尾相同。",
+                "actionChallenge": "说 Hello，再说 Say hello。",
+                "audio": "audio/mnemonics/full_say_a0b967fc.mp3"
+              }
+            }
+          ],
+          "id": "p50_s1",
+          "audioId": "s_u6_c976dfafc3e9"
+        },
+        {
+          "text": "dad",
+          "trans": "爸爸",
+          "box": {
+            "left": 60.268,
+            "top": 29.333,
+            "width": 5.11,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "dad",
+              "cleanText": "dad",
+              "box": {
+                "left": 60.268,
+                "top": 29.333,
+                "width": 5.11,
+                "height": 2.508
+              },
+              "phonetic": "/dæd/",
+              "trans": "爸爸",
+              "audioId": "w_u3_dad",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "dad"
+                ],
+                "formula": "爸爸 dad，开头结尾两个 d。",
+                "breakdown": "dad 是亲切地称呼爸爸的词。a 发短音 /æ/；读完最后的 d，不要再加一个额外的元音。",
+                "actionChallenge": "看看家人的照片，说 Dad。",
+                "audio": "audio/mnemonics/full_dad_6fe8ecbc.mp3"
+              }
+            }
+          ],
+          "id": "p50_s2",
+          "audioId": "s_u6_6fe8ecbc1dea"
+        },
+        {
+          "text": "me",
+          "trans": "我",
+          "box": {
+            "left": 72.106,
+            "top": 29.266,
+            "width": 4.01,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "me",
+              "cleanText": "me",
+              "box": {
+                "left": 72.106,
+                "top": 29.266,
+                "width": 4.01,
+                "height": 2.508
+              },
+              "phonetic": "/miː/",
+              "trans": "我（宾格）",
+              "audioId": "w_u2_me",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "me"
+                ],
+                "formula": "你帮助我 help me，me 站在动作后。",
+                "breakdown": "me 表示我，是 I 的宾格。Let me think 和 Thank you for helping me 都把 me 放在动词或介词后。",
+                "actionChallenge": "指着自己，说 Help me, please。",
+                "audio": "audio/mnemonics/full_me_2744ccd1.mp3"
+              }
+            }
+          ],
+          "id": "p50_s3",
+          "audioId": "s_u6_2744ccd10c75"
+        },
+        {
+          "text": "mum",
+          "trans": "妈妈",
+          "box": {
+            "left": 81.76,
+            "top": 30.497,
+            "width": 6.68,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "mum",
+              "cleanText": "mum",
+              "box": {
+                "left": 81.76,
+                "top": 30.497,
+                "width": 6.68,
+                "height": 2.508
+              },
+              "phonetic": "/mʌm/",
+              "trans": "妈妈",
+              "audioId": "w_u2_mum",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "mum"
+                ],
+                "formula": "妈妈 mum，前后两个 m 抱着你。",
+                "breakdown": "mum 是英式英语对妈妈的亲切称呼，u 发 /ʌ/。美式英语常用 mom，课本采用 mum。",
+                "actionChallenge": "做拥抱动作，说 Mum。",
+                "audio": "audio/mnemonics/full_mum_f2d758f9.mp3"
+              }
+            }
+          ],
+          "id": "p50_s4",
+          "audioId": "s_u6_f2d758f9e379"
+        },
+        {
+          "text": "brother",
+          "trans": "兄弟",
+          "box": {
+            "left": 53.597,
+            "top": 47.106,
+            "width": 9.587,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "brother",
+              "cleanText": "brother",
+              "box": {
+                "left": 53.597,
+                "top": 47.106,
+                "width": 9.587,
+                "height": 2.508
+              },
+              "phonetic": "/ˈbrʌðə(r)/",
+              "trans": "兄弟",
+              "audioId": "w_u6_brother",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "broth",
+                  "er"
+                ],
+                "formula": "brother 兄弟是一家，哥哥弟弟都能叫。",
+                "breakdown": "brother 可以指哥哥或弟弟，不区分年龄；th 发有声 /ð/，不要读成 /s/。",
+                "actionChallenge": "指向课本中的男孩，说 my brother。",
+                "audio": "audio/mnemonics/full_brother_0b4bd77c.mp3"
+              }
+            }
+          ],
+          "id": "p50_s5",
+          "audioId": "s_u6_0b4bd77cec70"
+        },
+        {
+          "text": "sister",
+          "trans": "姐妹",
+          "box": {
+            "left": 72.56,
+            "top": 46.179,
+            "width": 6.813,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "sister",
+              "cleanText": "sister",
+              "box": {
+                "left": 72.56,
+                "top": 46.179,
+                "width": 6.813,
+                "height": 2.508
+              },
+              "phonetic": "/ˈsɪstə(r)/",
+              "trans": "姐妹",
+              "audioId": "w_u6_sister",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "sis",
+                  "ter"
+                ],
+                "formula": "sister 姐妹是一家，姐姐妹妹都能叫。",
+                "breakdown": "sister 可以指姐姐或妹妹，不区分年龄，重音在前。This is my sister 是这是我的姐妹。",
+                "actionChallenge": "指向课本中的女孩，说 my sister。",
+                "audio": "audio/mnemonics/full_sister_1980d392.mp3"
+              }
+            }
+          ],
+          "id": "p50_s6",
+          "audioId": "s_u6_1980d3927f07"
+        },
+        {
+          "text": "grandpa",
+          "trans": "爷爷；外公",
+          "box": {
+            "left": 57.195,
+            "top": 64.934,
+            "width": 11.165,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "grandpa",
+              "cleanText": "grandpa",
+              "box": {
+                "left": 57.195,
+                "top": 64.934,
+                "width": 11.165,
+                "height": 2.508
+              },
+              "phonetic": "/ˈɡrænpɑː/",
+              "trans": "爷爷；外公",
+              "audioId": "w_u6_grandpa",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "grand",
+                  "pa"
+                ],
+                "formula": "grand 加 pa，grandpa 爷爷或外公。",
+                "breakdown": "grandpa 是对祖父或外祖父的亲切称呼，较正式的词是 grandfather，英语不区分父系和母系。",
+                "actionChallenge": "看着课本中的长辈，说 Grandpa。",
+                "audio": "audio/mnemonics/full_grandpa_1eb4d6a0.mp3"
+              }
+            }
+          ],
+          "id": "p50_s7",
+          "audioId": "s_u6_1eb4d6a000ef"
+        },
+        {
+          "text": "grandma",
+          "trans": "奶奶；外婆",
+          "box": {
+            "left": 76.28,
+            "top": 64.81,
+            "width": 11.989,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "grandma",
+              "cleanText": "grandma",
+              "box": {
+                "left": 76.28,
+                "top": 64.81,
+                "width": 11.989,
+                "height": 2.508
+              },
+              "phonetic": "/ˈɡrænmɑː/",
+              "trans": "奶奶；外婆",
+              "audioId": "w_u6_grandma",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "grand",
+                  "ma"
+                ],
+                "formula": "grand 加 ma，grandma 奶奶或外婆。",
+                "breakdown": "grandma 是对祖母或外祖母的亲切称呼，较正式的词是 grandmother，英语不区分父系和母系。",
+                "actionChallenge": "看着课本中的长辈，说 Grandma。",
+                "audio": "audio/mnemonics/full_grandma_ba8d3e6a.mp3"
+              }
+            }
+          ],
+          "id": "p50_s8",
+          "audioId": "s_u6_ba8d3e6a2d8b"
+        },
+        {
+          "text": "uncle",
+          "trans": "叔叔；伯伯；舅舅；姑父；姨父",
+          "box": {
+            "left": 7.056,
+            "top": 72.219,
+            "width": 7.091,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "uncle",
+              "cleanText": "uncle",
+              "box": {
+                "left": 7.056,
+                "top": 72.219,
+                "width": 7.091,
+                "height": 2.508
+              },
+              "phonetic": "/ˈʌŋkl/",
+              "trans": "叔叔；伯伯；舅舅；姑父；姨父",
+              "audioId": "w_u6_uncle",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "un",
+                  "cle"
+                ],
+                "formula": "uncle 男性长辈，叔叔舅舅都能叫。",
+                "breakdown": "uncle 可指父母的兄弟，或父母姐妹的丈夫，英语一个词对应中文多种亲属称呼；u 发 /ʌ/。",
+                "actionChallenge": "找到故事中的男性长辈，说 Uncle。",
+                "audio": "audio/mnemonics/full_uncle_3107ea03.mp3"
+              }
+            }
+          ],
+          "id": "p50_s9",
+          "audioId": "s_u6_3107ea0301a2"
+        },
+        {
+          "text": "aunt",
+          "trans": "阿姨；姑姑；姨妈；伯母；婶婶；舅妈",
+          "box": {
+            "left": 19.775,
+            "top": 73.204,
+            "width": 6.074,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "aunt",
+              "cleanText": "aunt",
+              "box": {
+                "left": 19.775,
+                "top": 73.204,
+                "width": 6.074,
+                "height": 2.508
+              },
+              "phonetic": "/ɑːnt/",
+              "trans": "阿姨；姑姑；姨妈；伯母；婶婶；舅妈",
+              "audioId": "w_u6_aunt",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "aunt"
+                ],
+                "formula": "aunt 女性长辈，姑姑姨妈都能叫。",
+                "breakdown": "aunt 可指父母的姐妹，或父母兄弟的妻子；英式常读 /ɑːnt/，美式也常读 /ænt/。",
+                "actionChallenge": "找到故事中的女性长辈，说 Aunt。",
+                "audio": "audio/mnemonics/full_aunt_a892fec0.mp3"
+              }
+            }
+          ],
+          "id": "p50_s10",
+          "audioId": "s_u6_a892fec0a7ca"
+        },
+        {
+          "text": "Hello, Dad. Hello, Mum.",
+          "trans": "你好，爸爸。你好，妈妈。",
+          "box": {
+            "left": 12.02,
+            "top": 41.539,
+            "width": 30.301,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "Hello,",
+              "cleanText": "Hello",
+              "box": {
+                "left": 12.02,
+                "top": 41.539,
+                "width": 6.68,
+                "height": 2.471
+              },
+              "phonetic": "/həˈləʊ/",
+              "trans": "你好",
+              "audioId": "w_hello",
+              "mnemonic": {
+                "type": "sound",
+                "syllables": [
+                  "hel",
+                  "lo"
+                ],
+                "formula": "挥起小手招招风，热情大喊一声 hello！",
+                "breakdown": "h 像竖起的小木梯，ello 像大家热情招手！",
+                "actionChallenge": "热情向大家用力挥手，大声说 hello！",
+                "audio": "audio/mnemonics/hello.mp3"
+              }
+            },
+            {
+              "text": "Dad.",
+              "cleanText": "Dad",
+              "box": {
+                "left": 20.117,
+                "top": 41.539,
+                "width": 5.387,
+                "height": 2.471
+              },
+              "phonetic": "/dæd/",
+              "trans": "爸爸",
+              "audioId": "w_u3_dad",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "dad"
+                ],
+                "formula": "爸爸 dad，开头结尾两个 d。",
+                "breakdown": "dad 是亲切地称呼爸爸的词。a 发短音 /æ/；读完最后的 d，不要再加一个额外的元音。",
+                "actionChallenge": "看看家人的照片，说 Dad。",
+                "audio": "audio/mnemonics/full_dad_6fe8ecbc.mp3"
+              }
+            },
+            {
+              "text": "Hello,",
+              "cleanText": "Hello",
+              "box": {
+                "left": 26.975,
+                "top": 41.539,
+                "width": 6.68,
+                "height": 2.471
+              },
+              "phonetic": "/həˈləʊ/",
+              "trans": "你好",
+              "audioId": "w_hello",
+              "mnemonic": {
+                "type": "sound",
+                "syllables": [
+                  "hel",
+                  "lo"
+                ],
+                "formula": "挥起小手招招风，热情大喊一声 hello！",
+                "breakdown": "h 像竖起的小木梯，ello 像大家热情招手！",
+                "actionChallenge": "热情向大家用力挥手，大声说 hello！",
+                "audio": "audio/mnemonics/hello.mp3"
+              }
+            },
+            {
+              "text": "Mum.",
+              "cleanText": "Mum",
+              "box": {
+                "left": 35.073,
+                "top": 41.539,
+                "width": 6.474,
+                "height": 2.471
+              },
+              "phonetic": "/mʌm/",
+              "trans": "妈妈",
+              "audioId": "w_u2_mum",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "mum"
+                ],
+                "formula": "妈妈 mum，前后两个 m 抱着你。",
+                "breakdown": "mum 是英式英语对妈妈的亲切称呼，u 发 /ʌ/。美式英语常用 mom，课本采用 mum。",
+                "actionChallenge": "做拥抱动作，说 Mum。",
+                "audio": "audio/mnemonics/full_mum_f2d758f9.mp3"
+              }
+            }
+          ],
+          "id": "p50_s11",
+          "audioId": "s_u6_5bbed6559db8"
+        },
+        {
+          "text": "Read with me. Read with me.",
+          "trans": "和我一起读。和我一起读。",
+          "box": {
+            "left": 12.02,
+            "top": 44.774,
+            "width": 36.567,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "Read",
+              "cleanText": "Read",
+              "box": {
+                "left": 12.02,
+                "top": 44.774,
+                "width": 6.469,
+                "height": 2.471
+              },
+              "phonetic": "/riːd/",
+              "trans": "读",
+              "audioId": "w_read",
+              "mnemonic": {
+                "type": "shape",
+                "syllables": [
+                  "read"
+                ],
+                "formula": "打开书本看仔细，大声跟读 read read read！",
+                "breakdown": "r 像翻开的书角，ead 像一行行排得整整齐齐的文字！",
+                "actionChallenge": "双手捧起做读书状，大声朗诵 read！",
+                "audio": "audio/mnemonics/read.mp3"
+              }
+            },
+            {
+              "text": "with",
+              "cleanText": "with",
+              "box": {
+                "left": 19.185,
+                "top": 44.774,
+                "width": 5.345,
+                "height": 2.471
+              },
+              "phonetic": "/wɪð/",
+              "trans": "和……一起",
+              "audioId": "w_u5_with",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "with"
+                ],
+                "formula": "with 和你在一起，跟我回家用 with me。",
+                "breakdown": "with 表示和……一起；Come home with me 是跟我回家。th 可以读 /ð/ 或 /θ/，舌尖轻放齿间。",
+                "actionChallenge": "指指自己和伙伴，说 with me。",
+                "audio": "audio/mnemonics/full_with_0695b563.mp3"
+              }
+            },
+            {
+              "text": "me.",
+              "cleanText": "me",
+              "box": {
+                "left": 25.227,
+                "top": 44.774,
+                "width": 3.954,
+                "height": 2.471
+              },
+              "phonetic": "/miː/",
+              "trans": "我（宾格）",
+              "audioId": "w_u2_me",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "me"
+                ],
+                "formula": "你帮助我 help me，me 站在动作后。",
+                "breakdown": "me 表示我，是 I 的宾格。Let me think 和 Thank you for helping me 都把 me 放在动词或介词后。",
+                "actionChallenge": "指着自己，说 Help me, please。",
+                "audio": "audio/mnemonics/full_me_2744ccd1.mp3"
+              }
+            },
+            {
+              "text": "Read",
+              "cleanText": "Read",
+              "box": {
+                "left": 30.652,
+                "top": 44.774,
+                "width": 6.469,
+                "height": 2.471
+              },
+              "phonetic": "/riːd/",
+              "trans": "读",
+              "audioId": "w_read",
+              "mnemonic": {
+                "type": "shape",
+                "syllables": [
+                  "read"
+                ],
+                "formula": "打开书本看仔细，大声跟读 read read read！",
+                "breakdown": "r 像翻开的书角，ead 像一行行排得整整齐齐的文字！",
+                "actionChallenge": "双手捧起做读书状，大声朗诵 read！",
+                "audio": "audio/mnemonics/read.mp3"
+              }
+            },
+            {
+              "text": "with",
+              "cleanText": "with",
+              "box": {
+                "left": 37.817,
+                "top": 44.774,
+                "width": 5.345,
+                "height": 2.471
+              },
+              "phonetic": "/wɪð/",
+              "trans": "和……一起",
+              "audioId": "w_u5_with",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "with"
+                ],
+                "formula": "with 和你在一起，跟我回家用 with me。",
+                "breakdown": "with 表示和……一起；Come home with me 是跟我回家。th 可以读 /ð/ 或 /θ/，舌尖轻放齿间。",
+                "actionChallenge": "指指自己和伙伴，说 with me。",
+                "audio": "audio/mnemonics/full_with_0695b563.mp3"
+              }
+            },
+            {
+              "text": "me.",
+              "cleanText": "me",
+              "box": {
+                "left": 43.858,
+                "top": 44.774,
+                "width": 3.954,
+                "height": 2.471
+              },
+              "phonetic": "/miː/",
+              "trans": "我（宾格）",
+              "audioId": "w_u2_me",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "me"
+                ],
+                "formula": "你帮助我 help me，me 站在动作后。",
+                "breakdown": "me 表示我，是 I 的宾格。Let me think 和 Thank you for helping me 都把 me 放在动词或介词后。",
+                "actionChallenge": "指着自己，说 Help me, please。",
+                "audio": "audio/mnemonics/full_me_2744ccd1.mp3"
+              }
+            }
+          ],
+          "id": "p50_s12",
+          "audioId": "s_u6_dd3eea6c7b45"
+        },
+        {
+          "text": "Hello, Brother. Hello, Sister.",
+          "trans": "你好，兄弟。你好，姐妹。",
+          "box": {
+            "left": 12.02,
+            "top": 51.246,
+            "width": 34.233,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "Hello,",
+              "cleanText": "Hello",
+              "box": {
+                "left": 12.02,
+                "top": 51.246,
+                "width": 6.68,
+                "height": 2.471
+              },
+              "phonetic": "/həˈləʊ/",
+              "trans": "你好",
+              "audioId": "w_hello",
+              "mnemonic": {
+                "type": "sound",
+                "syllables": [
+                  "hel",
+                  "lo"
+                ],
+                "formula": "挥起小手招招风，热情大喊一声 hello！",
+                "breakdown": "h 像竖起的小木梯，ello 像大家热情招手！",
+                "actionChallenge": "热情向大家用力挥手，大声说 hello！",
+                "audio": "audio/mnemonics/hello.mp3"
+              }
+            },
+            {
+              "text": "Brother.",
+              "cleanText": "Brother",
+              "box": {
+                "left": 20.117,
+                "top": 51.246,
+                "width": 9.256,
+                "height": 2.471
+              },
+              "phonetic": "/ˈbrʌðə(r)/",
+              "trans": "兄弟",
+              "audioId": "w_u6_brother",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "broth",
+                  "er"
+                ],
+                "formula": "brother 兄弟是一家，哥哥弟弟都能叫。",
+                "breakdown": "brother 可以指哥哥或弟弟，不区分年龄；th 发有声 /ð/，不要读成 /s/。",
+                "actionChallenge": "指向课本中的男孩，说 my brother。",
+                "audio": "audio/mnemonics/full_brother_0b4bd77c.mp3"
+              }
+            },
+            {
+              "text": "Hello,",
+              "cleanText": "Hello",
+              "box": {
+                "left": 30.71,
+                "top": 51.246,
+                "width": 6.68,
+                "height": 2.471
+              },
+              "phonetic": "/həˈləʊ/",
+              "trans": "你好",
+              "audioId": "w_hello",
+              "mnemonic": {
+                "type": "sound",
+                "syllables": [
+                  "hel",
+                  "lo"
+                ],
+                "formula": "挥起小手招招风，热情大喊一声 hello！",
+                "breakdown": "h 像竖起的小木梯，ello 像大家热情招手！",
+                "actionChallenge": "热情向大家用力挥手，大声说 hello！",
+                "audio": "audio/mnemonics/hello.mp3"
+              }
+            },
+            {
+              "text": "Sister.",
+              "cleanText": "Sister",
+              "box": {
+                "left": 38.807,
+                "top": 51.246,
+                "width": 6.805,
+                "height": 2.471
+              },
+              "phonetic": "/ˈsɪstə(r)/",
+              "trans": "姐妹",
+              "audioId": "w_u6_sister",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "sis",
+                  "ter"
+                ],
+                "formula": "sister 姐妹是一家，姐姐妹妹都能叫。",
+                "breakdown": "sister 可以指姐姐或妹妹，不区分年龄，重音在前。This is my sister 是这是我的姐妹。",
+                "actionChallenge": "指向课本中的女孩，说 my sister。",
+                "audio": "audio/mnemonics/full_sister_1980d392.mp3"
+              }
+            }
+          ],
+          "id": "p50_s13",
+          "audioId": "s_u6_80fdd7363e03"
+        },
+        {
+          "text": "Play with me. Play with me.",
+          "trans": "和我一起玩。和我一起玩。",
+          "box": {
+            "left": 12.02,
+            "top": 54.481,
+            "width": 34.185,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "Play",
+              "cleanText": "Play",
+              "box": {
+                "left": 12.02,
+                "top": 54.481,
+                "width": 5.278,
+                "height": 2.471
+              },
+              "phonetic": "/pleɪ/",
+              "trans": "玩；玩耍",
+              "audioId": "w_play",
+              "mnemonic": {
+                "type": "story",
+                "syllables": [
+                  "play"
+                ],
+                "formula": "完成作业真开心，奔向草地开怀 play！",
+                "breakdown": "p 像举起的小彩旗，lay 像躺在草地上看蓝天！",
+                "actionChallenge": "开心地蹦跳一下，拍拍手说 play！",
+                "audio": "audio/mnemonics/play.mp3"
+              }
+            },
+            {
+              "text": "with",
+              "cleanText": "with",
+              "box": {
+                "left": 17.995,
+                "top": 54.481,
+                "width": 5.345,
+                "height": 2.471
+              },
+              "phonetic": "/wɪð/",
+              "trans": "和……一起",
+              "audioId": "w_u5_with",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "with"
+                ],
+                "formula": "with 和你在一起，跟我回家用 with me。",
+                "breakdown": "with 表示和……一起；Come home with me 是跟我回家。th 可以读 /ð/ 或 /θ/，舌尖轻放齿间。",
+                "actionChallenge": "指指自己和伙伴，说 with me。",
+                "audio": "audio/mnemonics/full_with_0695b563.mp3"
+              }
+            },
+            {
+              "text": "me.",
+              "cleanText": "me",
+              "box": {
+                "left": 24.036,
+                "top": 54.481,
+                "width": 3.954,
+                "height": 2.471
+              },
+              "phonetic": "/miː/",
+              "trans": "我（宾格）",
+              "audioId": "w_u2_me",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "me"
+                ],
+                "formula": "你帮助我 help me，me 站在动作后。",
+                "breakdown": "me 表示我，是 I 的宾格。Let me think 和 Thank you for helping me 都把 me 放在动词或介词后。",
+                "actionChallenge": "指着自己，说 Help me, please。",
+                "audio": "audio/mnemonics/full_me_2744ccd1.mp3"
+              }
+            },
+            {
+              "text": "Play",
+              "cleanText": "Play",
+              "box": {
+                "left": 29.461,
+                "top": 54.481,
+                "width": 5.278,
+                "height": 2.471
+              },
+              "phonetic": "/pleɪ/",
+              "trans": "玩；玩耍",
+              "audioId": "w_play",
+              "mnemonic": {
+                "type": "story",
+                "syllables": [
+                  "play"
+                ],
+                "formula": "完成作业真开心，奔向草地开怀 play！",
+                "breakdown": "p 像举起的小彩旗，lay 像躺在草地上看蓝天！",
+                "actionChallenge": "开心地蹦跳一下，拍拍手说 play！",
+                "audio": "audio/mnemonics/play.mp3"
+              }
+            },
+            {
+              "text": "with",
+              "cleanText": "with",
+              "box": {
+                "left": 35.436,
+                "top": 54.481,
+                "width": 5.345,
+                "height": 2.471
+              },
+              "phonetic": "/wɪð/",
+              "trans": "和……一起",
+              "audioId": "w_u5_with",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "with"
+                ],
+                "formula": "with 和你在一起，跟我回家用 with me。",
+                "breakdown": "with 表示和……一起；Come home with me 是跟我回家。th 可以读 /ð/ 或 /θ/，舌尖轻放齿间。",
+                "actionChallenge": "指指自己和伙伴，说 with me。",
+                "audio": "audio/mnemonics/full_with_0695b563.mp3"
+              }
+            },
+            {
+              "text": "me.",
+              "cleanText": "me",
+              "box": {
+                "left": 41.477,
+                "top": 54.481,
+                "width": 3.954,
+                "height": 2.471
+              },
+              "phonetic": "/miː/",
+              "trans": "我（宾格）",
+              "audioId": "w_u2_me",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "me"
+                ],
+                "formula": "你帮助我 help me，me 站在动作后。",
+                "breakdown": "me 表示我，是 I 的宾格。Let me think 和 Thank you for helping me 都把 me 放在动词或介词后。",
+                "actionChallenge": "指着自己，说 Help me, please。",
+                "audio": "audio/mnemonics/full_me_2744ccd1.mp3"
+              }
+            }
+          ],
+          "id": "p50_s14",
+          "audioId": "s_u6_3280b04b4f27"
+        },
+        {
+          "text": "Good morning, Grandpa.",
+          "trans": "早上好，爷爷／外公。",
+          "box": {
+            "left": 12.02,
+            "top": 60.953,
+            "width": 32.736,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "Good",
+              "cleanText": "Good",
+              "box": {
+                "left": 12.02,
+                "top": 60.953,
+                "width": 7.059,
+                "height": 2.471
+              },
+              "phonetic": "/ɡʊd/",
+              "trans": "好",
+              "audioId": "w_good",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "good"
+                ],
+                "formula": "大拇指呀高高翘，good 棒极了真骄傲！",
+                "breakdown": "中间两个 oo 像一双微笑亮晶晶的眼睛！",
+                "actionChallenge": "竖起双手大拇指用力向上顶，大声喊 good！",
+                "audio": "audio/mnemonics/good.mp3"
+              }
+            },
+            {
+              "text": "morning,",
+              "cleanText": "morning",
+              "box": {
+                "left": 19.775,
+                "top": 60.953,
+                "width": 10.713,
+                "height": 2.471
+              },
+              "phonetic": "/ˈmɔːnɪŋ/",
+              "trans": "早！",
+              "audioId": "w_morning",
+              "mnemonic": {
+                "type": "story",
+                "syllables": [
+                  "mor",
+                  "ning"
+                ],
+                "formula": "清晨太阳红彤彤，Good morning 精神好！",
+                "breakdown": "m 像初升的山峦，or 像金色朝阳，ning 像晨鸟啼鸣！",
+                "actionChallenge": "双臂伸一个大大的懒腰，大声说 morning！",
+                "audio": "audio/mnemonics/morning.mp3"
+              }
+            },
+            {
+              "text": "Grandpa.",
+              "cleanText": "Grandpa",
+              "box": {
+                "left": 31.96,
+                "top": 60.953,
+                "width": 11.325,
+                "height": 2.471
+              },
+              "phonetic": "/ˈɡrænpɑː/",
+              "trans": "爷爷；外公",
+              "audioId": "w_u6_grandpa",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "grand",
+                  "pa"
+                ],
+                "formula": "grand 加 pa，grandpa 爷爷或外公。",
+                "breakdown": "grandpa 是对祖父或外祖父的亲切称呼，较正式的词是 grandfather，英语不区分父系和母系。",
+                "actionChallenge": "看着课本中的长辈，说 Grandpa。",
+                "audio": "audio/mnemonics/full_grandpa_1eb4d6a0.mp3"
+              }
+            }
+          ],
+          "id": "p50_s15",
+          "audioId": "s_u6_d7677026701d"
+        },
+        {
+          "text": "Good morning, Grandma.",
+          "trans": "早上好，奶奶／外婆。",
+          "box": {
+            "left": 12.02,
+            "top": 64.188,
+            "width": 32.88,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "Good",
+              "cleanText": "Good",
+              "box": {
+                "left": 12.02,
+                "top": 64.188,
+                "width": 7.059,
+                "height": 2.471
+              },
+              "phonetic": "/ɡʊd/",
+              "trans": "好",
+              "audioId": "w_good",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "good"
+                ],
+                "formula": "大拇指呀高高翘，good 棒极了真骄傲！",
+                "breakdown": "中间两个 oo 像一双微笑亮晶晶的眼睛！",
+                "actionChallenge": "竖起双手大拇指用力向上顶，大声喊 good！",
+                "audio": "audio/mnemonics/good.mp3"
+              }
+            },
+            {
+              "text": "morning,",
+              "cleanText": "morning",
+              "box": {
+                "left": 19.775,
+                "top": 64.188,
+                "width": 10.713,
+                "height": 2.471
+              },
+              "phonetic": "/ˈmɔːnɪŋ/",
+              "trans": "早！",
+              "audioId": "w_morning",
+              "mnemonic": {
+                "type": "story",
+                "syllables": [
+                  "mor",
+                  "ning"
+                ],
+                "formula": "清晨太阳红彤彤，Good morning 精神好！",
+                "breakdown": "m 像初升的山峦，or 像金色朝阳，ning 像晨鸟啼鸣！",
+                "actionChallenge": "双臂伸一个大大的懒腰，大声说 morning！",
+                "audio": "audio/mnemonics/morning.mp3"
+              }
+            },
+            {
+              "text": "Grandma.",
+              "cleanText": "Grandma",
+              "box": {
+                "left": 31.96,
+                "top": 64.188,
+                "width": 12.166,
+                "height": 2.471
+              },
+              "phonetic": "/ˈɡrænmɑː/",
+              "trans": "奶奶；外婆",
+              "audioId": "w_u6_grandma",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "grand",
+                  "ma"
+                ],
+                "formula": "grand 加 ma，grandma 奶奶或外婆。",
+                "breakdown": "grandma 是对祖母或外祖母的亲切称呼，较正式的词是 grandmother，英语不区分父系和母系。",
+                "actionChallenge": "看着课本中的长辈，说 Grandma。",
+                "audio": "audio/mnemonics/full_grandma_ba8d3e6a.mp3"
+              }
+            }
+          ],
+          "id": "p50_s16",
+          "audioId": "s_u6_dcf5bd3e1cf4"
+        },
+        {
+          "text": "Have some tea. Have some tea.",
+          "trans": "喝点茶。喝点茶。",
+          "box": {
+            "left": 12.02,
+            "top": 67.423,
+            "width": 40.424,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "Have",
+              "cleanText": "Have",
+              "box": {
+                "left": 12.02,
+                "top": 67.423,
+                "width": 6.45,
+                "height": 2.471
+              },
+              "phonetic": "/hæv/",
+              "trans": "有；have a look 表示看一看",
+              "audioId": "w_u3_have",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "have"
+                ],
+                "formula": "have 表示有，have a look 看一看。",
+                "breakdown": "have 表示有；have a look 是固定搭配，表示看一看。have 的 a 发 /æ/，末尾 e 不发音，不能照 game 的规则读。",
+                "actionChallenge": "指向课本，说 Have a look。",
+                "audio": "audio/mnemonics/full_have_193c45b5.mp3"
+              }
+            },
+            {
+              "text": "some",
+              "cleanText": "some",
+              "box": {
+                "left": 19.167,
+                "top": 67.423,
+                "width": 6.832,
+                "height": 2.471
+              },
+              "phonetic": "/sʌm/",
+              "trans": "一些；一点",
+              "audioId": "w_u6_some",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "some"
+                ],
+                "formula": "some 一些或一点，Have some tea 喝点茶。",
+                "breakdown": "some 表示一些，既可修饰复数可数名词，也可修饰不可数名词；tea 不可数，some tea 是一些茶。",
+                "actionChallenge": "模仿端茶杯，说 Have some tea。",
+                "audio": "audio/mnemonics/full_some_a6b46dd0.mp3"
+              }
+            },
+            {
+              "text": "tea.",
+              "cleanText": "tea",
+              "box": {
+                "left": 26.695,
+                "top": 67.423,
+                "width": 4.066,
+                "height": 2.471
+              },
+              "phonetic": "/tiː/",
+              "trans": "茶",
+              "audioId": "w_u6_tea",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "tea"
+                ],
+                "formula": "tea 茶水杯里装，ea 一起长音读。",
+                "breakdown": "tea 表示茶，ea 发 /iː/，通常作为不可数名词；一杯茶可说 a cup of tea。",
+                "actionChallenge": "做端杯子的动作，说 tea。",
+                "audio": "audio/mnemonics/full_tea_a9f74d1e.mp3"
+              }
+            },
+            {
+              "text": "Have",
+              "cleanText": "Have",
+              "box": {
+                "left": 32.232,
+                "top": 67.423,
+                "width": 6.45,
+                "height": 2.471
+              },
+              "phonetic": "/hæv/",
+              "trans": "有；have a look 表示看一看",
+              "audioId": "w_u3_have",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "have"
+                ],
+                "formula": "have 表示有，have a look 看一看。",
+                "breakdown": "have 表示有；have a look 是固定搭配，表示看一看。have 的 a 发 /æ/，末尾 e 不发音，不能照 game 的规则读。",
+                "actionChallenge": "指向课本，说 Have a look。",
+                "audio": "audio/mnemonics/full_have_193c45b5.mp3"
+              }
+            },
+            {
+              "text": "some",
+              "cleanText": "some",
+              "box": {
+                "left": 39.379,
+                "top": 67.423,
+                "width": 6.832,
+                "height": 2.471
+              },
+              "phonetic": "/sʌm/",
+              "trans": "一些；一点",
+              "audioId": "w_u6_some",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "some"
+                ],
+                "formula": "some 一些或一点，Have some tea 喝点茶。",
+                "breakdown": "some 表示一些，既可修饰复数可数名词，也可修饰不可数名词；tea 不可数，some tea 是一些茶。",
+                "actionChallenge": "模仿端茶杯，说 Have some tea。",
+                "audio": "audio/mnemonics/full_some_a6b46dd0.mp3"
+              }
+            },
+            {
+              "text": "tea.",
+              "cleanText": "tea",
+              "box": {
+                "left": 46.907,
+                "top": 67.423,
+                "width": 4.066,
+                "height": 2.471
+              },
+              "phonetic": "/tiː/",
+              "trans": "茶",
+              "audioId": "w_u6_tea",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "tea"
+                ],
+                "formula": "tea 茶水杯里装，ea 一起长音读。",
+                "breakdown": "tea 表示茶，ea 发 /iː/，通常作为不可数名词；一杯茶可说 a cup of tea。",
+                "actionChallenge": "做端杯子的动作，说 tea。",
+                "audio": "audio/mnemonics/full_tea_a9f74d1e.mp3"
+              }
+            }
+          ],
+          "id": "p50_s17",
+          "audioId": "s_u6_6c8d9ee435bc"
+        },
+        {
+          "text": "Good morning, Uncle.",
+          "trans": "早上好，叔叔。",
+          "box": {
+            "left": 12.02,
+            "top": 73.895,
+            "width": 48.22,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "Good",
+              "cleanText": "Good",
+              "box": {
+                "left": 31.53,
+                "top": 73.895,
+                "width": 7.059,
+                "height": 2.471
+              },
+              "phonetic": "/ɡʊd/",
+              "trans": "好",
+              "audioId": "w_good",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "good"
+                ],
+                "formula": "大拇指呀高高翘，good 棒极了真骄傲！",
+                "breakdown": "中间两个 oo 像一双微笑亮晶晶的眼睛！",
+                "actionChallenge": "竖起双手大拇指用力向上顶，大声喊 good！",
+                "audio": "audio/mnemonics/good.mp3"
+              }
+            },
+            {
+              "text": "morning,",
+              "cleanText": "morning",
+              "box": {
+                "left": 39.285,
+                "top": 73.895,
+                "width": 10.713,
+                "height": 2.471
+              },
+              "phonetic": "/ˈmɔːnɪŋ/",
+              "trans": "早！",
+              "audioId": "w_morning",
+              "mnemonic": {
+                "type": "story",
+                "syllables": [
+                  "mor",
+                  "ning"
+                ],
+                "formula": "清晨太阳红彤彤，Good morning 精神好！",
+                "breakdown": "m 像初升的山峦，or 像金色朝阳，ning 像晨鸟啼鸣！",
+                "actionChallenge": "双臂伸一个大大的懒腰，大声说 morning！",
+                "audio": "audio/mnemonics/morning.mp3"
+              }
+            },
+            {
+              "text": "Uncle.",
+              "cleanText": "Uncle",
+              "box": {
+                "left": 51.47,
+                "top": 73.895,
+                "width": 7.299,
+                "height": 2.471
+              },
+              "phonetic": "/ˈʌŋkl/",
+              "trans": "叔叔；伯伯；舅舅；姑父；姨父",
+              "audioId": "w_u6_uncle",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "un",
+                  "cle"
+                ],
+                "formula": "uncle 男性长辈，叔叔舅舅都能叫。",
+                "breakdown": "uncle 可指父母的兄弟，或父母姐妹的丈夫，英语一个词对应中文多种亲属称呼；u 发 /ʌ/。",
+                "actionChallenge": "找到故事中的男性长辈，说 Uncle。",
+                "audio": "audio/mnemonics/full_uncle_3107ea03.mp3"
+              }
+            }
+          ],
+          "id": "p50_s18",
+          "audioId": "s_u6_6871bcb59dd0"
+        },
+        {
+          "text": "Good morning, Aunt.",
+          "trans": "早上好，阿姨。",
+          "box": {
+            "left": 12.02,
+            "top": 77.13,
+            "width": 46.145,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "Good",
+              "cleanText": "Good",
+              "box": {
+                "left": 31.53,
+                "top": 77.13,
+                "width": 7.059,
+                "height": 2.471
+              },
+              "phonetic": "/ɡʊd/",
+              "trans": "好",
+              "audioId": "w_good",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "good"
+                ],
+                "formula": "大拇指呀高高翘，good 棒极了真骄傲！",
+                "breakdown": "中间两个 oo 像一双微笑亮晶晶的眼睛！",
+                "actionChallenge": "竖起双手大拇指用力向上顶，大声喊 good！",
+                "audio": "audio/mnemonics/good.mp3"
+              }
+            },
+            {
+              "text": "morning,",
+              "cleanText": "morning",
+              "box": {
+                "left": 39.285,
+                "top": 77.13,
+                "width": 10.713,
+                "height": 2.471
+              },
+              "phonetic": "/ˈmɔːnɪŋ/",
+              "trans": "早！",
+              "audioId": "w_morning",
+              "mnemonic": {
+                "type": "story",
+                "syllables": [
+                  "mor",
+                  "ning"
+                ],
+                "formula": "清晨太阳红彤彤，Good morning 精神好！",
+                "breakdown": "m 像初升的山峦，or 像金色朝阳，ning 像晨鸟啼鸣！",
+                "actionChallenge": "双臂伸一个大大的懒腰，大声说 morning！",
+                "audio": "audio/mnemonics/morning.mp3"
+              }
+            },
+            {
+              "text": "Aunt.",
+              "cleanText": "Aunt",
+              "box": {
+                "left": 51.47,
+                "top": 77.13,
+                "width": 5.828,
+                "height": 2.471
+              },
+              "phonetic": "/ɑːnt/",
+              "trans": "阿姨；姑姑；姨妈；伯母；婶婶；舅妈",
+              "audioId": "w_u6_aunt",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "aunt"
+                ],
+                "formula": "aunt 女性长辈，姑姑姨妈都能叫。",
+                "breakdown": "aunt 可指父母的姐妹，或父母兄弟的妻子；英式常读 /ɑːnt/，美式也常读 /ænt/。",
+                "actionChallenge": "找到故事中的女性长辈，说 Aunt。",
+                "audio": "audio/mnemonics/full_aunt_a892fec0.mp3"
+              }
+            }
+          ],
+          "id": "p50_s19",
+          "audioId": "s_u6_687687e30998"
+        },
+        {
+          "text": "Long time no see. Long time no see.",
+          "trans": "好久不见。好久不见。",
+          "box": {
+            "left": 12.02,
+            "top": 80.366,
+            "width": 64.678,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "Long",
+              "cleanText": "Long",
+              "box": {
+                "left": 31.53,
+                "top": 80.366,
+                "width": 6.327,
+                "height": 2.471
+              },
+              "phonetic": "/lɒŋ/",
+              "trans": "长的；Long time no see 指好久不见",
+              "audioId": "w_u6_long",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "long"
+                ],
+                "formula": "long 很长一段，Long time no see 好久不见。",
+                "breakdown": "long 表示长的；Long time no see 是固定问候语，要整体理解成好久不见，ng 发 /ŋ/。",
+                "actionChallenge": "向好久没见的伙伴说 Long time no see。",
+                "audio": "audio/mnemonics/full_long_fc66f021.mp3"
+              }
+            },
+            {
+              "text": "time",
+              "cleanText": "time",
+              "box": {
+                "left": 38.554,
+                "top": 80.366,
+                "width": 5.561,
+                "height": 2.471
+              },
+              "phonetic": "/taɪm/",
+              "trans": "时间；一段时间",
+              "audioId": "w_u6_time",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "time"
+                ],
+                "formula": "time 时间慢慢走，i 和 e 配合读。",
+                "breakdown": "time 表示时间，也可表示次数；Long time no see 中指很长一段时间。i 发 /aɪ/，末尾 e 不发音。",
+                "actionChallenge": "指向时钟，说 time。",
+                "audio": "audio/mnemonics/full_time_33607480.mp3"
+              }
+            },
+            {
+              "text": "no",
+              "cleanText": "no",
+              "box": {
+                "left": 44.812,
+                "top": 80.366,
+                "width": 3.281,
+                "height": 2.471
+              },
+              "phonetic": "/nəʊ/",
+              "trans": "不；不是",
+              "audioId": "w_u2_no",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "no"
+                ],
+                "formula": "轻轻摇头 no，不是、不行用它说。",
+                "breakdown": "no 表示不、不是。它和 yes 是回答时的搭档，o 发 /əʊ/，读音与 know 相同。",
+                "actionChallenge": "轻轻摇头，说 No。",
+                "audio": "audio/mnemonics/full_no_9390298f.mp3"
+              }
+            },
+            {
+              "text": "see.",
+              "cleanText": "see",
+              "box": {
+                "left": 48.789,
+                "top": 80.366,
+                "width": 4.202,
+                "height": 2.471
+              },
+              "phonetic": "/siː/",
+              "trans": "看见；明白",
+              "audioId": "w_see",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "see"
+                ],
+                "formula": "睁开眼睛 see，两个 e 像眼睛。",
+                "breakdown": "see 表示看见，也可表示明白。ee 发 /iː/；look 强调看这个动作，see 强调看见的结果。",
+                "actionChallenge": "看向一只笔，说 I see a pen。",
+                "audio": "audio/mnemonics/full_see_aa9e9b5c.mp3"
+              }
+            },
+            {
+              "text": "Long",
+              "cleanText": "Long",
+              "box": {
+                "left": 54.462,
+                "top": 80.366,
+                "width": 6.327,
+                "height": 2.471
+              },
+              "phonetic": "/lɒŋ/",
+              "trans": "长的；Long time no see 指好久不见",
+              "audioId": "w_u6_long",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "long"
+                ],
+                "formula": "long 很长一段，Long time no see 好久不见。",
+                "breakdown": "long 表示长的；Long time no see 是固定问候语，要整体理解成好久不见，ng 发 /ŋ/。",
+                "actionChallenge": "向好久没见的伙伴说 Long time no see。",
+                "audio": "audio/mnemonics/full_long_fc66f021.mp3"
+              }
+            },
+            {
+              "text": "time",
+              "cleanText": "time",
+              "box": {
+                "left": 61.486,
+                "top": 80.366,
+                "width": 5.561,
+                "height": 2.471
+              },
+              "phonetic": "/taɪm/",
+              "trans": "时间；一段时间",
+              "audioId": "w_u6_time",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "time"
+                ],
+                "formula": "time 时间慢慢走，i 和 e 配合读。",
+                "breakdown": "time 表示时间，也可表示次数；Long time no see 中指很长一段时间。i 发 /aɪ/，末尾 e 不发音。",
+                "actionChallenge": "指向时钟，说 time。",
+                "audio": "audio/mnemonics/full_time_33607480.mp3"
+              }
+            },
+            {
+              "text": "no",
+              "cleanText": "no",
+              "box": {
+                "left": 67.744,
+                "top": 80.366,
+                "width": 3.281,
+                "height": 2.471
+              },
+              "phonetic": "/nəʊ/",
+              "trans": "不；不是",
+              "audioId": "w_u2_no",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "no"
+                ],
+                "formula": "轻轻摇头 no，不是、不行用它说。",
+                "breakdown": "no 表示不、不是。它和 yes 是回答时的搭档，o 发 /əʊ/，读音与 know 相同。",
+                "actionChallenge": "轻轻摇头，说 No。",
+                "audio": "audio/mnemonics/full_no_9390298f.mp3"
+              }
+            },
+            {
+              "text": "see.",
+              "cleanText": "see",
+              "box": {
+                "left": 71.722,
+                "top": 80.366,
+                "width": 4.202,
+                "height": 2.471
+              },
+              "phonetic": "/siː/",
+              "trans": "看见；明白",
+              "audioId": "w_see",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "see"
+                ],
+                "formula": "睁开眼睛 see，两个 e 像眼睛。",
+                "breakdown": "see 表示看见，也可表示明白。ee 发 /iː/；look 强调看这个动作，see 强调看见的结果。",
+                "actionChallenge": "看向一只笔，说 I see a pen。",
+                "audio": "audio/mnemonics/full_see_aa9e9b5c.mp3"
+              }
+            }
+          ],
+          "id": "p50_s20",
+          "audioId": "s_u6_b84cc5bfa37b"
+        },
+        {
+          "text": "My happy family",
+          "trans": "我幸福的家庭",
+          "box": {
+            "left": 10.415,
+            "top": 32.665,
+            "width": 45.189,
+            "height": 6.414
+          },
+          "words": [
+            {
+              "text": "My",
+              "cleanText": "My",
+              "box": {
+                "left": 10.415,
+                "top": 33.14,
+                "width": 8.567,
+                "height": 4.039
+              },
+              "phonetic": "/maɪ/",
+              "trans": "我的",
+              "audioId": "w_my",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "my"
+                ],
+                "formula": "指着自己说 my，我的名字 my name。",
+                "breakdown": "my 表示我的，后面通常接名词。My name 是我的名字，my book 是我的书，y 发 /aɪ/。",
+                "actionChallenge": "指着课本说 my book。",
+                "audio": "audio/mnemonics/full_my_03846851.mp3"
+              }
+            },
+            {
+              "text": "happy",
+              "cleanText": "happy",
+              "box": {
+                "left": 21.335,
+                "top": 32.665,
+                "width": 14.615,
+                "height": 4.514
+              },
+              "phonetic": "/ˈhæpi/",
+              "trans": "幸福的；开心的",
+              "audioId": "w_happy",
+              "mnemonic": {
+                "type": "sound",
+                "syllables": [
+                  "hap",
+                  "py"
+                ],
+                "formula": "拍拍小手蹦蹦跳，happy 快乐乐淘淘！",
+                "breakdown": "hap 像欢呼声，py 像蹦跳的双脚！",
+                "actionChallenge": "原地快乐地小跳一下，大声喊 happy！",
+                "audio": "audio/mnemonics/happy.mp3"
+              }
+            },
+            {
+              "text": "family",
+              "cleanText": "family",
+              "box": {
+                "left": 37.63,
+                "top": 34.921,
+                "width": 17.975,
+                "height": 4.157
+              },
+              "phonetic": "/ˈfæməli/",
+              "trans": "家庭；家人",
+              "audioId": "w_u6_family",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "fam",
+                  "i",
+                  "ly"
+                ],
+                "formula": "family 家人聚一起，相互关心多温暖。",
+                "breakdown": "family 表示家庭、家人，重音在前；Meet my family 是认识我的家人。family tree 是家谱。",
+                "actionChallenge": "指向家人的照片，说 my family。",
+                "audio": "audio/mnemonics/full_family_d34a569a.mp3"
+              }
+            }
+          ],
+          "id": "p50_s21",
+          "audioId": "s_u6_7a32fe0634b1"
+        }
+      ]
+    },
+    {
+      "pageNumber": 47,
+      "pageIndex": 51,
+      "title": "Unit 6 - Ready to learn: Family words and bingo",
+      "image": "pages/page_51.png",
+      "sentences": [
+        {
+          "text": "2 Circle ( ) the family words.",
+          "trans": "2 圈出表示家庭成员的单词。",
+          "box": {
+            "left": 13.406,
+            "top": 5.657,
+            "width": 49.049,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "2",
+              "cleanText": "2",
+              "box": {
+                "left": 13.406,
+                "top": 5.801,
+                "width": 1.821,
+                "height": 2.909
+              },
+              "phonetic": "/tuː/",
+              "trans": "二",
+              "audioId": "w_two",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "two"
+                ],
+                "formula": "两只眼睛 two，两只耳朵听一听！",
+                "breakdown": "two 中的 w 不发音，结尾发 /uː/。",
+                "actionChallenge": "伸出两根手指，说 two!",
+                "audio": "audio/mnemonics/u3_two.mp3"
+              }
+            },
+            {
+              "text": "Circle ( )",
+              "cleanText": "Circle",
+              "box": {
+                "left": 18.377,
+                "top": 5.851,
+                "width": 8.95,
+                "height": 3.091
+              },
+              "phonetic": "/ˈsɜːkl/",
+              "trans": "圈出；画圈",
+              "audioId": "w_u4_circle",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "cir",
+                  "cle"
+                ],
+                "formula": "circle 圈一圈，正确选项圈起来。",
+                "breakdown": "circle 可以表示圆圈，也可表示圈出。Read and circle 中它是动作，意思是读一读，圈一圈。",
+                "actionChallenge": "在纸上写两个词，圈出其中一个，说 circle。",
+                "audio": "audio/mnemonics/full_circle_8a39178d.mp3"
+              }
+            },
+            {
+              "text": "the",
+              "cleanText": "the",
+              "box": {
+                "left": 35.345,
+                "top": 5.851,
+                "width": 5.18,
+                "height": 3.091
+              },
+              "phonetic": "/ðə/",
+              "trans": "这；那（定冠词）",
+              "audioId": "w_the",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "the"
+                ],
+                "formula": "大家知道是哪一个，the 来帮你指清楚。",
+                "breakdown": "the 是定冠词，指双方知道或已提到的事物。the song 是这首歌，不是随便一首歌；元音音素前常读 /ði/，辅音音素前常读 /ðə/。",
+                "actionChallenge": "指着正在唱的那首歌，说 the song。",
+                "audio": "audio/mnemonics/full_the_b9776d7d.mp3"
+              }
+            },
+            {
+              "text": "family",
+              "cleanText": "family",
+              "box": {
+                "left": 41.144,
+                "top": 5.851,
+                "width": 10.046,
+                "height": 3.091
+              },
+              "phonetic": "/ˈfæməli/",
+              "trans": "家庭；家人",
+              "audioId": "w_u6_family",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "fam",
+                  "i",
+                  "ly"
+                ],
+                "formula": "family 家人聚一起，相互关心多温暖。",
+                "breakdown": "family 表示家庭、家人，重音在前；Meet my family 是认识我的家人。family tree 是家谱。",
+                "actionChallenge": "指向家人的照片，说 my family。",
+                "audio": "audio/mnemonics/full_family_d34a569a.mp3"
+              }
+            },
+            {
+              "text": "words.",
+              "cleanText": "words",
+              "box": {
+                "left": 51.81,
+                "top": 5.851,
+                "width": 9.667,
+                "height": 3.091
+              },
+              "phonetic": "/wɜːdz/",
+              "trans": "单词（复数）",
+              "audioId": "w_u6_words",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "words"
+                ],
+                "formula": "word 一个单词，words 多个一起读。",
+                "breakdown": "words 是 word 的复数，family words 指表示家庭成员的单词；结尾 ds 发 /dz/。",
+                "actionChallenge": "指向 mum 和 dad，说 family words。",
+                "audio": "audio/mnemonics/full_words_dba36bff.mp3"
+              }
+            }
+          ],
+          "id": "p51_s0",
+          "audioId": "s_u6_01cd64bd0b09"
+        },
+        {
+          "text": "3 Play the game.",
+          "trans": "3 玩游戏。",
+          "box": {
+            "left": 13.406,
+            "top": 39.825,
+            "width": 28.299,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "3",
+              "cleanText": "3",
+              "box": {
+                "left": 13.406,
+                "top": 39.969,
+                "width": 1.821,
+                "height": 2.909
+              },
+              "phonetic": "/θriː/",
+              "trans": "三",
+              "audioId": "w_three",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "three"
+                ],
+                "formula": "三片花瓣 three，小花开得真美丽！",
+                "breakdown": "three 中的 th 发 /θ/，舌尖轻轻放在上下齿之间。",
+                "actionChallenge": "伸出三根手指，说 three!",
+                "audio": "audio/mnemonics/u3_three.mp3"
+              }
+            },
+            {
+              "text": "Play",
+              "cleanText": "Play",
+              "box": {
+                "left": 18.377,
+                "top": 40.019,
+                "width": 6.869,
+                "height": 3.091
+              },
+              "phonetic": "/pleɪ/",
+              "trans": "玩；玩耍",
+              "audioId": "w_play",
+              "mnemonic": {
+                "type": "story",
+                "syllables": [
+                  "play"
+                ],
+                "formula": "完成作业真开心，奔向草地开怀 play！",
+                "breakdown": "p 像举起的小彩旗，lay 像躺在草地上看蓝天！",
+                "actionChallenge": "开心地蹦跳一下，拍拍手说 play！",
+                "audio": "audio/mnemonics/play.mp3"
+              }
+            },
+            {
+              "text": "the",
+              "cleanText": "the",
+              "box": {
+                "left": 25.872,
+                "top": 40.019,
+                "width": 5.187,
+                "height": 3.091
+              },
+              "phonetic": "/ðə/",
+              "trans": "这；那（定冠词）",
+              "audioId": "w_the",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "the"
+                ],
+                "formula": "大家知道是哪一个，the 来帮你指清楚。",
+                "breakdown": "the 是定冠词，指双方知道或已提到的事物。the song 是这首歌，不是随便一首歌；元音音素前常读 /ði/，辅音音素前常读 /ðə/。",
+                "actionChallenge": "指着正在唱的那首歌，说 the song。",
+                "audio": "audio/mnemonics/full_the_b9776d7d.mp3"
+              }
+            },
+            {
+              "text": "game.",
+              "cleanText": "game",
+              "box": {
+                "left": 31.685,
+                "top": 40.019,
+                "width": 9.038,
+                "height": 3.091
+              },
+              "phonetic": "/ɡeɪm/",
+              "trans": "游戏",
+              "audioId": "w_u3_game",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "game"
+                ],
+                "formula": "玩个 game 小游戏，a 和 e 配合读。",
+                "breakdown": "game 表示游戏。a 发 /eɪ/，末尾 e 不发音；Play a game 表示玩一个游戏。",
+                "actionChallenge": "邀请伙伴说 Let's play a game。",
+                "audio": "audio/mnemonics/full_game_6ca5cab7.mp3"
+              }
+            }
+          ],
+          "id": "p51_s1",
+          "audioId": "s_u6_a5a8c40ac731"
+        },
+        {
+          "text": "BINGO",
+          "trans": "宾果游戏",
+          "box": {
+            "left": 35.946,
+            "top": 43.09,
+            "width": 34.145,
+            "height": 7.585
+          },
+          "words": [
+            {
+              "text": "BINGO",
+              "cleanText": "BINGO",
+              "box": {
+                "left": 35.946,
+                "top": 43.09,
+                "width": 34.145,
+                "height": 7.585
+              },
+              "phonetic": "/ˈbɪŋɡəʊ/",
+              "trans": "宾果游戏",
+              "audioId": "w_u6_bingo",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "bin",
+                  "go"
+                ],
+                "formula": "bingo 游戏来认词，认到家人喊宾果。",
+                "breakdown": "bingo 是宾果游戏的名称，有两个音节。课本里用家庭成员图片练习认词，不把 BINGO 五个字母分别当成普通单词。",
+                "actionChallenge": "指向游戏标题，说 Bingo。",
+                "audio": "audio/mnemonics/full_bingo_a45e2df6.mp3"
+              }
+            }
+          ],
+          "id": "p51_s2",
+          "audioId": "s_u6_3ecffa2c89a0"
+        },
+        {
+          "text": "mum",
+          "trans": "妈妈",
+          "box": {
+            "left": 27.536,
+            "top": 59.675,
+            "width": 6.73,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "mum",
+              "cleanText": "mum",
+              "box": {
+                "left": 27.536,
+                "top": 59.675,
+                "width": 6.73,
+                "height": 2.546
+              },
+              "phonetic": "/mʌm/",
+              "trans": "妈妈",
+              "audioId": "w_u2_mum",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "mum"
+                ],
+                "formula": "妈妈 mum，前后两个 m 抱着你。",
+                "breakdown": "mum 是英式英语对妈妈的亲切称呼，u 发 /ʌ/。美式英语常用 mom，课本采用 mum。",
+                "actionChallenge": "做拥抱动作，说 Mum。",
+                "audio": "audio/mnemonics/full_mum_f2d758f9.mp3"
+              }
+            }
+          ],
+          "id": "p51_s3",
+          "audioId": "s_u6_f2d758f9e379"
+        },
+        {
+          "text": "brother",
+          "trans": "兄弟",
+          "box": {
+            "left": 46.6,
+            "top": 59.956,
+            "width": 9.774,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "brother",
+              "cleanText": "brother",
+              "box": {
+                "left": 46.6,
+                "top": 59.956,
+                "width": 9.774,
+                "height": 2.546
+              },
+              "phonetic": "/ˈbrʌðə(r)/",
+              "trans": "兄弟",
+              "audioId": "w_u6_brother",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "broth",
+                  "er"
+                ],
+                "formula": "brother 兄弟是一家，哥哥弟弟都能叫。",
+                "breakdown": "brother 可以指哥哥或弟弟，不区分年龄；th 发有声 /ð/，不要读成 /s/。",
+                "actionChallenge": "指向课本中的男孩，说 my brother。",
+                "audio": "audio/mnemonics/full_brother_0b4bd77c.mp3"
+              }
+            }
+          ],
+          "id": "p51_s4",
+          "audioId": "s_u6_0b4bd77cec70"
+        },
+        {
+          "text": "grandpa",
+          "trans": "爷爷；外公",
+          "box": {
+            "left": 66.116,
+            "top": 59.675,
+            "width": 11.311,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "grandpa",
+              "cleanText": "grandpa",
+              "box": {
+                "left": 66.116,
+                "top": 59.675,
+                "width": 11.311,
+                "height": 2.546
+              },
+              "phonetic": "/ˈɡrænpɑː/",
+              "trans": "爷爷；外公",
+              "audioId": "w_u6_grandpa",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "grand",
+                  "pa"
+                ],
+                "formula": "grand 加 pa，grandpa 爷爷或外公。",
+                "breakdown": "grandpa 是对祖父或外祖父的亲切称呼，较正式的词是 grandfather，英语不区分父系和母系。",
+                "actionChallenge": "看着课本中的长辈，说 Grandpa。",
+                "audio": "audio/mnemonics/full_grandpa_1eb4d6a0.mp3"
+              }
+            }
+          ],
+          "id": "p51_s5",
+          "audioId": "s_u6_1eb4d6a000ef"
+        },
+        {
+          "text": "uncle",
+          "trans": "叔叔；舅舅等男性长辈",
+          "box": {
+            "left": 27.325,
+            "top": 73.619,
+            "width": 7.152,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "uncle",
+              "cleanText": "uncle",
+              "box": {
+                "left": 27.325,
+                "top": 73.619,
+                "width": 7.152,
+                "height": 2.546
+              },
+              "phonetic": "/ˈʌŋkl/",
+              "trans": "叔叔；伯伯；舅舅；姑父；姨父",
+              "audioId": "w_u6_uncle",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "un",
+                  "cle"
+                ],
+                "formula": "uncle 男性长辈，叔叔舅舅都能叫。",
+                "breakdown": "uncle 可指父母的兄弟，或父母姐妹的丈夫，英语一个词对应中文多种亲属称呼；u 发 /ʌ/。",
+                "actionChallenge": "找到故事中的男性长辈，说 Uncle。",
+                "audio": "audio/mnemonics/full_uncle_3107ea03.mp3"
+              }
+            }
+          ],
+          "id": "p51_s6",
+          "audioId": "s_u6_3107ea0301a2"
+        },
+        {
+          "text": "me",
+          "trans": "我",
+          "box": {
+            "left": 49.476,
+            "top": 73.619,
+            "width": 4.039,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "me",
+              "cleanText": "me",
+              "box": {
+                "left": 49.476,
+                "top": 73.619,
+                "width": 4.039,
+                "height": 2.546
+              },
+              "phonetic": "/miː/",
+              "trans": "我（宾格）",
+              "audioId": "w_u2_me",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "me"
+                ],
+                "formula": "你帮助我 help me，me 站在动作后。",
+                "breakdown": "me 表示我，是 I 的宾格。Let me think 和 Thank you for helping me 都把 me 放在动词或介词后。",
+                "actionChallenge": "指着自己，说 Help me, please。",
+                "audio": "audio/mnemonics/full_me_2744ccd1.mp3"
+              }
+            }
+          ],
+          "id": "p51_s7",
+          "audioId": "s_u6_2744ccd10c75"
+        },
+        {
+          "text": "sister",
+          "trans": "姐妹",
+          "box": {
+            "left": 68.472,
+            "top": 73.709,
+            "width": 6.984,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "sister",
+              "cleanText": "sister",
+              "box": {
+                "left": 68.472,
+                "top": 73.709,
+                "width": 6.984,
+                "height": 2.546
+              },
+              "phonetic": "/ˈsɪstə(r)/",
+              "trans": "姐妹",
+              "audioId": "w_u6_sister",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "sis",
+                  "ter"
+                ],
+                "formula": "sister 姐妹是一家，姐姐妹妹都能叫。",
+                "breakdown": "sister 可以指姐姐或妹妹，不区分年龄，重音在前。This is my sister 是这是我的姐妹。",
+                "actionChallenge": "指向课本中的女孩，说 my sister。",
+                "audio": "audio/mnemonics/full_sister_1980d392.mp3"
+              }
+            }
+          ],
+          "id": "p51_s8",
+          "audioId": "s_u6_1980d3927f07"
+        },
+        {
+          "text": "grandma",
+          "trans": "奶奶；外婆",
+          "box": {
+            "left": 24.837,
+            "top": 87.462,
+            "width": 12.128,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "grandma",
+              "cleanText": "grandma",
+              "box": {
+                "left": 24.837,
+                "top": 87.462,
+                "width": 12.128,
+                "height": 2.546
+              },
+              "phonetic": "/ˈɡrænmɑː/",
+              "trans": "奶奶；外婆",
+              "audioId": "w_u6_grandma",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "grand",
+                  "ma"
+                ],
+                "formula": "grand 加 ma，grandma 奶奶或外婆。",
+                "breakdown": "grandma 是对祖母或外祖母的亲切称呼，较正式的词是 grandmother，英语不区分父系和母系。",
+                "actionChallenge": "看着课本中的长辈，说 Grandma。",
+                "audio": "audio/mnemonics/full_grandma_ba8d3e6a.mp3"
+              }
+            }
+          ],
+          "id": "p51_s9",
+          "audioId": "s_u6_ba8d3e6a2d8b"
+        },
+        {
+          "text": "aunt",
+          "trans": "阿姨；姑姑等女性长辈",
+          "box": {
+            "left": 48.513,
+            "top": 87.372,
+            "width": 6.18,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "aunt",
+              "cleanText": "aunt",
+              "box": {
+                "left": 48.513,
+                "top": 87.372,
+                "width": 6.18,
+                "height": 2.546
+              },
+              "phonetic": "/ɑːnt/",
+              "trans": "阿姨；姑姑；姨妈；伯母；婶婶；舅妈",
+              "audioId": "w_u6_aunt",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "aunt"
+                ],
+                "formula": "aunt 女性长辈，姑姑姨妈都能叫。",
+                "breakdown": "aunt 可指父母的姐妹，或父母兄弟的妻子；英式常读 /ɑːnt/，美式也常读 /ænt/。",
+                "actionChallenge": "找到故事中的女性长辈，说 Aunt。",
+                "audio": "audio/mnemonics/full_aunt_a892fec0.mp3"
+              }
+            }
+          ],
+          "id": "p51_s10",
+          "audioId": "s_u6_a892fec0a7ca"
+        },
+        {
+          "text": "dad",
+          "trans": "爸爸",
+          "box": {
+            "left": 69.191,
+            "top": 87.462,
+            "width": 5.16,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "dad",
+              "cleanText": "dad",
+              "box": {
+                "left": 69.191,
+                "top": 87.462,
+                "width": 5.16,
+                "height": 2.546
+              },
+              "phonetic": "/dæd/",
+              "trans": "爸爸",
+              "audioId": "w_u3_dad",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "dad"
+                ],
+                "formula": "爸爸 dad，开头结尾两个 d。",
+                "breakdown": "dad 是亲切地称呼爸爸的词。a 发短音 /æ/；读完最后的 d，不要再加一个额外的元音。",
+                "actionChallenge": "看看家人的照片，说 Dad。",
+                "audio": "audio/mnemonics/full_dad_6fe8ecbc.mp3"
+              }
+            }
+          ],
+          "id": "p51_s11",
+          "audioId": "s_u6_6fe8ecbc1dea"
+        },
+        {
+          "text": "A Z T U N C L E M P",
+          "trans": "找词游戏中的字母（按字母名称读）",
+          "box": {
+            "left": 18.815,
+            "top": 14.254,
+            "width": 58.292,
+            "height": 2.613
+          },
+          "words": [
+            {
+              "text": "A",
+              "cleanText": "A",
+              "box": {
+                "left": 18.815,
+                "top": 14.254,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/eɪ/",
+              "trans": "字母 A",
+              "audioId": "w_u6_letter_a",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "A"
+                ],
+                "formula": "大写 A，小写 a，同一个字母两种样子。",
+                "breakdown": "这是英文字母 A，听的是字母名称，不是它在单词里的发音。练习辨认大写 A 和小写 a。",
+                "actionChallenge": "在空中写出 A 和 a，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_a_e201ac5f.mp3"
+              }
+            },
+            {
+              "text": "Z",
+              "cleanText": "Z",
+              "box": {
+                "left": 24.862,
+                "top": 14.254,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/zed/",
+              "trans": "字母 Z",
+              "audioId": "w_u6_letter_z",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "Z"
+                ],
+                "formula": "大写 Z，小写 z，同一个字母两种样子。",
+                "breakdown": "这是英文字母 Z，听的是字母名称，不是它在单词里的发音。练习辨认大写 Z 和小写 z。",
+                "actionChallenge": "在空中写出 Z 和 z，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_z_2f4b37dd.mp3"
+              }
+            },
+            {
+              "text": "T",
+              "cleanText": "T",
+              "box": {
+                "left": 30.91,
+                "top": 14.254,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/tiː/",
+              "trans": "字母 T",
+              "audioId": "w_u6_letter_t",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "T"
+                ],
+                "formula": "大写 T，小写 t，同一个字母两种样子。",
+                "breakdown": "这是英文字母 T，听的是字母名称，不是它在单词里的发音。练习辨认大写 T 和小写 t。",
+                "actionChallenge": "在空中写出 T 和 t，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_t_a00398dd.mp3"
+              }
+            },
+            {
+              "text": "U",
+              "cleanText": "U",
+              "box": {
+                "left": 36.958,
+                "top": 14.254,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/juː/",
+              "trans": "字母 U",
+              "audioId": "w_u6_letter_u",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "U"
+                ],
+                "formula": "大写 U，小写 u，同一个字母两种样子。",
+                "breakdown": "这是英文字母 U，听的是字母名称，不是它在单词里的发音。练习辨认大写 U 和小写 u。",
+                "actionChallenge": "在空中写出 U 和 u，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_u_4ffa32ca.mp3"
+              }
+            },
+            {
+              "text": "N",
+              "cleanText": "N",
+              "box": {
+                "left": 43.005,
+                "top": 14.254,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/en/",
+              "trans": "字母 N",
+              "audioId": "w_u6_letter_n",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "N"
+                ],
+                "formula": "大写 N，小写 n，同一个字母两种样子。",
+                "breakdown": "这是英文字母 N，听的是字母名称，不是它在单词里的发音。练习辨认大写 N 和小写 n。",
+                "actionChallenge": "在空中写出 N 和 n，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_n_5912f499.mp3"
+              }
+            },
+            {
+              "text": "C",
+              "cleanText": "C",
+              "box": {
+                "left": 49.053,
+                "top": 14.254,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/siː/",
+              "trans": "字母 C",
+              "audioId": "w_u6_letter_c",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "C"
+                ],
+                "formula": "大写 C，小写 c，同一个字母两种样子。",
+                "breakdown": "这是英文字母 C，听的是字母名称，不是它在单词里的发音。练习辨认大写 C 和小写 c。",
+                "actionChallenge": "在空中写出 C 和 c，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_c_407e029f.mp3"
+              }
+            },
+            {
+              "text": "L",
+              "cleanText": "L",
+              "box": {
+                "left": 55.1,
+                "top": 14.254,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/el/",
+              "trans": "字母 L",
+              "audioId": "w_u6_letter_l",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "L"
+                ],
+                "formula": "大写 L，小写 l，同一个字母两种样子。",
+                "breakdown": "这是英文字母 L，听的是字母名称，不是它在单词里的发音。练习辨认大写 L 和小写 l。",
+                "actionChallenge": "在空中写出 L 和 l，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_l_4740eb7a.mp3"
+              }
+            },
+            {
+              "text": "E",
+              "cleanText": "E",
+              "box": {
+                "left": 61.148,
+                "top": 14.254,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/iː/",
+              "trans": "字母 E",
+              "audioId": "w_u6_letter_e",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "E"
+                ],
+                "formula": "大写 E，小写 e，同一个字母两种样子。",
+                "breakdown": "这是英文字母 E，听的是字母名称，不是它在单词里的发音。练习辨认大写 E 和小写 e。",
+                "actionChallenge": "在空中写出 E 和 e，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_e_fc574d61.mp3"
+              }
+            },
+            {
+              "text": "M",
+              "cleanText": "M",
+              "box": {
+                "left": 67.196,
+                "top": 14.254,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/em/",
+              "trans": "字母 M",
+              "audioId": "w_u6_letter_m",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "M"
+                ],
+                "formula": "大写 M，小写 m，同一个字母两种样子。",
+                "breakdown": "这是英文字母 M，听的是字母名称，不是它在单词里的发音。练习辨认大写 M 和小写 m。",
+                "actionChallenge": "在空中写出 M 和 m，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_m_133c0da7.mp3"
+              }
+            },
+            {
+              "text": "P",
+              "cleanText": "P",
+              "box": {
+                "left": 73.243,
+                "top": 14.254,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/piː/",
+              "trans": "字母 P",
+              "audioId": "w_u6_letter_p",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "P"
+                ],
+                "formula": "大写 P，小写 p，同一个字母两种样子。",
+                "breakdown": "这是英文字母 P，听的是字母名称，不是它在单词里的发音。练习辨认大写 P 和小写 p。",
+                "actionChallenge": "在空中写出 P 和 p，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_p_556a7794.mp3"
+              }
+            }
+          ],
+          "id": "p51_s12",
+          "audioId": "s_u6_019e41310a63"
+        },
+        {
+          "text": "U S I S T E R X U N",
+          "trans": "找词游戏中的字母（按字母名称读）",
+          "box": {
+            "left": 18.815,
+            "top": 18.173,
+            "width": 58.292,
+            "height": 2.613
+          },
+          "words": [
+            {
+              "text": "U",
+              "cleanText": "U",
+              "box": {
+                "left": 18.815,
+                "top": 18.173,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/juː/",
+              "trans": "字母 U",
+              "audioId": "w_u6_letter_u",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "U"
+                ],
+                "formula": "大写 U，小写 u，同一个字母两种样子。",
+                "breakdown": "这是英文字母 U，听的是字母名称，不是它在单词里的发音。练习辨认大写 U 和小写 u。",
+                "actionChallenge": "在空中写出 U 和 u，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_u_4ffa32ca.mp3"
+              }
+            },
+            {
+              "text": "S",
+              "cleanText": "S",
+              "box": {
+                "left": 24.862,
+                "top": 18.173,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/es/",
+              "trans": "字母 S",
+              "audioId": "w_u6_letter_s",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "S"
+                ],
+                "formula": "大写 S，小写 s，同一个字母两种样子。",
+                "breakdown": "这是英文字母 S，听的是字母名称，不是它在单词里的发音。练习辨认大写 S 和小写 s。",
+                "actionChallenge": "在空中写出 S 和 s，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_s_49d958fe.mp3"
+              }
+            },
+            {
+              "text": "I",
+              "cleanText": "I",
+              "box": {
+                "left": 30.91,
+                "top": 18.173,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/aɪ/",
+              "trans": "字母 I",
+              "audioId": "w_u6_letter_i",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "I"
+                ],
+                "formula": "大写 I，小写 i，同一个字母两种样子。",
+                "breakdown": "这是英文字母 I，听的是字母名称，不是它在单词里的发音。练习辨认大写 I 和小写 i。",
+                "actionChallenge": "在空中写出 I 和 i，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_i_012dbd24.mp3"
+              }
+            },
+            {
+              "text": "S",
+              "cleanText": "S",
+              "box": {
+                "left": 36.958,
+                "top": 18.173,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/es/",
+              "trans": "字母 S",
+              "audioId": "w_u6_letter_s",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "S"
+                ],
+                "formula": "大写 S，小写 s，同一个字母两种样子。",
+                "breakdown": "这是英文字母 S，听的是字母名称，不是它在单词里的发音。练习辨认大写 S 和小写 s。",
+                "actionChallenge": "在空中写出 S 和 s，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_s_49d958fe.mp3"
+              }
+            },
+            {
+              "text": "T",
+              "cleanText": "T",
+              "box": {
+                "left": 43.005,
+                "top": 18.173,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/tiː/",
+              "trans": "字母 T",
+              "audioId": "w_u6_letter_t",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "T"
+                ],
+                "formula": "大写 T，小写 t，同一个字母两种样子。",
+                "breakdown": "这是英文字母 T，听的是字母名称，不是它在单词里的发音。练习辨认大写 T 和小写 t。",
+                "actionChallenge": "在空中写出 T 和 t，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_t_a00398dd.mp3"
+              }
+            },
+            {
+              "text": "E",
+              "cleanText": "E",
+              "box": {
+                "left": 49.053,
+                "top": 18.173,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/iː/",
+              "trans": "字母 E",
+              "audioId": "w_u6_letter_e",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "E"
+                ],
+                "formula": "大写 E，小写 e，同一个字母两种样子。",
+                "breakdown": "这是英文字母 E，听的是字母名称，不是它在单词里的发音。练习辨认大写 E 和小写 e。",
+                "actionChallenge": "在空中写出 E 和 e，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_e_fc574d61.mp3"
+              }
+            },
+            {
+              "text": "R",
+              "cleanText": "R",
+              "box": {
+                "left": 55.1,
+                "top": 18.173,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/ɑː(r)/",
+              "trans": "字母 R",
+              "audioId": "w_u6_letter_r",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "R"
+                ],
+                "formula": "大写 R，小写 r，同一个字母两种样子。",
+                "breakdown": "这是英文字母 R，听的是字母名称，不是它在单词里的发音。练习辨认大写 R 和小写 r。",
+                "actionChallenge": "在空中写出 R 和 r，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_r_ac0deb96.mp3"
+              }
+            },
+            {
+              "text": "X",
+              "cleanText": "X",
+              "box": {
+                "left": 61.148,
+                "top": 18.173,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/eks/",
+              "trans": "字母 X",
+              "audioId": "w_u6_letter_x",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "X"
+                ],
+                "formula": "大写 X，小写 x，同一个字母两种样子。",
+                "breakdown": "这是英文字母 X，听的是字母名称，不是它在单词里的发音。练习辨认大写 X 和小写 x。",
+                "actionChallenge": "在空中写出 X 和 x，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_x_c914adeb.mp3"
+              }
+            },
+            {
+              "text": "U",
+              "cleanText": "U",
+              "box": {
+                "left": 67.196,
+                "top": 18.173,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/juː/",
+              "trans": "字母 U",
+              "audioId": "w_u6_letter_u",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "U"
+                ],
+                "formula": "大写 U，小写 u，同一个字母两种样子。",
+                "breakdown": "这是英文字母 U，听的是字母名称，不是它在单词里的发音。练习辨认大写 U 和小写 u。",
+                "actionChallenge": "在空中写出 U 和 u，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_u_4ffa32ca.mp3"
+              }
+            },
+            {
+              "text": "N",
+              "cleanText": "N",
+              "box": {
+                "left": 73.243,
+                "top": 18.173,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/en/",
+              "trans": "字母 N",
+              "audioId": "w_u6_letter_n",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "N"
+                ],
+                "formula": "大写 N，小写 n，同一个字母两种样子。",
+                "breakdown": "这是英文字母 N，听的是字母名称，不是它在单词里的发音。练习辨认大写 N 和小写 n。",
+                "actionChallenge": "在空中写出 N 和 n，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_n_5912f499.mp3"
+              }
+            }
+          ],
+          "id": "p51_s13",
+          "audioId": "s_u6_5d0b849a8765"
+        },
+        {
+          "text": "N G Q G R A N D M A",
+          "trans": "找词游戏中的字母（按字母名称读）",
+          "box": {
+            "left": 18.815,
+            "top": 22.093,
+            "width": 58.292,
+            "height": 2.613
+          },
+          "words": [
+            {
+              "text": "N",
+              "cleanText": "N",
+              "box": {
+                "left": 18.815,
+                "top": 22.093,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/en/",
+              "trans": "字母 N",
+              "audioId": "w_u6_letter_n",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "N"
+                ],
+                "formula": "大写 N，小写 n，同一个字母两种样子。",
+                "breakdown": "这是英文字母 N，听的是字母名称，不是它在单词里的发音。练习辨认大写 N 和小写 n。",
+                "actionChallenge": "在空中写出 N 和 n，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_n_5912f499.mp3"
+              }
+            },
+            {
+              "text": "G",
+              "cleanText": "G",
+              "box": {
+                "left": 24.862,
+                "top": 22.093,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/dʒiː/",
+              "trans": "字母 G",
+              "audioId": "w_u6_letter_g",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "G"
+                ],
+                "formula": "大写 G，小写 g，同一个字母两种样子。",
+                "breakdown": "这是英文字母 G，听的是字母名称，不是它在单词里的发音。练习辨认大写 G 和小写 g。",
+                "actionChallenge": "在空中写出 G 和 g，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_g_daa96618.mp3"
+              }
+            },
+            {
+              "text": "Q",
+              "cleanText": "Q",
+              "box": {
+                "left": 30.91,
+                "top": 22.093,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/kjuː/",
+              "trans": "字母 Q",
+              "audioId": "w_u6_letter_q",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "Q"
+                ],
+                "formula": "大写 Q，小写 q，同一个字母两种样子。",
+                "breakdown": "这是英文字母 Q，听的是字母名称，不是它在单词里的发音。练习辨认大写 Q 和小写 q。",
+                "actionChallenge": "在空中写出 Q 和 q，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_q_c99bf22e.mp3"
+              }
+            },
+            {
+              "text": "G",
+              "cleanText": "G",
+              "box": {
+                "left": 36.958,
+                "top": 22.093,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/dʒiː/",
+              "trans": "字母 G",
+              "audioId": "w_u6_letter_g",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "G"
+                ],
+                "formula": "大写 G，小写 g，同一个字母两种样子。",
+                "breakdown": "这是英文字母 G，听的是字母名称，不是它在单词里的发音。练习辨认大写 G 和小写 g。",
+                "actionChallenge": "在空中写出 G 和 g，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_g_daa96618.mp3"
+              }
+            },
+            {
+              "text": "R",
+              "cleanText": "R",
+              "box": {
+                "left": 43.005,
+                "top": 22.093,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/ɑː(r)/",
+              "trans": "字母 R",
+              "audioId": "w_u6_letter_r",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "R"
+                ],
+                "formula": "大写 R，小写 r，同一个字母两种样子。",
+                "breakdown": "这是英文字母 R，听的是字母名称，不是它在单词里的发音。练习辨认大写 R 和小写 r。",
+                "actionChallenge": "在空中写出 R 和 r，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_r_ac0deb96.mp3"
+              }
+            },
+            {
+              "text": "A",
+              "cleanText": "A",
+              "box": {
+                "left": 49.053,
+                "top": 22.093,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/eɪ/",
+              "trans": "字母 A",
+              "audioId": "w_u6_letter_a",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "A"
+                ],
+                "formula": "大写 A，小写 a，同一个字母两种样子。",
+                "breakdown": "这是英文字母 A，听的是字母名称，不是它在单词里的发音。练习辨认大写 A 和小写 a。",
+                "actionChallenge": "在空中写出 A 和 a，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_a_e201ac5f.mp3"
+              }
+            },
+            {
+              "text": "N",
+              "cleanText": "N",
+              "box": {
+                "left": 55.1,
+                "top": 22.093,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/en/",
+              "trans": "字母 N",
+              "audioId": "w_u6_letter_n",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "N"
+                ],
+                "formula": "大写 N，小写 n，同一个字母两种样子。",
+                "breakdown": "这是英文字母 N，听的是字母名称，不是它在单词里的发音。练习辨认大写 N 和小写 n。",
+                "actionChallenge": "在空中写出 N 和 n，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_n_5912f499.mp3"
+              }
+            },
+            {
+              "text": "D",
+              "cleanText": "D",
+              "box": {
+                "left": 61.148,
+                "top": 22.093,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/diː/",
+              "trans": "字母 D",
+              "audioId": "w_u6_letter_d",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "D"
+                ],
+                "formula": "大写 D，小写 d，同一个字母两种样子。",
+                "breakdown": "这是英文字母 D，听的是字母名称，不是它在单词里的发音。练习辨认大写 D 和小写 d。",
+                "actionChallenge": "在空中写出 D 和 d，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_d_f818f5c2.mp3"
+              }
+            },
+            {
+              "text": "M",
+              "cleanText": "M",
+              "box": {
+                "left": 67.196,
+                "top": 22.093,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/em/",
+              "trans": "字母 M",
+              "audioId": "w_u6_letter_m",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "M"
+                ],
+                "formula": "大写 M，小写 m，同一个字母两种样子。",
+                "breakdown": "这是英文字母 M，听的是字母名称，不是它在单词里的发音。练习辨认大写 M 和小写 m。",
+                "actionChallenge": "在空中写出 M 和 m，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_m_133c0da7.mp3"
+              }
+            },
+            {
+              "text": "A",
+              "cleanText": "A",
+              "box": {
+                "left": 73.243,
+                "top": 22.093,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/eɪ/",
+              "trans": "字母 A",
+              "audioId": "w_u6_letter_a",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "A"
+                ],
+                "formula": "大写 A，小写 a，同一个字母两种样子。",
+                "breakdown": "这是英文字母 A，听的是字母名称，不是它在单词里的发音。练习辨认大写 A 和小写 a。",
+                "actionChallenge": "在空中写出 A 和 a，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_a_e201ac5f.mp3"
+              }
+            }
+          ],
+          "id": "p51_s14",
+          "audioId": "s_u6_d15c46185523"
+        },
+        {
+          "text": "T V T B R O T H E R",
+          "trans": "找词游戏中的字母（按字母名称读）",
+          "box": {
+            "left": 18.815,
+            "top": 26.013,
+            "width": 58.292,
+            "height": 2.613
+          },
+          "words": [
+            {
+              "text": "T",
+              "cleanText": "T",
+              "box": {
+                "left": 18.815,
+                "top": 26.013,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/tiː/",
+              "trans": "字母 T",
+              "audioId": "w_u6_letter_t",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "T"
+                ],
+                "formula": "大写 T，小写 t，同一个字母两种样子。",
+                "breakdown": "这是英文字母 T，听的是字母名称，不是它在单词里的发音。练习辨认大写 T 和小写 t。",
+                "actionChallenge": "在空中写出 T 和 t，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_t_a00398dd.mp3"
+              }
+            },
+            {
+              "text": "V",
+              "cleanText": "V",
+              "box": {
+                "left": 24.862,
+                "top": 26.013,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/viː/",
+              "trans": "字母 V",
+              "audioId": "w_u6_letter_v",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "V"
+                ],
+                "formula": "大写 V，小写 v，同一个字母两种样子。",
+                "breakdown": "这是英文字母 V，听的是字母名称，不是它在单词里的发音。练习辨认大写 V 和小写 v。",
+                "actionChallenge": "在空中写出 V 和 v，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_v_984bb481.mp3"
+              }
+            },
+            {
+              "text": "T",
+              "cleanText": "T",
+              "box": {
+                "left": 30.91,
+                "top": 26.013,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/tiː/",
+              "trans": "字母 T",
+              "audioId": "w_u6_letter_t",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "T"
+                ],
+                "formula": "大写 T，小写 t，同一个字母两种样子。",
+                "breakdown": "这是英文字母 T，听的是字母名称，不是它在单词里的发音。练习辨认大写 T 和小写 t。",
+                "actionChallenge": "在空中写出 T 和 t，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_t_a00398dd.mp3"
+              }
+            },
+            {
+              "text": "B",
+              "cleanText": "B",
+              "box": {
+                "left": 36.958,
+                "top": 26.013,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/biː/",
+              "trans": "字母 B",
+              "audioId": "w_u6_letter_b",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "B"
+                ],
+                "formula": "大写 B，小写 b，同一个字母两种样子。",
+                "breakdown": "这是英文字母 B，听的是字母名称，不是它在单词里的发音。练习辨认大写 B 和小写 b。",
+                "actionChallenge": "在空中写出 B 和 b，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_b_521566c5.mp3"
+              }
+            },
+            {
+              "text": "R",
+              "cleanText": "R",
+              "box": {
+                "left": 43.005,
+                "top": 26.013,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/ɑː(r)/",
+              "trans": "字母 R",
+              "audioId": "w_u6_letter_r",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "R"
+                ],
+                "formula": "大写 R，小写 r，同一个字母两种样子。",
+                "breakdown": "这是英文字母 R，听的是字母名称，不是它在单词里的发音。练习辨认大写 R 和小写 r。",
+                "actionChallenge": "在空中写出 R 和 r，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_r_ac0deb96.mp3"
+              }
+            },
+            {
+              "text": "O",
+              "cleanText": "O",
+              "box": {
+                "left": 49.053,
+                "top": 26.013,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/əʊ/",
+              "trans": "字母 O",
+              "audioId": "w_u6_letter_o",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "O"
+                ],
+                "formula": "大写 O，小写 o，同一个字母两种样子。",
+                "breakdown": "这是英文字母 O，听的是字母名称，不是它在单词里的发音。练习辨认大写 O 和小写 o。",
+                "actionChallenge": "在空中写出 O 和 o，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_o_7c020c02.mp3"
+              }
+            },
+            {
+              "text": "T",
+              "cleanText": "T",
+              "box": {
+                "left": 55.1,
+                "top": 26.013,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/tiː/",
+              "trans": "字母 T",
+              "audioId": "w_u6_letter_t",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "T"
+                ],
+                "formula": "大写 T，小写 t，同一个字母两种样子。",
+                "breakdown": "这是英文字母 T，听的是字母名称，不是它在单词里的发音。练习辨认大写 T 和小写 t。",
+                "actionChallenge": "在空中写出 T 和 t，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_t_a00398dd.mp3"
+              }
+            },
+            {
+              "text": "H",
+              "cleanText": "H",
+              "box": {
+                "left": 61.148,
+                "top": 26.013,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/eɪtʃ/",
+              "trans": "字母 H",
+              "audioId": "w_u6_letter_h",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "H"
+                ],
+                "formula": "大写 H，小写 h，同一个字母两种样子。",
+                "breakdown": "这是英文字母 H，听的是字母名称，不是它在单词里的发音。练习辨认大写 H 和小写 h。",
+                "actionChallenge": "在空中写出 H 和 h，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_h_ec3adfc5.mp3"
+              }
+            },
+            {
+              "text": "E",
+              "cleanText": "E",
+              "box": {
+                "left": 67.196,
+                "top": 26.013,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/iː/",
+              "trans": "字母 E",
+              "audioId": "w_u6_letter_e",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "E"
+                ],
+                "formula": "大写 E，小写 e，同一个字母两种样子。",
+                "breakdown": "这是英文字母 E，听的是字母名称，不是它在单词里的发音。练习辨认大写 E 和小写 e。",
+                "actionChallenge": "在空中写出 E 和 e，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_e_fc574d61.mp3"
+              }
+            },
+            {
+              "text": "R",
+              "cleanText": "R",
+              "box": {
+                "left": 73.243,
+                "top": 26.013,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/ɑː(r)/",
+              "trans": "字母 R",
+              "audioId": "w_u6_letter_r",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "R"
+                ],
+                "formula": "大写 R，小写 r，同一个字母两种样子。",
+                "breakdown": "这是英文字母 R，听的是字母名称，不是它在单词里的发音。练习辨认大写 R 和小写 r。",
+                "actionChallenge": "在空中写出 R 和 r，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_r_ac0deb96.mp3"
+              }
+            }
+          ],
+          "id": "p51_s15",
+          "audioId": "s_u6_9d7ccf737366"
+        },
+        {
+          "text": "G R A N D P A D A D",
+          "trans": "找词游戏中的字母（按字母名称读）",
+          "box": {
+            "left": 18.815,
+            "top": 29.933,
+            "width": 58.292,
+            "height": 2.613
+          },
+          "words": [
+            {
+              "text": "G",
+              "cleanText": "G",
+              "box": {
+                "left": 18.815,
+                "top": 29.933,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/dʒiː/",
+              "trans": "字母 G",
+              "audioId": "w_u6_letter_g",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "G"
+                ],
+                "formula": "大写 G，小写 g，同一个字母两种样子。",
+                "breakdown": "这是英文字母 G，听的是字母名称，不是它在单词里的发音。练习辨认大写 G 和小写 g。",
+                "actionChallenge": "在空中写出 G 和 g，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_g_daa96618.mp3"
+              }
+            },
+            {
+              "text": "R",
+              "cleanText": "R",
+              "box": {
+                "left": 24.862,
+                "top": 29.933,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/ɑː(r)/",
+              "trans": "字母 R",
+              "audioId": "w_u6_letter_r",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "R"
+                ],
+                "formula": "大写 R，小写 r，同一个字母两种样子。",
+                "breakdown": "这是英文字母 R，听的是字母名称，不是它在单词里的发音。练习辨认大写 R 和小写 r。",
+                "actionChallenge": "在空中写出 R 和 r，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_r_ac0deb96.mp3"
+              }
+            },
+            {
+              "text": "A",
+              "cleanText": "A",
+              "box": {
+                "left": 30.91,
+                "top": 29.933,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/eɪ/",
+              "trans": "字母 A",
+              "audioId": "w_u6_letter_a",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "A"
+                ],
+                "formula": "大写 A，小写 a，同一个字母两种样子。",
+                "breakdown": "这是英文字母 A，听的是字母名称，不是它在单词里的发音。练习辨认大写 A 和小写 a。",
+                "actionChallenge": "在空中写出 A 和 a，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_a_e201ac5f.mp3"
+              }
+            },
+            {
+              "text": "N",
+              "cleanText": "N",
+              "box": {
+                "left": 36.958,
+                "top": 29.933,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/en/",
+              "trans": "字母 N",
+              "audioId": "w_u6_letter_n",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "N"
+                ],
+                "formula": "大写 N，小写 n，同一个字母两种样子。",
+                "breakdown": "这是英文字母 N，听的是字母名称，不是它在单词里的发音。练习辨认大写 N 和小写 n。",
+                "actionChallenge": "在空中写出 N 和 n，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_n_5912f499.mp3"
+              }
+            },
+            {
+              "text": "D",
+              "cleanText": "D",
+              "box": {
+                "left": 43.005,
+                "top": 29.933,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/diː/",
+              "trans": "字母 D",
+              "audioId": "w_u6_letter_d",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "D"
+                ],
+                "formula": "大写 D，小写 d，同一个字母两种样子。",
+                "breakdown": "这是英文字母 D，听的是字母名称，不是它在单词里的发音。练习辨认大写 D 和小写 d。",
+                "actionChallenge": "在空中写出 D 和 d，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_d_f818f5c2.mp3"
+              }
+            },
+            {
+              "text": "P",
+              "cleanText": "P",
+              "box": {
+                "left": 49.053,
+                "top": 29.933,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/piː/",
+              "trans": "字母 P",
+              "audioId": "w_u6_letter_p",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "P"
+                ],
+                "formula": "大写 P，小写 p，同一个字母两种样子。",
+                "breakdown": "这是英文字母 P，听的是字母名称，不是它在单词里的发音。练习辨认大写 P 和小写 p。",
+                "actionChallenge": "在空中写出 P 和 p，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_p_556a7794.mp3"
+              }
+            },
+            {
+              "text": "A",
+              "cleanText": "A",
+              "box": {
+                "left": 55.1,
+                "top": 29.933,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/eɪ/",
+              "trans": "字母 A",
+              "audioId": "w_u6_letter_a",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "A"
+                ],
+                "formula": "大写 A，小写 a，同一个字母两种样子。",
+                "breakdown": "这是英文字母 A，听的是字母名称，不是它在单词里的发音。练习辨认大写 A 和小写 a。",
+                "actionChallenge": "在空中写出 A 和 a，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_a_e201ac5f.mp3"
+              }
+            },
+            {
+              "text": "D",
+              "cleanText": "D",
+              "box": {
+                "left": 61.148,
+                "top": 29.933,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/diː/",
+              "trans": "字母 D",
+              "audioId": "w_u6_letter_d",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "D"
+                ],
+                "formula": "大写 D，小写 d，同一个字母两种样子。",
+                "breakdown": "这是英文字母 D，听的是字母名称，不是它在单词里的发音。练习辨认大写 D 和小写 d。",
+                "actionChallenge": "在空中写出 D 和 d，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_d_f818f5c2.mp3"
+              }
+            },
+            {
+              "text": "A",
+              "cleanText": "A",
+              "box": {
+                "left": 67.196,
+                "top": 29.933,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/eɪ/",
+              "trans": "字母 A",
+              "audioId": "w_u6_letter_a",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "A"
+                ],
+                "formula": "大写 A，小写 a，同一个字母两种样子。",
+                "breakdown": "这是英文字母 A，听的是字母名称，不是它在单词里的发音。练习辨认大写 A 和小写 a。",
+                "actionChallenge": "在空中写出 A 和 a，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_a_e201ac5f.mp3"
+              }
+            },
+            {
+              "text": "D",
+              "cleanText": "D",
+              "box": {
+                "left": 73.243,
+                "top": 29.933,
+                "width": 3.864,
+                "height": 2.613
+              },
+              "phonetic": "/diː/",
+              "trans": "字母 D",
+              "audioId": "w_u6_letter_d",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "D"
+                ],
+                "formula": "大写 D，小写 d，同一个字母两种样子。",
+                "breakdown": "这是英文字母 D，听的是字母名称，不是它在单词里的发音。练习辨认大写 D 和小写 d。",
+                "actionChallenge": "在空中写出 D 和 d，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_d_f818f5c2.mp3"
+              }
+            }
+          ],
+          "id": "p51_s16",
+          "audioId": "s_u6_b414545c2bd8"
+        }
+      ]
+    },
+    {
+      "pageNumber": 48,
+      "pageIndex": 52,
+      "title": "Unit 6 - Story time: Family sports day (Part 1)",
+      "image": "pages/page_52.png",
+      "sentences": [
+        {
+          "text": "Family sports day",
+          "trans": "家庭运动日",
+          "box": {
+            "left": 40.268,
+            "top": 2.638,
+            "width": 48.757,
+            "height": 10.016
+          },
+          "words": [
+            {
+              "text": "Family",
+              "cleanText": "Family",
+              "box": {
+                "left": 40.268,
+                "top": 2.638,
+                "width": 20.283,
+                "height": 9.692
+              },
+              "phonetic": "/ˈfæməli/",
+              "trans": "家庭；家人",
+              "audioId": "w_u6_family",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "fam",
+                  "i",
+                  "ly"
+                ],
+                "formula": "family 家人聚一起，相互关心多温暖。",
+                "breakdown": "family 表示家庭、家人，重音在前；Meet my family 是认识我的家人。family tree 是家谱。",
+                "actionChallenge": "指向家人的照片，说 my family。",
+                "audio": "audio/mnemonics/full_family_d34a569a.mp3"
+              }
+            },
+            {
+              "text": "sports",
+              "cleanText": "sports",
+              "box": {
+                "left": 61.113,
+                "top": 4.48,
+                "width": 16.258,
+                "height": 8.174
+              },
+              "phonetic": "/spɔːts/",
+              "trans": "体育运动；sports day 指运动日",
+              "audioId": "w_u6_sports",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "sports"
+                ],
+                "formula": "sports 运动跑和跳，sports day 大家来比赛。",
+                "breakdown": "sports 表示体育运动，sports day 是运动日；结尾 ts 发 /ts/。Family sports day 是家庭运动日。",
+                "actionChallenge": "做原地跑步的动作，说 sports day。",
+                "audio": "audio/mnemonics/full_sports_1cb54222.mp3"
+              }
+            },
+            {
+              "text": "day",
+              "cleanText": "day",
+              "box": {
+                "left": 78.675,
+                "top": 3.657,
+                "width": 10.35,
+                "height": 7.743
+              },
+              "phonetic": "/deɪ/",
+              "trans": "一天；日子",
+              "audioId": "w_u6_day",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "day"
+                ],
+                "formula": "day 一天太阳升，sports day 运动日。",
+                "breakdown": "day 表示一天、日子，ay 发 /eɪ/；What a great day 是多么美好的一天。",
+                "actionChallenge": "回想今天开心的一件事，说 What a great day!",
+                "audio": "audio/mnemonics/full_day_944c27e5.mp3"
+              }
+            }
+          ],
+          "id": "p52_s0",
+          "audioId": "s_u6_19ed63262a32"
+        },
+        {
+          "text": "4 Read the story.",
+          "trans": "4 读一读故事。",
+          "box": {
+            "left": 11.244,
+            "top": 8.824,
+            "width": 28.535,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "4",
+              "cleanText": "4",
+              "box": {
+                "left": 11.244,
+                "top": 8.968,
+                "width": 1.821,
+                "height": 2.909
+              },
+              "phonetic": "/fɔː(r)/",
+              "trans": "四",
+              "audioId": "w_four",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "four"
+                ],
+                "formula": "桌子四条腿 four，稳稳站在地面上！",
+                "breakdown": "four 的发音是 /fɔː/，开始时上齿轻碰下唇。",
+                "actionChallenge": "数一数桌腿，说 four!",
+                "audio": "audio/mnemonics/u3_four.mp3"
+              }
+            },
+            {
+              "text": "Read",
+              "cleanText": "Read",
+              "box": {
+                "left": 16.215,
+                "top": 9.018,
+                "width": 8.14,
+                "height": 3.091
+              },
+              "phonetic": "/riːd/",
+              "trans": "读",
+              "audioId": "w_read",
+              "mnemonic": {
+                "type": "shape",
+                "syllables": [
+                  "read"
+                ],
+                "formula": "打开书本看仔细，大声跟读 read read read！",
+                "breakdown": "r 像翻开的书角，ead 像一行行排得整整齐齐的文字！",
+                "actionChallenge": "双手捧起做读书状，大声朗诵 read！",
+                "audio": "audio/mnemonics/read.mp3"
+              }
+            },
+            {
+              "text": "the",
+              "cleanText": "the",
+              "box": {
+                "left": 25.013,
+                "top": 9.018,
+                "width": 5.219,
+                "height": 3.091
+              },
+              "phonetic": "/ðə/",
+              "trans": "这；那（定冠词）",
+              "audioId": "w_the",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "the"
+                ],
+                "formula": "大家知道是哪一个，the 来帮你指清楚。",
+                "breakdown": "the 是定冠词，指双方知道或已提到的事物。the song 是这首歌，不是随便一首歌；元音音素前常读 /ði/，辅音音素前常读 /ðə/。",
+                "actionChallenge": "指着正在唱的那首歌，说 the song。",
+                "audio": "audio/mnemonics/full_the_b9776d7d.mp3"
+              }
+            },
+            {
+              "text": "story.",
+              "cleanText": "story",
+              "box": {
+                "left": 30.89,
+                "top": 9.018,
+                "width": 8.02,
+                "height": 3.091
+              },
+              "phonetic": "/ˈstɔːri/",
+              "trans": "故事",
+              "audioId": "w_story",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "sto",
+                  "ry"
+                ],
+                "formula": "开头经过和结尾，story 故事讲给你。",
+                "breakdown": "story 表示故事，有两个音节，重音在前。Read the story 表示读这个故事。",
+                "actionChallenge": "翻到故事页，说 Read the story。",
+                "audio": "audio/mnemonics/full_story_c478361e.mp3"
+              }
+            }
+          ],
+          "id": "p52_s1",
+          "audioId": "s_u6_a6d519a9c5c7"
+        },
+        {
+          "text": "Today is family sports day.",
+          "trans": "今天是家庭运动日。",
+          "box": {
+            "left": 14.302,
+            "top": 16.962,
+            "width": 30.522,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Today",
+              "cleanText": "Today",
+              "box": {
+                "left": 14.302,
+                "top": 16.962,
+                "width": 6.75,
+                "height": 2.536
+              },
+              "phonetic": "/təˈdeɪ/",
+              "trans": "今天",
+              "audioId": "w_today",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "to",
+                  "day"
+                ],
+                "formula": "太阳升起新一天，today 就是在今天！",
+                "breakdown": "to (向着) + day (白天、日子)，拥抱崭新的今天！",
+                "actionChallenge": "双臂大方指向地面，响亮说 today！",
+                "audio": "audio/mnemonics/today.mp3"
+              }
+            },
+            {
+              "text": "is",
+              "cleanText": "is",
+              "box": {
+                "left": 21.796,
+                "top": 16.962,
+                "width": 1.629,
+                "height": 2.536
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "is"
+                ],
+                "formula": "短小精悍最神奇，它就是一个小词 is！",
+                "breakdown": "字母 i 发短元音 /ɪ/，加 s 发 /z/，又快又干脆！",
+                "actionChallenge": "点点头表示赞同，说 is！",
+                "audio": "audio/mnemonics/is.mp3"
+              }
+            },
+            {
+              "text": "family",
+              "cleanText": "family",
+              "box": {
+                "left": 24.168,
+                "top": 16.962,
+                "width": 7.019,
+                "height": 2.536
+              },
+              "phonetic": "/ˈfæməli/",
+              "trans": "家庭；家人",
+              "audioId": "w_u6_family",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "fam",
+                  "i",
+                  "ly"
+                ],
+                "formula": "family 家人聚一起，相互关心多温暖。",
+                "breakdown": "family 表示家庭、家人，重音在前；Meet my family 是认识我的家人。family tree 是家谱。",
+                "actionChallenge": "指向家人的照片，说 my family。",
+                "audio": "audio/mnemonics/full_family_d34a569a.mp3"
+              }
+            },
+            {
+              "text": "sports",
+              "cleanText": "sports",
+              "box": {
+                "left": 31.93,
+                "top": 16.962,
+                "width": 6.764,
+                "height": 2.536
+              },
+              "phonetic": "/spɔːts/",
+              "trans": "体育运动；sports day 指运动日",
+              "audioId": "w_u6_sports",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "sports"
+                ],
+                "formula": "sports 运动跑和跳，sports day 大家来比赛。",
+                "breakdown": "sports 表示体育运动，sports day 是运动日；结尾 ts 发 /ts/。Family sports day 是家庭运动日。",
+                "actionChallenge": "做原地跑步的动作，说 sports day。",
+                "audio": "audio/mnemonics/full_sports_1cb54222.mp3"
+              }
+            },
+            {
+              "text": "day.",
+              "cleanText": "day",
+              "box": {
+                "left": 39.437,
+                "top": 16.962,
+                "width": 4.093,
+                "height": 2.536
+              },
+              "phonetic": "/deɪ/",
+              "trans": "一天；日子",
+              "audioId": "w_u6_day",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "day"
+                ],
+                "formula": "day 一天太阳升，sports day 运动日。",
+                "breakdown": "day 表示一天、日子，ay 发 /eɪ/；What a great day 是多么美好的一天。",
+                "actionChallenge": "回想今天开心的一件事，说 What a great day!",
+                "audio": "audio/mnemonics/full_day_944c27e5.mp3"
+              }
+            }
+          ],
+          "id": "p52_s2",
+          "audioId": "s_u6_65deef08f6f4"
+        },
+        {
+          "text": "This is Dad. This is Mum.",
+          "trans": "这是爸爸。这是妈妈。",
+          "box": {
+            "left": 15.323,
+            "top": 19.525,
+            "width": 27.582,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "This",
+              "cleanText": "This",
+              "box": {
+                "left": 15.323,
+                "top": 19.525,
+                "width": 4.608,
+                "height": 2.536
+              },
+              "phonetic": "/ðɪs/",
+              "trans": "这",
+              "audioId": "w_this",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "this"
+                ],
+                "formula": "近处这个 this，手指身边的小东西。",
+                "breakdown": "this 表示这、这个，通常指较近的单个事物。this book 是这本书；th 发有声 /ð/，与 thank 的 /θ/ 不同。",
+                "actionChallenge": "指着手边的书，说 this book。",
+                "audio": "audio/mnemonics/full_this_1eb79602.mp3"
+              }
+            },
+            {
+              "text": "is",
+              "cleanText": "is",
+              "box": {
+                "left": 20.675,
+                "top": 19.525,
+                "width": 1.629,
+                "height": 2.536
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "is"
+                ],
+                "formula": "短小精悍最神奇，它就是一个小词 is！",
+                "breakdown": "字母 i 发短元音 /ɪ/，加 s 发 /z/，又快又干脆！",
+                "actionChallenge": "点点头表示赞同，说 is！",
+                "audio": "audio/mnemonics/is.mp3"
+              }
+            },
+            {
+              "text": "Dad.",
+              "cleanText": "Dad",
+              "box": {
+                "left": 23.047,
+                "top": 19.525,
+                "width": 4.482,
+                "height": 2.536
+              },
+              "phonetic": "/dæd/",
+              "trans": "爸爸",
+              "audioId": "w_u3_dad",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "dad"
+                ],
+                "formula": "爸爸 dad，开头结尾两个 d。",
+                "breakdown": "dad 是亲切地称呼爸爸的词。a 发短音 /æ/；读完最后的 d，不要再加一个额外的元音。",
+                "actionChallenge": "看看家人的照片，说 Dad。",
+                "audio": "audio/mnemonics/full_dad_6fe8ecbc.mp3"
+              }
+            },
+            {
+              "text": "This",
+              "cleanText": "This",
+              "box": {
+                "left": 28.83,
+                "top": 19.525,
+                "width": 4.608,
+                "height": 2.536
+              },
+              "phonetic": "/ðɪs/",
+              "trans": "这",
+              "audioId": "w_this",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "this"
+                ],
+                "formula": "近处这个 this，手指身边的小东西。",
+                "breakdown": "this 表示这、这个，通常指较近的单个事物。this book 是这本书；th 发有声 /ð/，与 thank 的 /θ/ 不同。",
+                "actionChallenge": "指着手边的书，说 this book。",
+                "audio": "audio/mnemonics/full_this_1eb79602.mp3"
+              }
+            },
+            {
+              "text": "is",
+              "cleanText": "is",
+              "box": {
+                "left": 34.182,
+                "top": 19.525,
+                "width": 1.628,
+                "height": 2.536
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "is"
+                ],
+                "formula": "短小精悍最神奇，它就是一个小词 is！",
+                "breakdown": "字母 i 发短元音 /ɪ/，加 s 发 /z/，又快又干脆！",
+                "actionChallenge": "点点头表示赞同，说 is！",
+                "audio": "audio/mnemonics/is.mp3"
+              }
+            },
+            {
+              "text": "Mum.",
+              "cleanText": "Mum",
+              "box": {
+                "left": 36.555,
+                "top": 19.525,
+                "width": 5.8,
+                "height": 2.536
+              },
+              "phonetic": "/mʌm/",
+              "trans": "妈妈",
+              "audioId": "w_u2_mum",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "mum"
+                ],
+                "formula": "妈妈 mum，前后两个 m 抱着你。",
+                "breakdown": "mum 是英式英语对妈妈的亲切称呼，u 发 /ʌ/。美式英语常用 mom，课本采用 mum。",
+                "actionChallenge": "做拥抱动作，说 Mum。",
+                "audio": "audio/mnemonics/full_mum_f2d758f9.mp3"
+              }
+            }
+          ],
+          "id": "p52_s3",
+          "audioId": "s_u6_eb35b6eea553"
+        },
+        {
+          "text": "That is Grandpa. That is Grandma. And that is their dog, Lucky.",
+          "trans": "那是爷爷。那是奶奶。那是他们的狗，拉奇。",
+          "box": {
+            "left": 59.738,
+            "top": 30.722,
+            "width": 27.225,
+            "height": 7.661
+          },
+          "words": [
+            {
+              "text": "That",
+              "cleanText": "That",
+              "box": {
+                "left": 60.661,
+                "top": 30.722,
+                "width": 5.127,
+                "height": 2.536
+              },
+              "phonetic": "/ðæt/",
+              "trans": "那；那个",
+              "audioId": "w_u5_that",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "that"
+                ],
+                "formula": "this 近处 that 远处，那一个用 that 指。",
+                "breakdown": "that 表示那、那个；What's that? 是那是什么。th 发有声 /ð/，a 发 /æ/。",
+                "actionChallenge": "指向稍远的一件物品，问 What's that?",
+                "audio": "audio/mnemonics/full_that_8e7fc023.mp3"
+              }
+            },
+            {
+              "text": "is",
+              "cleanText": "is",
+              "box": {
+                "left": 66.531,
+                "top": 30.722,
+                "width": 1.629,
+                "height": 2.536
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "is"
+                ],
+                "formula": "短小精悍最神奇，它就是一个小词 is！",
+                "breakdown": "字母 i 发短元音 /ɪ/，加 s 发 /z/，又快又干脆！",
+                "actionChallenge": "点点头表示赞同，说 is！",
+                "audio": "audio/mnemonics/is.mp3"
+              }
+            },
+            {
+              "text": "Grandpa.",
+              "cleanText": "Grandpa",
+              "box": {
+                "left": 68.9,
+                "top": 30.722,
+                "width": 10.13,
+                "height": 2.536
+              },
+              "phonetic": "/ˈɡrænpɑː/",
+              "trans": "爷爷；外公",
+              "audioId": "w_u6_grandpa",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "grand",
+                  "pa"
+                ],
+                "formula": "grand 加 pa，grandpa 爷爷或外公。",
+                "breakdown": "grandpa 是对祖父或外祖父的亲切称呼，较正式的词是 grandfather，英语不区分父系和母系。",
+                "actionChallenge": "看着课本中的长辈，说 Grandpa。",
+                "audio": "audio/mnemonics/full_grandpa_1eb4d6a0.mp3"
+              }
+            },
+            {
+              "text": "That",
+              "cleanText": "That",
+              "box": {
+                "left": 80.328,
+                "top": 30.722,
+                "width": 5.127,
+                "height": 2.536
+              },
+              "phonetic": "/ðæt/",
+              "trans": "那；那个",
+              "audioId": "w_u5_that",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "that"
+                ],
+                "formula": "this 近处 that 远处，那一个用 that 指。",
+                "breakdown": "that 表示那、那个；What's that? 是那是什么。th 发有声 /ð/，a 发 /æ/。",
+                "actionChallenge": "指向稍远的一件物品，问 What's that?",
+                "audio": "audio/mnemonics/full_that_8e7fc023.mp3"
+              }
+            },
+            {
+              "text": "is",
+              "cleanText": "is",
+              "box": {
+                "left": 59.738,
+                "top": 33.285,
+                "width": 1.628,
+                "height": 2.536
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "is"
+                ],
+                "formula": "短小精悍最神奇，它就是一个小词 is！",
+                "breakdown": "字母 i 发短元音 /ɪ/，加 s 发 /z/，又快又干脆！",
+                "actionChallenge": "点点头表示赞同，说 is！",
+                "audio": "audio/mnemonics/is.mp3"
+              }
+            },
+            {
+              "text": "Grandma.",
+              "cleanText": "Grandma",
+              "box": {
+                "left": 62.108,
+                "top": 33.284,
+                "width": 10.95,
+                "height": 2.536
+              },
+              "phonetic": "/ˈɡrænmɑː/",
+              "trans": "奶奶；外婆",
+              "audioId": "w_u6_grandma",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "grand",
+                  "ma"
+                ],
+                "formula": "grand 加 ma，grandma 奶奶或外婆。",
+                "breakdown": "grandma 是对祖母或外祖母的亲切称呼，较正式的词是 grandmother，英语不区分父系和母系。",
+                "actionChallenge": "看着课本中的长辈，说 Grandma。",
+                "audio": "audio/mnemonics/full_grandma_ba8d3e6a.mp3"
+              }
+            },
+            {
+              "text": "And",
+              "cleanText": "And",
+              "box": {
+                "left": 74.356,
+                "top": 33.284,
+                "width": 4.378,
+                "height": 2.536
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "and"
+                ],
+                "formula": "你 and 我，好朋友手牵手！",
+                "breakdown": "and 就像两只握在一起的手，把两个好朋友连在一起！",
+                "actionChallenge": "伸出双手握一握，大声说 and！",
+                "audio": "audio/mnemonics/and.mp3"
+              }
+            },
+            {
+              "text": "that",
+              "cleanText": "that",
+              "box": {
+                "left": 79.477,
+                "top": 33.284,
+                "width": 4.37,
+                "height": 2.536
+              },
+              "phonetic": "/ðæt/",
+              "trans": "那；那个",
+              "audioId": "w_u5_that",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "that"
+                ],
+                "formula": "this 近处 that 远处，那一个用 that 指。",
+                "breakdown": "that 表示那、那个；What's that? 是那是什么。th 发有声 /ð/，a 发 /æ/。",
+                "actionChallenge": "指向稍远的一件物品，问 What's that?",
+                "audio": "audio/mnemonics/full_that_8e7fc023.mp3"
+              }
+            },
+            {
+              "text": "is",
+              "cleanText": "is",
+              "box": {
+                "left": 84.591,
+                "top": 33.284,
+                "width": 1.629,
+                "height": 2.536
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "is"
+                ],
+                "formula": "短小精悍最神奇，它就是一个小词 is！",
+                "breakdown": "字母 i 发短元音 /ɪ/，加 s 发 /z/，又快又干脆！",
+                "actionChallenge": "点点头表示赞同，说 is！",
+                "audio": "audio/mnemonics/is.mp3"
+              }
+            },
+            {
+              "text": "their",
+              "cleanText": "their",
+              "box": {
+                "left": 63.972,
+                "top": 35.847,
+                "width": 4.999,
+                "height": 2.536
+              },
+              "phonetic": "/ðeə(r)/",
+              "trans": "他们的；她们的；它们的",
+              "audioId": "w_u6_their",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "their"
+                ],
+                "formula": "他们东西用 their，their dog 他们的狗。",
+                "breakdown": "their 表示他们的、她们的或它们的，后面通常接名词；和作主语的 they 区分。发音与 there 相同。",
+                "actionChallenge": "指向故事中长辈的狗，说 their dog。",
+                "audio": "audio/mnemonics/full_their_fd963e4f.mp3"
+              }
+            },
+            {
+              "text": "dog,",
+              "cleanText": "dog",
+              "box": {
+                "left": 69.715,
+                "top": 35.847,
+                "width": 4.013,
+                "height": 2.536
+              },
+              "phonetic": "/dɒɡ/",
+              "trans": "狗",
+              "audioId": "w_u5_dog",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "dog"
+                ],
+                "formula": "dog 小狗汪汪叫，短音 o 在中间。",
+                "breakdown": "dog 表示狗，o 发 /ɒ/；词尾 g 要读出，不额外添一个元音。",
+                "actionChallenge": "模仿小狗，用英语说 dog。",
+                "audio": "audio/mnemonics/full_dog_cd6357ef.mp3"
+              }
+            },
+            {
+              "text": "Lucky.",
+              "cleanText": "Lucky",
+              "box": {
+                "left": 75.021,
+                "top": 35.847,
+                "width": 6.414,
+                "height": 2.536
+              },
+              "phonetic": "/ˈlʌki/",
+              "trans": "拉奇（故事中的狗名）",
+              "audioId": "w_u6_lucky",
+              "mnemonic": {
+                "type": "name",
+                "syllables": [
+                  "Lucky"
+                ],
+                "formula": "Lucky 是拉奇，把名字和人物连起来记。",
+                "breakdown": "Lucky 是故事中狗的名字；这里不译成形容词幸运的。作为名字首字母大写；拼音名字不用英语普通单词的拼读规则硬拆。",
+                "actionChallenge": "找到课本里对应的人物或名字，指着它读 Lucky。",
+                "audio": "audio/mnemonics/full_lucky_db9fbddb.mp3"
+              }
+            }
+          ],
+          "id": "p52_s4",
+          "audioId": "s_u6_fb861edb47fd"
+        },
+        {
+          "text": "We can win!",
+          "trans": "我们能赢！",
+          "box": {
+            "left": 23.835,
+            "top": 45.029,
+            "width": 13.145,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "We",
+              "cleanText": "We",
+              "box": {
+                "left": 23.835,
+                "top": 45.029,
+                "width": 3.428,
+                "height": 2.536
+              },
+              "phonetic": "/wiː/",
+              "trans": "我们",
+              "audioId": "w_we",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "we"
+                ],
+                "formula": "你和我一起 we，我们组成小团队。",
+                "breakdown": "we 表示我们，在句子中作主语。We are friends 是我们是朋友，e 发 /iː/。",
+                "actionChallenge": "指指自己和伙伴，说 We are friends。",
+                "audio": "audio/mnemonics/full_we_dc7c811b.mp3"
+              }
+            },
+            {
+              "text": "can",
+              "cleanText": "can",
+              "box": {
+                "left": 27.975,
+                "top": 45.029,
+                "width": 3.88,
+                "height": 2.536
+              },
+              "phonetic": "/kæn/",
+              "trans": "能够",
+              "audioId": "w_can",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "can"
+                ],
+                "formula": "我会画画 I can draw，can 给本领来帮忙。",
+                "breakdown": "can 表示能、会，后面用动词原形。I can paint 表示我会涂颜色，不能在 paint 后面加 s。",
+                "actionChallenge": "说 I can draw，再做画画的动作。",
+                "audio": "audio/mnemonics/full_can_9f584196.mp3"
+              }
+            },
+            {
+              "text": "win!",
+              "cleanText": "win",
+              "box": {
+                "left": 32.568,
+                "top": 45.029,
+                "width": 3.85,
+                "height": 2.536
+              },
+              "phonetic": "/wɪn/",
+              "trans": "赢；获胜",
+              "audioId": "w_u6_win",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "win"
+                ],
+                "formula": "win 赢了真开心，短音 i 别拉长。",
+                "breakdown": "win 表示获胜，i 发 /ɪ/；We can win 是我们能赢，can 后用原形 win。",
+                "actionChallenge": "做举手庆祝的动作，说 We can win!",
+                "audio": "audio/mnemonics/full_win_823a3180.mp3"
+              }
+            }
+          ],
+          "id": "p52_s5",
+          "audioId": "s_u6_b1bf24a549a1"
+        },
+        {
+          "text": "We are the best!",
+          "trans": "我们是最棒的！",
+          "box": {
+            "left": 59.599,
+            "top": 43.765,
+            "width": 17.557,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "We",
+              "cleanText": "We",
+              "box": {
+                "left": 59.599,
+                "top": 43.765,
+                "width": 3.434,
+                "height": 2.536
+              },
+              "phonetic": "/wiː/",
+              "trans": "我们",
+              "audioId": "w_we",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "we"
+                ],
+                "formula": "你和我一起 we，我们组成小团队。",
+                "breakdown": "we 表示我们，在句子中作主语。We are friends 是我们是朋友，e 发 /iː/。",
+                "actionChallenge": "指指自己和伙伴，说 We are friends。",
+                "audio": "audio/mnemonics/full_we_dc7c811b.mp3"
+              }
+            },
+            {
+              "text": "are",
+              "cleanText": "are",
+              "box": {
+                "left": 63.753,
+                "top": 43.765,
+                "width": 3.55,
+                "height": 2.536
+              },
+              "phonetic": "/ɑː(r)/",
+              "trans": "是",
+              "audioId": "w_are",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "are"
+                ],
+                "formula": "Are you ready? 你准备好了吗？",
+                "breakdown": "字母 r 发音卷舌，are 专门用来和 you 组成搭档！",
+                "actionChallenge": "挺起胸膛大喊一声：Yes, I am ready!",
+                "audio": "audio/mnemonics/are.mp3"
+              }
+            },
+            {
+              "text": "the",
+              "cleanText": "the",
+              "box": {
+                "left": 68.024,
+                "top": 43.765,
+                "width": 3.376,
+                "height": 2.536
+              },
+              "phonetic": "/ðə/",
+              "trans": "这；那（定冠词）",
+              "audioId": "w_the",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "the"
+                ],
+                "formula": "大家知道是哪一个，the 来帮你指清楚。",
+                "breakdown": "the 是定冠词，指双方知道或已提到的事物。the song 是这首歌，不是随便一首歌；元音音素前常读 /ði/，辅音音素前常读 /ðə/。",
+                "actionChallenge": "指着正在唱的那首歌，说 the song。",
+                "audio": "audio/mnemonics/full_the_b9776d7d.mp3"
+              }
+            },
+            {
+              "text": "best!",
+              "cleanText": "best",
+              "box": {
+                "left": 72.121,
+                "top": 43.765,
+                "width": 4.393,
+                "height": 2.536
+              },
+              "phonetic": "/best/",
+              "trans": "最好的；最棒的",
+              "audioId": "w_u6_best",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "best"
+                ],
+                "formula": "good 好，best 最好，团队一起喊最棒。",
+                "breakdown": "best 是 good 的最高级，表示最好的；We are the best 是我们是最棒的，前面用 the。",
+                "actionChallenge": "给伙伴竖拇指，说 We are the best!",
+                "audio": "audio/mnemonics/full_best_8f4375ec.mp3"
+              }
+            }
+          ],
+          "id": "p52_s6",
+          "audioId": "s_u6_6e1d6d8deff2"
+        },
+        {
+          "text": "One, two, three, go!",
+          "trans": "一、二、三，开始！",
+          "box": {
+            "left": 36.976,
+            "top": 77.884,
+            "width": 11.013,
+            "height": 5.099
+          },
+          "words": [
+            {
+              "text": "One,",
+              "cleanText": "One",
+              "box": {
+                "left": 36.988,
+                "top": 77.884,
+                "width": 4.441,
+                "height": 2.536
+              },
+              "phonetic": "/wʌn/",
+              "trans": "一",
+              "audioId": "w_one",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "one"
+                ],
+                "formula": "一根手指 one，一个太阳挂天边！",
+                "breakdown": "one 的发音是 /wʌn/，用一根手指把声音和数量连起来。",
+                "actionChallenge": "伸出一根手指，说 one!",
+                "audio": "audio/mnemonics/u3_one.mp3"
+              }
+            },
+            {
+              "text": "two,",
+              "cleanText": "two",
+              "box": {
+                "left": 42.711,
+                "top": 77.884,
+                "width": 4.04,
+                "height": 2.536
+              },
+              "phonetic": "/tuː/",
+              "trans": "二",
+              "audioId": "w_two",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "two"
+                ],
+                "formula": "两只眼睛 two，两只耳朵听一听！",
+                "breakdown": "two 中的 w 不发音，结尾发 /uː/。",
+                "actionChallenge": "伸出两根手指，说 two!",
+                "audio": "audio/mnemonics/u3_two.mp3"
+              }
+            },
+            {
+              "text": "three,",
+              "cleanText": "three",
+              "box": {
+                "left": 36.976,
+                "top": 80.447,
+                "width": 5.607,
+                "height": 2.536
+              },
+              "phonetic": "/θriː/",
+              "trans": "三",
+              "audioId": "w_three",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "three"
+                ],
+                "formula": "三片花瓣 three，小花开得真美丽！",
+                "breakdown": "three 中的 th 发 /θ/，舌尖轻轻放在上下齿之间。",
+                "actionChallenge": "伸出三根手指，说 three!",
+                "audio": "audio/mnemonics/u3_three.mp3"
+              }
+            },
+            {
+              "text": "go!",
+              "cleanText": "go",
+              "box": {
+                "left": 43.865,
+                "top": 80.447,
+                "width": 2.668,
+                "height": 2.536
+              },
+              "phonetic": "/ɡəʊ/",
+              "trans": "出发；走",
+              "audioId": "w_go",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "go"
+                ],
+                "formula": "准备好了 go，迈开脚步向前走。",
+                "breakdown": "go 表示去、走。Let's go 是我们走吧，和表示来的 come 成对记忆。",
+                "actionChallenge": "原地踏步，说 Let's go!",
+                "audio": "audio/mnemonics/full_go_4cd0e21a.mp3"
+              }
+            }
+          ],
+          "id": "p52_s7",
+          "audioId": "s_u6_6c34914a4d55"
+        },
+        {
+          "text": "Come on, Mum!",
+          "trans": "加油，妈妈！",
+          "box": {
+            "left": 63.327,
+            "top": 83.622,
+            "width": 17.13,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Come",
+              "cleanText": "Come",
+              "box": {
+                "left": 63.327,
+                "top": 83.622,
+                "width": 6.207,
+                "height": 2.536
+              },
+              "phonetic": "/kʌm/",
+              "trans": "来",
+              "audioId": "w_come",
+              "mnemonic": {
+                "type": "action",
+                "syllables": [
+                  "come"
+                ],
+                "formula": "招招小手快快来，Come on 一起来！",
+                "breakdown": "c 像弯曲的手指在招手，招呼你快快走过来！",
+                "actionChallenge": "伸出右手招招手，说 Come on！",
+                "audio": "audio/mnemonics/come.mp3"
+              }
+            },
+            {
+              "text": "on,",
+              "cleanText": "on",
+              "box": {
+                "left": 70.238,
+                "top": 83.622,
+                "width": 2.687,
+                "height": 2.536
+              },
+              "phonetic": "/ɒn/",
+              "trans": "向；进行",
+              "audioId": "w_on",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "on"
+                ],
+                "formula": "打开开关灯亮起，机器开启运转 on！",
+                "breakdown": "o 像灯泡，n 像底座，开灯就是 turn on！",
+                "actionChallenge": "右手向下按一下虚拟按钮，喊出 on！",
+                "audio": "audio/mnemonics/on.mp3"
+              }
+            },
+            {
+              "text": "Mum!",
+              "cleanText": "Mum",
+              "box": {
+                "left": 74.14,
+                "top": 83.622,
+                "width": 5.761,
+                "height": 2.536
+              },
+              "phonetic": "/mʌm/",
+              "trans": "妈妈",
+              "audioId": "w_u2_mum",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "mum"
+                ],
+                "formula": "妈妈 mum，前后两个 m 抱着你。",
+                "breakdown": "mum 是英式英语对妈妈的亲切称呼，u 发 /ʌ/。美式英语常用 mom，课本采用 mum。",
+                "actionChallenge": "做拥抱动作，说 Mum。",
+                "audio": "audio/mnemonics/full_mum_f2d758f9.mp3"
+              }
+            }
+          ],
+          "id": "p52_s8",
+          "audioId": "s_u6_53b1411570b7"
+        },
+        {
+          "text": "Oh, no!",
+          "trans": "哦，不！",
+          "box": {
+            "left": 73.565,
+            "top": 89.198,
+            "width": 7.625,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Oh,",
+              "cleanText": "Oh",
+              "box": {
+                "left": 73.565,
+                "top": 89.198,
+                "width": 3.201,
+                "height": 2.536
+              },
+              "phonetic": "/əʊ/",
+              "trans": "哦",
+              "audioId": "w_u2_oh",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "oh"
+                ],
+                "formula": "突然发现说 oh，哦的一声有惊喜。",
+                "breakdown": "oh 是表示惊讶、领会等情绪的感叹词。Oh, what a rainbow! 表示哦，多美的彩虹呀。",
+                "actionChallenge": "做惊喜表情，说 Oh!",
+                "audio": "audio/mnemonics/full_oh_cf04119a.mp3"
+              }
+            },
+            {
+              "text": "no!",
+              "cleanText": "no",
+              "box": {
+                "left": 77.979,
+                "top": 89.198,
+                "width": 2.67,
+                "height": 2.536
+              },
+              "phonetic": "/nəʊ/",
+              "trans": "不；不是",
+              "audioId": "w_u2_no",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "no"
+                ],
+                "formula": "轻轻摇头 no，不是、不行用它说。",
+                "breakdown": "no 表示不、不是。它和 yes 是回答时的搭档，o 发 /əʊ/，读音与 know 相同。",
+                "actionChallenge": "轻轻摇头，说 No。",
+                "audio": "audio/mnemonics/full_no_9390298f.mp3"
+              }
+            }
+          ],
+          "id": "p52_s9",
+          "audioId": "s_u6_65bc5db552ba"
+        },
+        {
+          "text": "1 0",
+          "trans": "比分：一比零",
+          "box": {
+            "left": 44.181,
+            "top": 85.997,
+            "width": 8.735,
+            "height": 3.088
+          },
+          "words": [
+            {
+              "text": "1",
+              "cleanText": "1",
+              "box": {
+                "left": 44.181,
+                "top": 85.997,
+                "width": 2.856,
+                "height": 3.088
+              },
+              "phonetic": "/wʌn/",
+              "trans": "一",
+              "audioId": "w_one",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "one"
+                ],
+                "formula": "一根手指 one，一个太阳挂天边！",
+                "breakdown": "one 的发音是 /wʌn/，用一根手指把声音和数量连起来。",
+                "actionChallenge": "伸出一根手指，说 one!",
+                "audio": "audio/mnemonics/u3_one.mp3"
+              }
+            },
+            {
+              "text": "0",
+              "cleanText": "0",
+              "box": {
+                "left": 49.893,
+                "top": 85.997,
+                "width": 3.024,
+                "height": 3.088
+              },
+              "phonetic": "/ˈzɪərəʊ/",
+              "trans": "零",
+              "audioId": "w_zero",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "0"
+                ],
+                "formula": "zero 零，数字 0 像圆圈。",
+                "breakdown": "0 表示零，英语读 zero。比分一比零是 one, zero，不能把数字 0 当成字母 O。",
+                "actionChallenge": "画出数字 0，说 zero。",
+                "audio": "audio/mnemonics/full_0_5feceb66.mp3"
+              }
+            }
+          ],
+          "id": "p52_s10",
+          "audioId": "s_u6_8fad34bbb0c1"
+        }
+      ]
+    },
+    {
+      "pageNumber": 49,
+      "pageIndex": 53,
+      "title": "Unit 6 - Story time: Family sports day (Part 2)",
+      "image": "pages/page_53.png",
+      "sentences": [
+        {
+          "text": "Good job, Grandma!",
+          "trans": "干得好，奶奶！",
+          "box": {
+            "left": 26.133,
+            "top": 11.797,
+            "width": 22.898,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Good",
+              "cleanText": "Good",
+              "box": {
+                "left": 26.133,
+                "top": 11.797,
+                "width": 6.261,
+                "height": 2.536
+              },
+              "phonetic": "/ɡʊd/",
+              "trans": "好",
+              "audioId": "w_good",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "good"
+                ],
+                "formula": "大拇指呀高高翘，good 棒极了真骄傲！",
+                "breakdown": "中间两个 oo 像一双微笑亮晶晶的眼睛！",
+                "actionChallenge": "竖起双手大拇指用力向上顶，大声喊 good！",
+                "audio": "audio/mnemonics/good.mp3"
+              }
+            },
+            {
+              "text": "job,",
+              "cleanText": "job",
+              "box": {
+                "left": 33.121,
+                "top": 11.797,
+                "width": 3.249,
+                "height": 2.536
+              },
+              "phonetic": "/dʒɒb/",
+              "trans": "工作；Good job 指干得好",
+              "audioId": "w_u6_job",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "job"
+                ],
+                "formula": "Good job 干得好，做完事情夸一夸。",
+                "breakdown": "job 表示工作、任务；Good job 是表扬别人干得好的常用语，不能只译成好工作。",
+                "actionChallenge": "伙伴完成练习后，说 Good job!",
+                "audio": "audio/mnemonics/full_job_5e8c9902.mp3"
+              }
+            },
+            {
+              "text": "Grandma!",
+              "cleanText": "Grandma",
+              "box": {
+                "left": 37.562,
+                "top": 11.797,
+                "width": 10.894,
+                "height": 2.536
+              },
+              "phonetic": "/ˈɡrænmɑː/",
+              "trans": "奶奶；外婆",
+              "audioId": "w_u6_grandma",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "grand",
+                  "ma"
+                ],
+                "formula": "grand 加 ma，grandma 奶奶或外婆。",
+                "breakdown": "grandma 是对祖母或外祖母的亲切称呼，较正式的词是 grandmother，英语不区分父系和母系。",
+                "actionChallenge": "看着课本中的长辈，说 Grandma。",
+                "audio": "audio/mnemonics/full_grandma_ba8d3e6a.mp3"
+              }
+            }
+          ],
+          "id": "p53_s0",
+          "audioId": "s_u6_dcc0e17b068a"
+        },
+        {
+          "text": "Great, Grandpa!",
+          "trans": "真棒，爷爷！",
+          "box": {
+            "left": 57.984,
+            "top": 11.893,
+            "width": 18.632,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Great,",
+              "cleanText": "Great",
+              "box": {
+                "left": 57.984,
+                "top": 11.893,
+                "width": 6.649,
+                "height": 2.536
+              },
+              "phonetic": "/ɡreɪt/",
+              "trans": "很棒的",
+              "audioId": "w_u3_great",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "great"
+                ],
+                "formula": "竖起拇指 great，做得很棒夸一夸。",
+                "breakdown": "great 表示很棒的。这里 ea 发 /eɪ/，和 eat 中的 ea 发音不同。",
+                "actionChallenge": "竖起拇指，对伙伴说 Great!",
+                "audio": "audio/mnemonics/full_great_87765da6.mp3"
+              }
+            },
+            {
+              "text": "Grandpa!",
+              "cleanText": "Grandpa",
+              "box": {
+                "left": 65.965,
+                "top": 11.893,
+                "width": 10.076,
+                "height": 2.536
+              },
+              "phonetic": "/ˈɡrænpɑː/",
+              "trans": "爷爷；外公",
+              "audioId": "w_u6_grandpa",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "grand",
+                  "pa"
+                ],
+                "formula": "grand 加 pa，grandpa 爷爷或外公。",
+                "breakdown": "grandpa 是对祖父或外祖父的亲切称呼，较正式的词是 grandfather，英语不区分父系和母系。",
+                "actionChallenge": "看着课本中的长辈，说 Grandpa。",
+                "audio": "audio/mnemonics/full_grandpa_1eb4d6a0.mp3"
+              }
+            }
+          ],
+          "id": "p53_s1",
+          "audioId": "s_u6_c6f07eb509ff"
+        },
+        {
+          "text": "Ready? Go!",
+          "trans": "准备好了吗？开始！",
+          "box": {
+            "left": 34.03,
+            "top": 47.5,
+            "width": 12.608,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Ready?",
+              "cleanText": "Ready",
+              "box": {
+                "left": 34.03,
+                "top": 47.5,
+                "width": 6.75,
+                "height": 2.536
+              },
+              "phonetic": "/ˈredi/",
+              "trans": "准备好的",
+              "audioId": "w_ready",
+              "mnemonic": {
+                "type": "action",
+                "syllables": [
+                  "read",
+                  "y"
+                ],
+                "formula": "能量充满已就绪，I am ready 随时出击！",
+                "breakdown": "开头的 r 像起跑线上蓄势待发的小小运动员！",
+                "actionChallenge": "身体微微前倾摆出起跑姿势，大喊 Ready!",
+                "audio": "audio/mnemonics/ready.mp3"
+              }
+            },
+            {
+              "text": "Go!",
+              "cleanText": "Go",
+              "box": {
+                "left": 42.469,
+                "top": 47.5,
+                "width": 3.619,
+                "height": 2.536
+              },
+              "phonetic": "/ɡəʊ/",
+              "trans": "出发；走",
+              "audioId": "w_go",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "go"
+                ],
+                "formula": "准备好了 go，迈开脚步向前走。",
+                "breakdown": "go 表示去、走。Let's go 是我们走吧，和表示来的 come 成对记忆。",
+                "actionChallenge": "原地踏步，说 Let's go!",
+                "audio": "audio/mnemonics/full_go_4cd0e21a.mp3"
+              }
+            }
+          ],
+          "id": "p53_s2",
+          "audioId": "s_u6_64b8d2815760"
+        },
+        {
+          "text": "Are you all right?",
+          "trans": "你还好吗？",
+          "box": {
+            "left": 10.108,
+            "top": 51.823,
+            "width": 19.065,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Are",
+              "cleanText": "Are",
+              "box": {
+                "left": 10.108,
+                "top": 51.823,
+                "width": 3.839,
+                "height": 2.536
+              },
+              "phonetic": "/ɑː(r)/",
+              "trans": "是",
+              "audioId": "w_are",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "are"
+                ],
+                "formula": "Are you ready? 你准备好了吗？",
+                "breakdown": "字母 r 发音卷舌，are 专门用来和 you 组成搭档！",
+                "actionChallenge": "挺起胸膛大喊一声：Yes, I am ready!",
+                "audio": "audio/mnemonics/are.mp3"
+              }
+            },
+            {
+              "text": "you",
+              "cleanText": "you",
+              "box": {
+                "left": 14.673,
+                "top": 51.823,
+                "width": 4.059,
+                "height": 2.536
+              },
+              "phonetic": "/juː/",
+              "trans": "你",
+              "audioId": "w_you",
+              "mnemonic": {
+                "type": "action",
+                "syllables": [
+                  "you"
+                ],
+                "formula": "就是眼前这个小英雄，说的就是 you 你自己！",
+                "breakdown": "y 像指着对方的双手，ou 像大大的拥抱！",
+                "actionChallenge": "指着镜子里的自己，自信地说 you are great!",
+                "audio": "audio/mnemonics/you.mp3"
+              }
+            },
+            {
+              "text": "all",
+              "cleanText": "all",
+              "box": {
+                "left": 19.458,
+                "top": 51.823,
+                "width": 2.785,
+                "height": 2.536
+              },
+              "phonetic": "/ɔːl/",
+              "trans": "都",
+              "audioId": "w_all",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "all"
+                ],
+                "formula": "伙伴一个都不少，all 表示全都到。",
+                "breakdown": "all 表示全部、所有。把一组伙伴圈在一起，就能记住 all 的含义。",
+                "actionChallenge": "张开双臂圈出所有伙伴，说 all。",
+                "audio": "audio/mnemonics/full_all_5ef5ef03.mp3"
+              }
+            },
+            {
+              "text": "right?",
+              "cleanText": "right",
+              "box": {
+                "left": 22.957,
+                "top": 51.823,
+                "width": 5.134,
+                "height": 2.536
+              },
+              "phonetic": "/raɪt/",
+              "trans": "正确的；对的",
+              "audioId": "w_u2_right",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "right"
+                ],
+                "formula": "答对了 right，点点头来表扬你。",
+                "breakdown": "right 在本课表示正确的、对的，也可表示右边。igh 发 /aɪ/，g 和 h 不单独发音。",
+                "actionChallenge": "检查一道题，答对时说 Right!",
+                "audio": "audio/mnemonics/full_right_27042f4e.mp3"
+              }
+            }
+          ],
+          "id": "p53_s3",
+          "audioId": "s_u6_d88f1e6bf0b9"
+        },
+        {
+          "text": "Yes, I'm fine. Thank you.",
+          "trans": "是的，我很好。谢谢你。",
+          "box": {
+            "left": 12.272,
+            "top": 56.386,
+            "width": 14.342,
+            "height": 5.099
+          },
+          "words": [
+            {
+              "text": "Yes,",
+              "cleanText": "Yes",
+              "box": {
+                "left": 12.272,
+                "top": 56.386,
+                "width": 3.472,
+                "height": 2.536
+              },
+              "phonetic": "/jes/",
+              "trans": "是的",
+              "audioId": "w_u2_yes",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "yes"
+                ],
+                "formula": "点点头 yes，是的、同意这样说。",
+                "breakdown": "yes 表示是的，是肯定回答，和 no 成对记忆。y 在这里发 /j/，e 发短音 /e/。",
+                "actionChallenge": "点头说 Yes，再摇头说 No。",
+                "audio": "audio/mnemonics/full_yes_8a798890.mp3"
+              }
+            },
+            {
+              "text": "I'm",
+              "cleanText": "I'm",
+              "box": {
+                "left": 17.029,
+                "top": 56.386,
+                "width": 3.521,
+                "height": 2.536
+              },
+              "phonetic": "/aɪm/",
+              "trans": "我是",
+              "audioId": "w_im",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "I",
+                  "'m"
+                ],
+                "formula": "I 和 am 拉拉手，缩成 I'm 介绍我。",
+                "breakdown": "I'm 是 I am 的缩写，表示我是。撇号代替省略的字母 a；课本用 I'm 加名字介绍自己。",
+                "actionChallenge": "说 I'm，再接自己的名字。",
+                "audio": "audio/mnemonics/full_i_m_78f267c0.mp3"
+              }
+            },
+            {
+              "text": "fine.",
+              "cleanText": "fine",
+              "box": {
+                "left": 21.294,
+                "top": 56.386,
+                "width": 4.016,
+                "height": 2.536
+              },
+              "phonetic": "/faɪn/",
+              "trans": "好的；安康的",
+              "audioId": "w_fine",
+              "mnemonic": {
+                "type": "sound",
+                "syllables": [
+                  "fine"
+                ],
+                "formula": "阳光明媚心情好，I'm fine 状态棒极了！",
+                "breakdown": "f 像清风，ine 充满活力与朝气！",
+                "actionChallenge": "挺起胸膛比出 OK 手势，自信说 fine！",
+                "audio": "audio/mnemonics/fine.mp3"
+              }
+            },
+            {
+              "text": "Thank",
+              "cleanText": "Thank",
+              "box": {
+                "left": 12.816,
+                "top": 58.949,
+                "width": 6.979,
+                "height": 2.536
+              },
+              "phonetic": "/θæŋk/",
+              "trans": "谢谢；感谢",
+              "audioId": "w_u2_thank",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "thank"
+                ],
+                "formula": "得到帮助 thank，感谢别人暖心房。",
+                "breakdown": "thank 是感谢这个动词。Thank you 表示谢谢你；th 发 /θ/，舌尖轻放在上下齿之间。",
+                "actionChallenge": "向帮助你的人说 Thank you。",
+                "audio": "audio/mnemonics/full_thank_e67fd73a.mp3"
+              }
+            },
+            {
+              "text": "you.",
+              "cleanText": "you",
+              "box": {
+                "left": 20.539,
+                "top": 58.949,
+                "width": 4.076,
+                "height": 2.536
+              },
+              "phonetic": "/juː/",
+              "trans": "你",
+              "audioId": "w_you",
+              "mnemonic": {
+                "type": "action",
+                "syllables": [
+                  "you"
+                ],
+                "formula": "就是眼前这个小英雄，说的就是 you 你自己！",
+                "breakdown": "y 像指着对方的双手，ou 像大大的拥抱！",
+                "actionChallenge": "指着镜子里的自己，自信地说 you are great!",
+                "audio": "audio/mnemonics/you.mp3"
+              }
+            }
+          ],
+          "id": "p53_s4",
+          "audioId": "s_u6_921230f5f230"
+        },
+        {
+          "text": "Well done, Pit!",
+          "trans": "干得好，皮特！",
+          "box": {
+            "left": 18.613,
+            "top": 74.295,
+            "width": 15.287,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Well",
+              "cleanText": "Well",
+              "box": {
+                "left": 18.613,
+                "top": 74.295,
+                "width": 4.86,
+                "height": 2.536
+              },
+              "phonetic": "/wel/",
+              "trans": "好；Well done 指干得好",
+              "audioId": "w_u6_well",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "well"
+                ],
+                "formula": "well 做得好，Well done 来表扬。",
+                "breakdown": "well 常表示好、出色地；Well done 是干得好，与 Good job 意思相近，两个词一起记。",
+                "actionChallenge": "微笑着对伙伴说 Well done!",
+                "audio": "audio/mnemonics/full_well_a7722b76.mp3"
+              }
+            },
+            {
+              "text": "done,",
+              "cleanText": "done",
+              "box": {
+                "left": 24.183,
+                "top": 74.295,
+                "width": 5.203,
+                "height": 2.536
+              },
+              "phonetic": "/dʌn/",
+              "trans": "做完；Well done 指干得好",
+              "audioId": "w_u6_done",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "done"
+                ],
+                "formula": "do 做，done 做完，Well done 做得棒。",
+                "breakdown": "done 是 do 的过去分词，发 /dʌn/；Well done 是固定表扬语，意思是干得好，不按字母 o 的常见读音硬读。",
+                "actionChallenge": "完成一道练习后，说 Well done!",
+                "audio": "audio/mnemonics/full_done_a4c3ed04.mp3"
+              }
+            },
+            {
+              "text": "Pit!",
+              "cleanText": "Pit",
+              "box": {
+                "left": 30.633,
+                "top": 74.295,
+                "width": 2.626,
+                "height": 2.536
+              },
+              "phonetic": "/pɪt/",
+              "trans": "皮特（故事人物）",
+              "audioId": "w_u5_pit",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "Pit"
+                ],
+                "formula": "Pit 皮特人物名，看着故事认出他。",
+                "breakdown": "Pit 是小鸟故事中老师称呼的男孩名字，首字母大写；这里不译成普通名词坑。",
+                "actionChallenge": "找到老师叫到的男孩，说 Pit。",
+                "audio": "audio/mnemonics/full_pit_d2d165df.mp3"
+              }
+            }
+          ],
+          "id": "p53_s5",
+          "audioId": "s_u6_eedbc42f9d15"
+        },
+        {
+          "text": "What a great day!",
+          "trans": "多么美好的一天！",
+          "box": {
+            "left": 53.622,
+            "top": 72.575,
+            "width": 22.703,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "What",
+              "cleanText": "What",
+              "box": {
+                "left": 53.622,
+                "top": 72.575,
+                "width": 6.818,
+                "height": 2.471
+              },
+              "phonetic": "/wɒt/",
+              "trans": "什么；多么",
+              "audioId": "w_u2_what",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "what"
+                ],
+                "formula": "想问什么用 what，惊叹也能用上它。",
+                "breakdown": "what 可以问什么，如 What colour? 是什么颜色；What a rainbow! 则表示多美的彩虹呀，要看整句。",
+                "actionChallenge": "指向彩笔，问 What colour?",
+                "audio": "audio/mnemonics/full_what_749ab2c0.mp3"
+              }
+            },
+            {
+              "text": "a",
+              "cleanText": "a",
+              "box": {
+                "left": 61.137,
+                "top": 72.575,
+                "width": 1.674,
+                "height": 2.471
+              },
+              "phonetic": "/ə/",
+              "trans": "一个；一位",
+              "audioId": "w_a",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "a"
+                ],
+                "formula": "一只小鸟 a bird，一个伙伴 a friend。",
+                "breakdown": "a 放在单数可数名词前，表示一个、一只等。它用于辅音音素开头的词前；这里不是字母 A 的名称。",
+                "actionChallenge": "指着一只小鸟，说 a bird。",
+                "audio": "audio/mnemonics/full_a_ca978112.mp3"
+              }
+            },
+            {
+              "text": "great",
+              "cleanText": "great",
+              "box": {
+                "left": 63.507,
+                "top": 72.575,
+                "width": 6.661,
+                "height": 2.471
+              },
+              "phonetic": "/ɡreɪt/",
+              "trans": "很棒的",
+              "audioId": "w_u3_great",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "great"
+                ],
+                "formula": "竖起拇指 great，做得很棒夸一夸。",
+                "breakdown": "great 表示很棒的。这里 ea 发 /eɪ/，和 eat 中的 ea 发音不同。",
+                "actionChallenge": "竖起拇指，对伙伴说 Great!",
+                "audio": "audio/mnemonics/full_great_87765da6.mp3"
+              }
+            },
+            {
+              "text": "day!",
+              "cleanText": "day",
+              "box": {
+                "left": 70.865,
+                "top": 72.575,
+                "width": 4.627,
+                "height": 2.471
+              },
+              "phonetic": "/deɪ/",
+              "trans": "一天；日子",
+              "audioId": "w_u6_day",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "day"
+                ],
+                "formula": "day 一天太阳升，sports day 运动日。",
+                "breakdown": "day 表示一天、日子，ay 发 /eɪ/；What a great day 是多么美好的一天。",
+                "actionChallenge": "回想今天开心的一件事，说 What a great day!",
+                "audio": "audio/mnemonics/full_day_944c27e5.mp3"
+              }
+            }
+          ],
+          "id": "p53_s6",
+          "audioId": "s_u6_4ffc8ce8be6a"
+        },
+        {
+          "text": "1 1",
+          "trans": "比分：一比一",
+          "box": {
+            "left": 49.893,
+            "top": 28.626,
+            "width": 9.071,
+            "height": 2.97
+          },
+          "words": [
+            {
+              "text": "1",
+              "cleanText": "1",
+              "box": {
+                "left": 49.893,
+                "top": 28.626,
+                "width": 3.192,
+                "height": 2.97
+              },
+              "phonetic": "/wʌn/",
+              "trans": "一",
+              "audioId": "w_one",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "one"
+                ],
+                "formula": "一根手指 one，一个太阳挂天边！",
+                "breakdown": "one 的发音是 /wʌn/，用一根手指把声音和数量连起来。",
+                "actionChallenge": "伸出一根手指，说 one!",
+                "audio": "audio/mnemonics/u3_one.mp3"
+              }
+            },
+            {
+              "text": "1",
+              "cleanText": "1",
+              "box": {
+                "left": 55.94,
+                "top": 28.626,
+                "width": 3.024,
+                "height": 2.97
+              },
+              "phonetic": "/wʌn/",
+              "trans": "一",
+              "audioId": "w_one",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "one"
+                ],
+                "formula": "一根手指 one，一个太阳挂天边！",
+                "breakdown": "one 的发音是 /wʌn/，用一根手指把声音和数量连起来。",
+                "actionChallenge": "伸出一根手指，说 one!",
+                "audio": "audio/mnemonics/u3_one.mp3"
+              }
+            }
+          ],
+          "id": "p53_s7",
+          "audioId": "s_u6_020a7c91e307"
+        },
+        {
+          "text": "2 2",
+          "trans": "比分：二比二",
+          "box": {
+            "left": 29.062,
+            "top": 80.177,
+            "width": 10.583,
+            "height": 3.445
+          },
+          "words": [
+            {
+              "text": "2",
+              "cleanText": "2",
+              "box": {
+                "left": 29.062,
+                "top": 80.177,
+                "width": 4.536,
+                "height": 3.445
+              },
+              "phonetic": "/tuː/",
+              "trans": "二",
+              "audioId": "w_two",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "two"
+                ],
+                "formula": "两只眼睛 two，两只耳朵听一听！",
+                "breakdown": "two 中的 w 不发音，结尾发 /uː/。",
+                "actionChallenge": "伸出两根手指，说 two!",
+                "audio": "audio/mnemonics/u3_two.mp3"
+              }
+            },
+            {
+              "text": "2",
+              "cleanText": "2",
+              "box": {
+                "left": 35.95,
+                "top": 80.177,
+                "width": 3.696,
+                "height": 3.445
+              },
+              "phonetic": "/tuː/",
+              "trans": "二",
+              "audioId": "w_two",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "two"
+                ],
+                "formula": "两只眼睛 two，两只耳朵听一听！",
+                "breakdown": "two 中的 w 不发音，结尾发 /uː/。",
+                "actionChallenge": "伸出两根手指，说 two!",
+                "audio": "audio/mnemonics/u3_two.mp3"
+              }
+            }
+          ],
+          "id": "p53_s8",
+          "audioId": "s_u6_04412575067f"
+        }
+      ]
+    },
+    {
+      "pageNumber": 50,
+      "pageIndex": 54,
+      "title": "Unit 6 - Practice: Family members",
+      "image": "pages/page_54.png",
+      "sentences": [
+        {
+          "text": "5 Look and write.",
+          "trans": "5 看一看，写一写。",
+          "box": {
+            "left": 11.244,
+            "top": 5.657,
+            "width": 29.372,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "5",
+              "cleanText": "5",
+              "box": {
+                "left": 11.244,
+                "top": 5.801,
+                "width": 1.821,
+                "height": 2.909
+              },
+              "phonetic": "/faɪv/",
+              "trans": "五",
+              "audioId": "w_five",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "five"
+                ],
+                "formula": "五根手指 five，伸出小手打招呼！",
+                "breakdown": "five 中 i 发 /aɪ/，末尾 e 不发音。",
+                "actionChallenge": "张开五根手指，说 five!",
+                "audio": "audio/mnemonics/u3_five.mp3"
+              }
+            },
+            {
+              "text": "Look",
+              "cleanText": "Look",
+              "box": {
+                "left": 16.215,
+                "top": 5.851,
+                "width": 7.638,
+                "height": 3.091
+              },
+              "phonetic": "/lʊk/",
+              "trans": "看",
+              "audioId": "w_look",
+              "mnemonic": {
+                "type": "shape",
+                "syllables": [
+                  "look"
+                ],
+                "formula": "两只大眼 oo 眨，看到好东西就 look look look！",
+                "breakdown": "中间两个圆圆的字母 oo，就是一双明亮的大眼睛！",
+                "actionChallenge": "双手比出望远镜看远方，大声喊三遍 look！",
+                "audio": "audio/mnemonics/look.mp3"
+              }
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 24.511,
+                "top": 5.851,
+                "width": 6.208,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "and"
+                ],
+                "formula": "你 and 我，好朋友手牵手！",
+                "breakdown": "and 就像两只握在一起的手，把两个好朋友连在一起！",
+                "actionChallenge": "伸出双手握一握，大声说 and！",
+                "audio": "audio/mnemonics/and.mp3"
+              }
+            },
+            {
+              "text": "write.",
+              "cleanText": "write",
+              "box": {
+                "left": 31.377,
+                "top": 5.851,
+                "width": 8.241,
+                "height": 3.091
+              },
+              "phonetic": "/raɪt/",
+              "trans": "写字",
+              "audioId": "w_write",
+              "mnemonic": {
+                "type": "action",
+                "syllables": [
+                  "write"
+                ],
+                "formula": "握紧铅笔沙沙响，write 认真写名字！",
+                "breakdown": "开头的 w 不发音，rite 像笔尖在纸上流利滑过！",
+                "actionChallenge": "用食指在手心里一笔一划写字，大声说 write！",
+                "audio": "audio/mnemonics/write.mp3"
+              }
+            }
+          ],
+          "id": "p54_s0",
+          "audioId": "s_u6_37e1192a9ed8"
+        },
+        {
+          "text": "1. This is my... .",
+          "trans": "1. 这是我的……。",
+          "box": {
+            "left": 30.527,
+            "top": 13.265,
+            "width": 38.991,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "1.",
+              "cleanText": "1",
+              "box": {
+                "left": 30.527,
+                "top": 13.265,
+                "width": 1.199,
+                "height": 2.471
+              },
+              "phonetic": "/wʌn/",
+              "trans": "一",
+              "audioId": "w_one",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "one"
+                ],
+                "formula": "一根手指 one，一个太阳挂天边！",
+                "breakdown": "one 的发音是 /wʌn/，用一根手指把声音和数量连起来。",
+                "actionChallenge": "伸出一根手指，说 one!",
+                "audio": "audio/mnemonics/u3_one.mp3"
+              }
+            },
+            {
+              "text": "This",
+              "cleanText": "This",
+              "box": {
+                "left": 33.089,
+                "top": 13.265,
+                "width": 4.902,
+                "height": 2.471
+              },
+              "phonetic": "/ðɪs/",
+              "trans": "这",
+              "audioId": "w_this",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "this"
+                ],
+                "formula": "近处这个 this，手指身边的小东西。",
+                "breakdown": "this 表示这、这个，通常指较近的单个事物。this book 是这本书；th 发有声 /ð/，与 thank 的 /θ/ 不同。",
+                "actionChallenge": "指着手边的书，说 this book。",
+                "audio": "audio/mnemonics/full_this_1eb79602.mp3"
+              }
+            },
+            {
+              "text": "is",
+              "cleanText": "is",
+              "box": {
+                "left": 38.688,
+                "top": 13.265,
+                "width": 1.914,
+                "height": 2.471
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "is"
+                ],
+                "formula": "短小精悍最神奇，它就是一个小词 is！",
+                "breakdown": "字母 i 发短元音 /ɪ/，加 s 发 /z/，又快又干脆！",
+                "actionChallenge": "点点头表示赞同，说 is！",
+                "audio": "audio/mnemonics/is.mp3"
+              }
+            },
+            {
+              "text": "my... .",
+              "cleanText": "my",
+              "box": {
+                "left": 41.299,
+                "top": 13.265,
+                "width": 3.754,
+                "height": 2.471
+              },
+              "phonetic": "/maɪ/",
+              "trans": "我的",
+              "audioId": "w_my",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "my"
+                ],
+                "formula": "指着自己说 my，我的名字 my name。",
+                "breakdown": "my 表示我的，后面通常接名词。My name 是我的名字，my book 是我的书，y 发 /aɪ/。",
+                "actionChallenge": "指着课本说 my book。",
+                "audio": "audio/mnemonics/full_my_03846851.mp3"
+              }
+            }
+          ],
+          "id": "p54_s1",
+          "audioId": "s_u6_ce725bbb84a8"
+        },
+        {
+          "text": "2. ... is my grandpa.",
+          "trans": "2. ……是我的爷爷。",
+          "box": {
+            "left": 11.614,
+            "top": 18.751,
+            "width": 39.515,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "2. ...",
+              "cleanText": "2",
+              "box": {
+                "left": 11.614,
+                "top": 18.751,
+                "width": 1.554,
+                "height": 2.471
+              },
+              "phonetic": "/tuː/",
+              "trans": "二",
+              "audioId": "w_two",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "two"
+                ],
+                "formula": "两只眼睛 two，两只耳朵听一听！",
+                "breakdown": "two 中的 w 不发音，结尾发 /uː/。",
+                "actionChallenge": "伸出两根手指，说 two!",
+                "audio": "audio/mnemonics/u3_two.mp3"
+              }
+            },
+            {
+              "text": "is",
+              "cleanText": "is",
+              "box": {
+                "left": 32.406,
+                "top": 18.751,
+                "width": 1.914,
+                "height": 2.471
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "is"
+                ],
+                "formula": "短小精悍最神奇，它就是一个小词 is！",
+                "breakdown": "字母 i 发短元音 /ɪ/，加 s 发 /z/，又快又干脆！",
+                "actionChallenge": "点点头表示赞同，说 is！",
+                "audio": "audio/mnemonics/is.mp3"
+              }
+            },
+            {
+              "text": "my",
+              "cleanText": "my",
+              "box": {
+                "left": 35.017,
+                "top": 18.751,
+                "width": 3.754,
+                "height": 2.471
+              },
+              "phonetic": "/maɪ/",
+              "trans": "我的",
+              "audioId": "w_my",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "my"
+                ],
+                "formula": "指着自己说 my，我的名字 my name。",
+                "breakdown": "my 表示我的，后面通常接名词。My name 是我的名字，my book 是我的书，y 发 /aɪ/。",
+                "actionChallenge": "指着课本说 my book。",
+                "audio": "audio/mnemonics/full_my_03846851.mp3"
+              }
+            },
+            {
+              "text": "grandpa.",
+              "cleanText": "grandpa",
+              "box": {
+                "left": 39.467,
+                "top": 18.751,
+                "width": 10.887,
+                "height": 2.471
+              },
+              "phonetic": "/ˈɡrænpɑː/",
+              "trans": "爷爷；外公",
+              "audioId": "w_u6_grandpa",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "grand",
+                  "pa"
+                ],
+                "formula": "grand 加 pa，grandpa 爷爷或外公。",
+                "breakdown": "grandpa 是对祖父或外祖父的亲切称呼，较正式的词是 grandfather，英语不区分父系和母系。",
+                "actionChallenge": "看着课本中的长辈，说 Grandpa。",
+                "audio": "audio/mnemonics/full_grandpa_1eb4d6a0.mp3"
+              }
+            }
+          ],
+          "id": "p54_s2",
+          "audioId": "s_u6_eaa853a4d402"
+        },
+        {
+          "text": "3. He is my... .",
+          "trans": "3. 他是我的……。",
+          "box": {
+            "left": 55.322,
+            "top": 18.774,
+            "width": 32.501,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "3.",
+              "cleanText": "3",
+              "box": {
+                "left": 55.322,
+                "top": 18.774,
+                "width": 1.554,
+                "height": 2.471
+              },
+              "phonetic": "/θriː/",
+              "trans": "三",
+              "audioId": "w_three",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "three"
+                ],
+                "formula": "三片花瓣 three，小花开得真美丽！",
+                "breakdown": "three 中的 th 发 /θ/，舌尖轻轻放在上下齿之间。",
+                "actionChallenge": "伸出三根手指，说 three!",
+                "audio": "audio/mnemonics/u3_three.mp3"
+              }
+            },
+            {
+              "text": "He",
+              "cleanText": "He",
+              "box": {
+                "left": 58.347,
+                "top": 18.774,
+                "width": 3.524,
+                "height": 2.471
+              },
+              "phonetic": "/hiː/",
+              "trans": "他",
+              "audioId": "w_u3_he",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "he"
+                ],
+                "formula": "男孩 he 表示他，he is 后面介绍他。",
+                "breakdown": "he 表示他，在句子里作主语。He is Toby 表示他是托比，和作宾语的 him 不同。",
+                "actionChallenge": "指向一位男性角色，说 He is Toby。",
+                "audio": "audio/mnemonics/full_he_372f7e2f.mp3"
+              }
+            },
+            {
+              "text": "is",
+              "cleanText": "is",
+              "box": {
+                "left": 62.567,
+                "top": 18.774,
+                "width": 1.914,
+                "height": 2.471
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "is"
+                ],
+                "formula": "短小精悍最神奇，它就是一个小词 is！",
+                "breakdown": "字母 i 发短元音 /ɪ/，加 s 发 /z/，又快又干脆！",
+                "actionChallenge": "点点头表示赞同，说 is！",
+                "audio": "audio/mnemonics/is.mp3"
+              }
+            },
+            {
+              "text": "my... .",
+              "cleanText": "my",
+              "box": {
+                "left": 65.178,
+                "top": 18.774,
+                "width": 3.754,
+                "height": 2.471
+              },
+              "phonetic": "/maɪ/",
+              "trans": "我的",
+              "audioId": "w_my",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "my"
+                ],
+                "formula": "指着自己说 my，我的名字 my name。",
+                "breakdown": "my 表示我的，后面通常接名词。My name 是我的名字，my book 是我的书，y 发 /aɪ/。",
+                "actionChallenge": "指着课本说 my book。",
+                "audio": "audio/mnemonics/full_my_03846851.mp3"
+              }
+            }
+          ],
+          "id": "p54_s3",
+          "audioId": "s_u6_c93ba195b1cd"
+        },
+        {
+          "text": "4. This is my... , Pit.",
+          "trans": "4. 这是我的……，皮特。",
+          "box": {
+            "left": 11.614,
+            "top": 42.074,
+            "width": 44.156,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "4.",
+              "cleanText": "4",
+              "box": {
+                "left": 11.614,
+                "top": 42.074,
+                "width": 1.554,
+                "height": 2.471
+              },
+              "phonetic": "/fɔː(r)/",
+              "trans": "四",
+              "audioId": "w_four",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "four"
+                ],
+                "formula": "桌子四条腿 four，稳稳站在地面上！",
+                "breakdown": "four 的发音是 /fɔː/，开始时上齿轻碰下唇。",
+                "actionChallenge": "数一数桌腿，说 four!",
+                "audio": "audio/mnemonics/u3_four.mp3"
+              }
+            },
+            {
+              "text": "This",
+              "cleanText": "This",
+              "box": {
+                "left": 14.612,
+                "top": 42.074,
+                "width": 4.902,
+                "height": 2.471
+              },
+              "phonetic": "/ðɪs/",
+              "trans": "这",
+              "audioId": "w_this",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "this"
+                ],
+                "formula": "近处这个 this，手指身边的小东西。",
+                "breakdown": "this 表示这、这个，通常指较近的单个事物。this book 是这本书；th 发有声 /ð/，与 thank 的 /θ/ 不同。",
+                "actionChallenge": "指着手边的书，说 this book。",
+                "audio": "audio/mnemonics/full_this_1eb79602.mp3"
+              }
+            },
+            {
+              "text": "is",
+              "cleanText": "is",
+              "box": {
+                "left": 20.21,
+                "top": 42.074,
+                "width": 1.914,
+                "height": 2.471
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "is"
+                ],
+                "formula": "短小精悍最神奇，它就是一个小词 is！",
+                "breakdown": "字母 i 发短元音 /ɪ/，加 s 发 /z/，又快又干脆！",
+                "actionChallenge": "点点头表示赞同，说 is！",
+                "audio": "audio/mnemonics/is.mp3"
+              }
+            },
+            {
+              "text": "my... ,",
+              "cleanText": "my",
+              "box": {
+                "left": 22.821,
+                "top": 42.074,
+                "width": 3.754,
+                "height": 2.471
+              },
+              "phonetic": "/maɪ/",
+              "trans": "我的",
+              "audioId": "w_my",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "my"
+                ],
+                "formula": "指着自己说 my，我的名字 my name。",
+                "breakdown": "my 表示我的，后面通常接名词。My name 是我的名字，my book 是我的书，y 发 /aɪ/。",
+                "actionChallenge": "指着课本说 my book。",
+                "audio": "audio/mnemonics/full_my_03846851.mp3"
+              }
+            },
+            {
+              "text": "Pit.",
+              "cleanText": "Pit",
+              "box": {
+                "left": 51.736,
+                "top": 42.074,
+                "width": 3.169,
+                "height": 2.471
+              },
+              "phonetic": "/pɪt/",
+              "trans": "皮特（故事人物）",
+              "audioId": "w_u5_pit",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "Pit"
+                ],
+                "formula": "Pit 皮特人物名，看着故事认出他。",
+                "breakdown": "Pit 是小鸟故事中老师称呼的男孩名字，首字母大写；这里不译成普通名词坑。",
+                "actionChallenge": "找到老师叫到的男孩，说 Pit。",
+                "audio": "audio/mnemonics/full_pit_d2d165df.mp3"
+              }
+            }
+          ],
+          "id": "p54_s4",
+          "audioId": "s_u6_a653b771271f"
+        },
+        {
+          "text": "5. She is my... .",
+          "trans": "5. 她是我的……。",
+          "box": {
+            "left": 47.726,
+            "top": 46.672,
+            "width": 33.654,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "5.",
+              "cleanText": "5",
+              "box": {
+                "left": 47.726,
+                "top": 46.672,
+                "width": 1.554,
+                "height": 2.471
+              },
+              "phonetic": "/faɪv/",
+              "trans": "五",
+              "audioId": "w_five",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "five"
+                ],
+                "formula": "五根手指 five，伸出小手打招呼！",
+                "breakdown": "five 中 i 发 /aɪ/，末尾 e 不发音。",
+                "actionChallenge": "张开五根手指，说 five!",
+                "audio": "audio/mnemonics/u3_five.mp3"
+              }
+            },
+            {
+              "text": "She",
+              "cleanText": "She",
+              "box": {
+                "left": 50.751,
+                "top": 46.672,
+                "width": 4.677,
+                "height": 2.471
+              },
+              "phonetic": "/ʃiː/",
+              "trans": "她",
+              "audioId": "w_u6_she",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "she"
+                ],
+                "formula": "she 她站在前，She is 介绍她。",
+                "breakdown": "she 表示她，在句子里作主语；sh 发 /ʃ/，与作宾语或表示她的的 her 区分。",
+                "actionChallenge": "指向课本中的女性人物，说 She is my mother。",
+                "audio": "audio/mnemonics/full_she_2cda85e5.mp3"
+              }
+            },
+            {
+              "text": "is",
+              "cleanText": "is",
+              "box": {
+                "left": 56.125,
+                "top": 46.672,
+                "width": 1.914,
+                "height": 2.471
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "is"
+                ],
+                "formula": "短小精悍最神奇，它就是一个小词 is！",
+                "breakdown": "字母 i 发短元音 /ɪ/，加 s 发 /z/，又快又干脆！",
+                "actionChallenge": "点点头表示赞同，说 is！",
+                "audio": "audio/mnemonics/is.mp3"
+              }
+            },
+            {
+              "text": "my... .",
+              "cleanText": "my",
+              "box": {
+                "left": 58.736,
+                "top": 46.672,
+                "width": 3.754,
+                "height": 2.471
+              },
+              "phonetic": "/maɪ/",
+              "trans": "我的",
+              "audioId": "w_my",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "my"
+                ],
+                "formula": "指着自己说 my，我的名字 my name。",
+                "breakdown": "my 表示我的，后面通常接名词。My name 是我的名字，my book 是我的书，y 发 /aɪ/。",
+                "actionChallenge": "指着课本说 my book。",
+                "audio": "audio/mnemonics/full_my_03846851.mp3"
+              }
+            }
+          ],
+          "id": "p54_s5",
+          "audioId": "s_u6_99e146cb5a93"
+        },
+        {
+          "text": "This is me.",
+          "trans": "这是我。",
+          "box": {
+            "left": 17.914,
+            "top": 27.922,
+            "width": 12.937,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "This",
+              "cleanText": "This",
+              "box": {
+                "left": 17.914,
+                "top": 27.922,
+                "width": 4.902,
+                "height": 2.471
+              },
+              "phonetic": "/ðɪs/",
+              "trans": "这",
+              "audioId": "w_this",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "this"
+                ],
+                "formula": "近处这个 this，手指身边的小东西。",
+                "breakdown": "this 表示这、这个，通常指较近的单个事物。this book 是这本书；th 发有声 /ð/，与 thank 的 /θ/ 不同。",
+                "actionChallenge": "指着手边的书，说 this book。",
+                "audio": "audio/mnemonics/full_this_1eb79602.mp3"
+              }
+            },
+            {
+              "text": "is",
+              "cleanText": "is",
+              "box": {
+                "left": 23.513,
+                "top": 27.922,
+                "width": 1.914,
+                "height": 2.471
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "is"
+                ],
+                "formula": "短小精悍最神奇，它就是一个小词 is！",
+                "breakdown": "字母 i 发短元音 /ɪ/，加 s 发 /z/，又快又干脆！",
+                "actionChallenge": "点点头表示赞同，说 is！",
+                "audio": "audio/mnemonics/is.mp3"
+              }
+            },
+            {
+              "text": "me.",
+              "cleanText": "me",
+              "box": {
+                "left": 26.124,
+                "top": 27.922,
+                "width": 3.954,
+                "height": 2.471
+              },
+              "phonetic": "/miː/",
+              "trans": "我（宾格）",
+              "audioId": "w_u2_me",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "me"
+                ],
+                "formula": "你帮助我 help me，me 站在动作后。",
+                "breakdown": "me 表示我，是 I 的宾格。Let me think 和 Thank you for helping me 都把 me 放在动词或介词后。",
+                "actionChallenge": "指着自己，说 Help me, please。",
+                "audio": "audio/mnemonics/full_me_2744ccd1.mp3"
+              }
+            }
+          ],
+          "id": "p54_s6",
+          "audioId": "s_u6_acdd58525e56"
+        },
+        {
+          "text": "6 Match and say.",
+          "trans": "6 连一连，说一说。",
+          "box": {
+            "left": 11.244,
+            "top": 55.168,
+            "width": 28.853,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "6",
+              "cleanText": "6",
+              "box": {
+                "left": 11.244,
+                "top": 55.312,
+                "width": 1.821,
+                "height": 2.909
+              },
+              "phonetic": "/sɪks/",
+              "trans": "六",
+              "audioId": "w_six",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "six"
+                ],
+                "formula": "六个点点 six，数数骰子这一面！",
+                "breakdown": "six 中 i 发 /ɪ/，x 发 /ks/。",
+                "actionChallenge": "画六个点，数到 six!",
+                "audio": "audio/mnemonics/u3_six.mp3"
+              }
+            },
+            {
+              "text": "Match",
+              "cleanText": "Match",
+              "box": {
+                "left": 16.215,
+                "top": 55.362,
+                "width": 10.224,
+                "height": 3.091
+              },
+              "phonetic": "/mætʃ/",
+              "trans": "连线匹配",
+              "audioId": "w_match",
+              "mnemonic": {
+                "type": "shape",
+                "syllables": [
+                  "match"
+                ],
+                "formula": "左找右找连成线，match 搭配真灵巧！",
+                "breakdown": "m 像两座对称的小山峰，t-c-h 像一条绳索把它们搭在一起！",
+                "actionChallenge": "左右手食指在胸前碰一碰，说 match！",
+                "audio": "audio/mnemonics/match.mp3"
+              }
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 27.065,
+                "top": 55.362,
+                "width": 6.176,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "and"
+                ],
+                "formula": "你 and 我，好朋友手牵手！",
+                "breakdown": "and 就像两只握在一起的手，把两个好朋友连在一起！",
+                "actionChallenge": "伸出双手握一握，大声说 and！",
+                "audio": "audio/mnemonics/and.mp3"
+              }
+            },
+            {
+              "text": "say.",
+              "cleanText": "say",
+              "box": {
+                "left": 33.866,
+                "top": 55.362,
+                "width": 5.378,
+                "height": 3.091
+              },
+              "phonetic": "/seɪ/",
+              "trans": "说出",
+              "audioId": "w_say",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "say"
+                ],
+                "formula": "把话 say 说出来，ay 发音记起来。",
+                "breakdown": "say 表示说，强调说出的内容。Say hello 是说你好；ay 发 /eɪ/，与 day 的韵尾相同。",
+                "actionChallenge": "说 Hello，再说 Say hello。",
+                "audio": "audio/mnemonics/full_say_a0b967fc.mp3"
+              }
+            }
+          ],
+          "id": "p54_s7",
+          "audioId": "s_u6_823dc7e7dd90"
+        },
+        {
+          "text": "mum",
+          "trans": "妈妈",
+          "box": {
+            "left": 14.486,
+            "top": 62.329,
+            "width": 6.73,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "mum",
+              "cleanText": "mum",
+              "box": {
+                "left": 14.486,
+                "top": 62.329,
+                "width": 6.73,
+                "height": 2.546
+              },
+              "phonetic": "/mʌm/",
+              "trans": "妈妈",
+              "audioId": "w_u2_mum",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "mum"
+                ],
+                "formula": "妈妈 mum，前后两个 m 抱着你。",
+                "breakdown": "mum 是英式英语对妈妈的亲切称呼，u 发 /ʌ/。美式英语常用 mom，课本采用 mum。",
+                "actionChallenge": "做拥抱动作，说 Mum。",
+                "audio": "audio/mnemonics/full_mum_f2d758f9.mp3"
+              }
+            }
+          ],
+          "id": "p54_s8",
+          "audioId": "s_u6_f2d758f9e379"
+        },
+        {
+          "text": "dad",
+          "trans": "爸爸",
+          "box": {
+            "left": 14.096,
+            "top": 68.027,
+            "width": 5.16,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "dad",
+              "cleanText": "dad",
+              "box": {
+                "left": 14.096,
+                "top": 68.027,
+                "width": 5.16,
+                "height": 2.546
+              },
+              "phonetic": "/dæd/",
+              "trans": "爸爸",
+              "audioId": "w_u3_dad",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "dad"
+                ],
+                "formula": "爸爸 dad，开头结尾两个 d。",
+                "breakdown": "dad 是亲切地称呼爸爸的词。a 发短音 /æ/；读完最后的 d，不要再加一个额外的元音。",
+                "actionChallenge": "看看家人的照片，说 Dad。",
+                "audio": "audio/mnemonics/full_dad_6fe8ecbc.mp3"
+              }
+            }
+          ],
+          "id": "p54_s9",
+          "audioId": "s_u6_6fe8ecbc1dea"
+        },
+        {
+          "text": "grandpa",
+          "trans": "爷爷；外公",
+          "box": {
+            "left": 14.77,
+            "top": 73.276,
+            "width": 11.311,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "grandpa",
+              "cleanText": "grandpa",
+              "box": {
+                "left": 14.77,
+                "top": 73.276,
+                "width": 11.311,
+                "height": 2.546
+              },
+              "phonetic": "/ˈɡrænpɑː/",
+              "trans": "爷爷；外公",
+              "audioId": "w_u6_grandpa",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "grand",
+                  "pa"
+                ],
+                "formula": "grand 加 pa，grandpa 爷爷或外公。",
+                "breakdown": "grandpa 是对祖父或外祖父的亲切称呼，较正式的词是 grandfather，英语不区分父系和母系。",
+                "actionChallenge": "看着课本中的长辈，说 Grandpa。",
+                "audio": "audio/mnemonics/full_grandpa_1eb4d6a0.mp3"
+              }
+            }
+          ],
+          "id": "p54_s10",
+          "audioId": "s_u6_1eb4d6a000ef"
+        },
+        {
+          "text": "grandma",
+          "trans": "奶奶；外婆",
+          "box": {
+            "left": 14.358,
+            "top": 78.659,
+            "width": 12.128,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "grandma",
+              "cleanText": "grandma",
+              "box": {
+                "left": 14.358,
+                "top": 78.659,
+                "width": 12.128,
+                "height": 2.546
+              },
+              "phonetic": "/ˈɡrænmɑː/",
+              "trans": "奶奶；外婆",
+              "audioId": "w_u6_grandma",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "grand",
+                  "ma"
+                ],
+                "formula": "grand 加 ma，grandma 奶奶或外婆。",
+                "breakdown": "grandma 是对祖母或外祖母的亲切称呼，较正式的词是 grandmother，英语不区分父系和母系。",
+                "actionChallenge": "看着课本中的长辈，说 Grandma。",
+                "audio": "audio/mnemonics/full_grandma_ba8d3e6a.mp3"
+              }
+            }
+          ],
+          "id": "p54_s11",
+          "audioId": "s_u6_ba8d3e6a2d8b"
+        },
+        {
+          "text": "grandfather",
+          "trans": "祖父；外祖父",
+          "box": {
+            "left": 65.621,
+            "top": 62.493,
+            "width": 15.986,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "grandfather",
+              "cleanText": "grandfather",
+              "box": {
+                "left": 65.621,
+                "top": 62.493,
+                "width": 15.986,
+                "height": 2.546
+              },
+              "phonetic": "/ˈɡrænfɑːðə(r)/",
+              "trans": "祖父；外祖父",
+              "audioId": "w_u6_grandfather",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "grand",
+                  "fa",
+                  "ther"
+                ],
+                "formula": "grand 加 father，祖父外祖父都能叫。",
+                "breakdown": "grandfather 表示祖父或外祖父，grandpa 是更亲切的叫法。由 grand 和 father 组成，重音在前。",
+                "actionChallenge": "把 grandpa 和 grandfather 两张词卡配成一对。",
+                "audio": "audio/mnemonics/full_grandfather_7ab70499.mp3"
+              }
+            }
+          ],
+          "id": "p54_s12",
+          "audioId": "s_u6_7ab704997359"
+        },
+        {
+          "text": "mother",
+          "trans": "母亲",
+          "box": {
+            "left": 72.04,
+            "top": 67.986,
+            "width": 9.541,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "mother",
+              "cleanText": "mother",
+              "box": {
+                "left": 72.04,
+                "top": 67.986,
+                "width": 9.541,
+                "height": 2.546
+              },
+              "phonetic": "/ˈmʌðə(r)/",
+              "trans": "母亲",
+              "audioId": "w_u6_mother",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "moth",
+                  "er"
+                ],
+                "formula": "mother 母亲，mum 妈妈，同一个人两种叫法。",
+                "breakdown": "mother 表示母亲，比 mum 正式；th 发有声 /ð/，o 在这里发 /ʌ/。",
+                "actionChallenge": "看着家庭照片，说 my mother。",
+                "audio": "audio/mnemonics/full_mother_cf0622ef.mp3"
+              }
+            }
+          ],
+          "id": "p54_s13",
+          "audioId": "s_u6_cf0622ef2a66"
+        },
+        {
+          "text": "grandmother",
+          "trans": "祖母；外祖母",
+          "box": {
+            "left": 64.067,
+            "top": 73.397,
+            "width": 17.412,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "grandmother",
+              "cleanText": "grandmother",
+              "box": {
+                "left": 64.067,
+                "top": 73.397,
+                "width": 17.412,
+                "height": 2.546
+              },
+              "phonetic": "/ˈɡrænmʌðə(r)/",
+              "trans": "祖母；外祖母",
+              "audioId": "w_u6_grandmother",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "grand",
+                  "moth",
+                  "er"
+                ],
+                "formula": "grand 加 mother，祖母外祖母都能叫。",
+                "breakdown": "grandmother 表示祖母或外祖母，grandma 是更亲切的叫法。英语不区分父亲一方和母亲一方。",
+                "actionChallenge": "把 grandma 和 grandmother 两张词卡配成一对。",
+                "audio": "audio/mnemonics/full_grandmother_c04d87aa.mp3"
+              }
+            }
+          ],
+          "id": "p54_s14",
+          "audioId": "s_u6_c04d87aa70a7"
+        },
+        {
+          "text": "father",
+          "trans": "父亲",
+          "box": {
+            "left": 73.391,
+            "top": 78.904,
+            "width": 8.116,
+            "height": 2.546
+          },
+          "words": [
+            {
+              "text": "father",
+              "cleanText": "father",
+              "box": {
+                "left": 73.391,
+                "top": 78.904,
+                "width": 8.116,
+                "height": 2.546
+              },
+              "phonetic": "/ˈfɑːðə(r)/",
+              "trans": "父亲",
+              "audioId": "w_u6_father",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "fa",
+                  "ther"
+                ],
+                "formula": "father 父亲，dad 爸爸，同一个人两种叫法。",
+                "breakdown": "father 表示父亲，比 dad 正式；a 发 /ɑː/，th 发有声 /ð/。",
+                "actionChallenge": "看着家庭照片，说 my father。",
+                "audio": "audio/mnemonics/full_father_88a1881f.mp3"
+              }
+            }
+          ],
+          "id": "p54_s15",
+          "audioId": "s_u6_88a1881f0025"
+        },
+        {
+          "text": "grandma",
+          "trans": "奶奶；外婆（书写示例）",
+          "box": {
+            "left": 46.701,
+            "top": 12.947,
+            "width": 21.671,
+            "height": 3.682
+          },
+          "words": [
+            {
+              "text": "grandma",
+              "cleanText": "grandma",
+              "box": {
+                "left": 46.701,
+                "top": 12.947,
+                "width": 21.671,
+                "height": 3.682
+              },
+              "phonetic": "/ˈɡrænmɑː/",
+              "trans": "奶奶；外婆",
+              "audioId": "w_u6_grandma",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "grand",
+                  "ma"
+                ],
+                "formula": "grand 加 ma，grandma 奶奶或外婆。",
+                "breakdown": "grandma 是对祖母或外祖母的亲切称呼，较正式的词是 grandmother，英语不区分父系和母系。",
+                "actionChallenge": "看着课本中的长辈，说 Grandma。",
+                "audio": "audio/mnemonics/full_grandma_ba8d3e6a.mp3"
+              }
+            }
+          ],
+          "id": "p54_s16",
+          "audioId": "s_u6_ba8d3e6a2d8b"
+        },
+        {
+          "text": "This",
+          "trans": "这（书写示例）",
+          "box": {
+            "left": 16.967,
+            "top": 17.698,
+            "width": 9.743,
+            "height": 3.326
+          },
+          "words": [
+            {
+              "text": "This",
+              "cleanText": "This",
+              "box": {
+                "left": 16.967,
+                "top": 17.698,
+                "width": 9.743,
+                "height": 3.326
+              },
+              "phonetic": "/ðɪs/",
+              "trans": "这",
+              "audioId": "w_this",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "this"
+                ],
+                "formula": "近处这个 this，手指身边的小东西。",
+                "breakdown": "this 表示这、这个，通常指较近的单个事物。this book 是这本书；th 发有声 /ð/，与 thank 的 /θ/ 不同。",
+                "actionChallenge": "指着手边的书，说 this book。",
+                "audio": "audio/mnemonics/full_this_1eb79602.mp3"
+              }
+            }
+          ],
+          "id": "p54_s17",
+          "audioId": "s_u6_86e1de74820a"
+        },
+        {
+          "text": "dad",
+          "trans": "爸爸（书写示例）",
+          "box": {
+            "left": 73.411,
+            "top": 17.817,
+            "width": 9.743,
+            "height": 3.326
+          },
+          "words": [
+            {
+              "text": "dad",
+              "cleanText": "dad",
+              "box": {
+                "left": 73.411,
+                "top": 17.817,
+                "width": 9.743,
+                "height": 3.326
+              },
+              "phonetic": "/dæd/",
+              "trans": "爸爸",
+              "audioId": "w_u3_dad",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "dad"
+                ],
+                "formula": "爸爸 dad，开头结尾两个 d。",
+                "breakdown": "dad 是亲切地称呼爸爸的词。a 发短音 /æ/；读完最后的 d，不要再加一个额外的元音。",
+                "actionChallenge": "看看家人的照片，说 Dad。",
+                "audio": "audio/mnemonics/full_dad_6fe8ecbc.mp3"
+              }
+            }
+          ],
+          "id": "p54_s18",
+          "audioId": "s_u6_6fe8ecbc1dea"
+        },
+        {
+          "text": "brother",
+          "trans": "兄弟（书写示例）",
+          "box": {
+            "left": 29.062,
+            "top": 41.336,
+            "width": 17.975,
+            "height": 3.326
+          },
+          "words": [
+            {
+              "text": "brother",
+              "cleanText": "brother",
+              "box": {
+                "left": 29.062,
+                "top": 41.336,
+                "width": 17.975,
+                "height": 3.326
+              },
+              "phonetic": "/ˈbrʌðə(r)/",
+              "trans": "兄弟",
+              "audioId": "w_u6_brother",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "broth",
+                  "er"
+                ],
+                "formula": "brother 兄弟是一家，哥哥弟弟都能叫。",
+                "breakdown": "brother 可以指哥哥或弟弟，不区分年龄；th 发有声 /ð/，不要读成 /s/。",
+                "actionChallenge": "指向课本中的男孩，说 my brother。",
+                "audio": "audio/mnemonics/full_brother_0b4bd77c.mp3"
+              }
+            }
+          ],
+          "id": "p54_s19",
+          "audioId": "s_u6_0b4bd77cec70"
+        },
+        {
+          "text": "mum",
+          "trans": "妈妈（书写示例）",
+          "box": {
+            "left": 66.02,
+            "top": 46.324,
+            "width": 10.751,
+            "height": 2.851
+          },
+          "words": [
+            {
+              "text": "mum",
+              "cleanText": "mum",
+              "box": {
+                "left": 66.02,
+                "top": 46.324,
+                "width": 10.751,
+                "height": 2.851
+              },
+              "phonetic": "/mʌm/",
+              "trans": "妈妈",
+              "audioId": "w_u2_mum",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "mum"
+                ],
+                "formula": "妈妈 mum，前后两个 m 抱着你。",
+                "breakdown": "mum 是英式英语对妈妈的亲切称呼，u 发 /ʌ/。美式英语常用 mom，课本采用 mum。",
+                "actionChallenge": "做拥抱动作，说 Mum。",
+                "audio": "audio/mnemonics/full_mum_f2d758f9.mp3"
+              }
+            }
+          ],
+          "id": "p54_s20",
+          "audioId": "s_u6_f2d758f9e379"
+        }
+      ]
+    },
+    {
+      "pageNumber": 51,
+      "pageIndex": 55,
+      "title": "Unit 6 - Language in use: Introduce your cousin",
+      "image": "pages/page_55.png",
+      "sentences": [
+        {
+          "text": "7 Listen and number.",
+          "trans": "7 听一听，标序号。",
+          "box": {
+            "left": 13.406,
+            "top": 10.247,
+            "width": 34.782,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "7",
+              "cleanText": "7",
+              "box": {
+                "left": 13.406,
+                "top": 10.391,
+                "width": 1.821,
+                "height": 2.909
+              },
+              "phonetic": "/ˈsevn/",
+              "trans": "七",
+              "audioId": "w_seven",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "sev",
+                  "en"
+                ],
+                "formula": "一周七天 seven，每天学习一点点！",
+                "breakdown": "seven 有两个音节，重音在第一个音节。",
+                "actionChallenge": "数一数一周的七天，说 seven!",
+                "audio": "audio/mnemonics/u3_seven.mp3"
+              }
+            },
+            {
+              "text": "Listen",
+              "cleanText": "Listen",
+              "box": {
+                "left": 18.377,
+                "top": 10.442,
+                "width": 9.294,
+                "height": 3.091
+              },
+              "phonetic": "/ˈlɪsn/",
+              "trans": "听",
+              "audioId": "w_listen",
+              "mnemonic": {
+                "type": "action",
+                "syllables": [
+                  "lis",
+                  "ten"
+                ],
+                "formula": "竖起耳朵立起来，listen 仔细听！",
+                "breakdown": "开头的 lis 谐音‘立起’耳朵，中间的 t 不发音哦！",
+                "actionChallenge": "双手放在耳边做大耳朵状，轻声说 listen...",
+                "audio": "audio/mnemonics/listen.mp3"
+              }
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 28.297,
+                "top": 10.442,
+                "width": 6.176,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "and"
+                ],
+                "formula": "你 and 我，好朋友手牵手！",
+                "breakdown": "and 就像两只握在一起的手，把两个好朋友连在一起！",
+                "actionChallenge": "伸出双手握一握，大声说 and！",
+                "audio": "audio/mnemonics/and.mp3"
+              }
+            },
+            {
+              "text": "number.",
+              "cleanText": "number",
+              "box": {
+                "left": 35.098,
+                "top": 10.442,
+                "width": 12.27,
+                "height": 3.091
+              },
+              "phonetic": "/ˈnʌmbə(r)/",
+              "trans": "标数字",
+              "audioId": "w_number",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "num",
+                  "ber"
+                ],
+                "formula": "number 数字记心上，也能给图标号码。",
+                "breakdown": "number 作名词表示数字、号码，作动词表示编号。课本的 Listen and number 是听一听，再按顺序标数字。",
+                "actionChallenge": "给三个小圆依次写 1、2、3，说 number。",
+                "audio": "audio/mnemonics/full_number_12886f9d.mp3"
+              }
+            }
+          ],
+          "id": "p55_s0",
+          "audioId": "s_u6_3ae6409d73f5"
+        },
+        {
+          "text": "Who is this / that?",
+          "trans": "这／那是谁？",
+          "box": {
+            "left": 32.535,
+            "top": 16.242,
+            "width": 19.774,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Who",
+              "cleanText": "Who",
+              "box": {
+                "left": 32.535,
+                "top": 16.242,
+                "width": 5.029,
+                "height": 2.536
+              },
+              "phonetic": "/huː/",
+              "trans": "谁",
+              "audioId": "w_u6_who",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "who"
+                ],
+                "formula": "问人是谁用 who，看图认人说一说。",
+                "breakdown": "who 表示谁，wh 在这里发 /h/，o 发 /uː/；Who is this? 是这是谁。",
+                "actionChallenge": "指向一个人物图片，问 Who is this?",
+                "audio": "audio/mnemonics/full_who_6ed03371.mp3"
+              }
+            },
+            {
+              "text": "is",
+              "cleanText": "is",
+              "box": {
+                "left": 38.29,
+                "top": 16.242,
+                "width": 1.619,
+                "height": 2.536
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "is"
+                ],
+                "formula": "短小精悍最神奇，它就是一个小词 is！",
+                "breakdown": "字母 i 发短元音 /ɪ/，加 s 发 /z/，又快又干脆！",
+                "actionChallenge": "点点头表示赞同，说 is！",
+                "audio": "audio/mnemonics/is.mp3"
+              }
+            },
+            {
+              "text": "this /",
+              "cleanText": "this",
+              "box": {
+                "left": 40.636,
+                "top": 16.242,
+                "width": 3.821,
+                "height": 2.536
+              },
+              "phonetic": "/ðɪs/",
+              "trans": "这",
+              "audioId": "w_this",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "this"
+                ],
+                "formula": "近处这个 this，手指身边的小东西。",
+                "breakdown": "this 表示这、这个，通常指较近的单个事物。this book 是这本书；th 发有声 /ð/，与 thank 的 /θ/ 不同。",
+                "actionChallenge": "指着手边的书，说 this book。",
+                "audio": "audio/mnemonics/full_this_1eb79602.mp3"
+              }
+            },
+            {
+              "text": "that?",
+              "cleanText": "that",
+              "box": {
+                "left": 46.886,
+                "top": 16.242,
+                "width": 4.342,
+                "height": 2.536
+              },
+              "phonetic": "/ðæt/",
+              "trans": "那；那个",
+              "audioId": "w_u5_that",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "that"
+                ],
+                "formula": "this 近处 that 远处，那一个用 that 指。",
+                "breakdown": "that 表示那、那个；What's that? 是那是什么。th 发有声 /ð/，a 发 /æ/。",
+                "actionChallenge": "指向稍远的一件物品，问 What's that?",
+                "audio": "audio/mnemonics/full_that_8e7fc023.mp3"
+              }
+            }
+          ],
+          "id": "p55_s1",
+          "audioId": "s_u6_6583109d55f9"
+        },
+        {
+          "text": "8 Listen, read and act.",
+          "trans": "8 听一听，读一读，演一演。",
+          "box": {
+            "left": 13.406,
+            "top": 56.123,
+            "width": 37.045,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "8",
+              "cleanText": "8",
+              "box": {
+                "left": 13.406,
+                "top": 56.268,
+                "width": 1.821,
+                "height": 2.909
+              },
+              "phonetic": "/eɪt/",
+              "trans": "八",
+              "audioId": "w_eight",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "eight"
+                ],
+                "formula": "八只小鸭 eight，排队游过小池塘！",
+                "breakdown": "eight 中 eigh 发 /eɪ/，gh 不单独发音。",
+                "actionChallenge": "数八个小物品，说 eight!",
+                "audio": "audio/mnemonics/u3_eight.mp3"
+              }
+            },
+            {
+              "text": "Listen,",
+              "cleanText": "Listen",
+              "box": {
+                "left": 18.377,
+                "top": 56.318,
+                "width": 9.375,
+                "height": 3.091
+              },
+              "phonetic": "/ˈlɪsn/",
+              "trans": "听",
+              "audioId": "w_listen",
+              "mnemonic": {
+                "type": "action",
+                "syllables": [
+                  "lis",
+                  "ten"
+                ],
+                "formula": "竖起耳朵立起来，listen 仔细听！",
+                "breakdown": "开头的 lis 谐音‘立起’耳朵，中间的 t 不发音哦！",
+                "actionChallenge": "双手放在耳边做大耳朵状，轻声说 listen...",
+                "audio": "audio/mnemonics/listen.mp3"
+              }
+            },
+            {
+              "text": "read",
+              "cleanText": "read",
+              "box": {
+                "left": 29.409,
+                "top": 56.318,
+                "width": 7.278,
+                "height": 3.091
+              },
+              "phonetic": "/riːd/",
+              "trans": "读",
+              "audioId": "w_read",
+              "mnemonic": {
+                "type": "shape",
+                "syllables": [
+                  "read"
+                ],
+                "formula": "打开书本看仔细，大声跟读 read read read！",
+                "breakdown": "r 像翻开的书角，ead 像一行行排得整整齐齐的文字！",
+                "actionChallenge": "双手捧起做读书状，大声朗诵 read！",
+                "audio": "audio/mnemonics/read.mp3"
+              }
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 37.345,
+                "top": 56.318,
+                "width": 6.208,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "and"
+                ],
+                "formula": "你 and 我，好朋友手牵手！",
+                "breakdown": "and 就像两只握在一起的手，把两个好朋友连在一起！",
+                "actionChallenge": "伸出双手握一握，大声说 and！",
+                "audio": "audio/mnemonics/and.mp3"
+              }
+            },
+            {
+              "text": "act.",
+              "cleanText": "act",
+              "box": {
+                "left": 44.211,
+                "top": 56.318,
+                "width": 5.193,
+                "height": 3.091
+              },
+              "phonetic": "/ækt/",
+              "trans": "表演",
+              "audioId": "w_act",
+              "mnemonic": {
+                "type": "action",
+                "syllables": [
+                  "act"
+                ],
+                "formula": "登上舞台大显身手，act act act！",
+                "breakdown": "字母 a 像小演员张开双臂，c 像舞台聚光灯，t 像麦克风架！",
+                "actionChallenge": "摆出一个帅气的变身姿势，大声说 act！",
+                "audio": "audio/mnemonics/act.mp3"
+              }
+            }
+          ],
+          "id": "p55_s2",
+          "audioId": "s_u6_03147b21ad63"
+        },
+        {
+          "text": "Hi, Dongfang Yutong.",
+          "trans": "你好，Dongfang Yutong。",
+          "box": {
+            "left": 12.004,
+            "top": 62.44,
+            "width": 23.893,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Hi,",
+              "cleanText": "Hi",
+              "box": {
+                "left": 12.004,
+                "top": 62.44,
+                "width": 2.371,
+                "height": 2.536
+              },
+              "phonetic": "/haɪ/",
+              "trans": "嗨",
+              "audioId": "w_hi",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "hi"
+                ],
+                "formula": "见面 hi 嗨一声，轻松问候好朋友。",
+                "breakdown": "hi 是简短的打招呼用语，意思是嗨、你好，发音与 high 相同。",
+                "actionChallenge": "向伙伴挥手说 Hi!",
+                "audio": "audio/mnemonics/full_hi_8f434346.mp3"
+              }
+            },
+            {
+              "text": "Dongfang",
+              "cleanText": "Dongfang",
+              "box": {
+                "left": 15.637,
+                "top": 62.44,
+                "width": 10.698,
+                "height": 2.536
+              },
+              "phonetic": "/ˌdɒŋˈfɑːŋ/",
+              "trans": "东方（中文复姓的拼音）",
+              "audioId": "w_u6_dongfang",
+              "mnemonic": {
+                "type": "name",
+                "syllables": [
+                  "Dongfang"
+                ],
+                "formula": "Dongfang 是东方，把名字和人物连起来记。",
+                "breakdown": "Dongfang 是中文复姓东方的拼音，和后面的名字一起认读。作为名字首字母大写；拼音名字不用英语普通单词的拼读规则硬拆。",
+                "actionChallenge": "找到课本里对应的人物或名字，指着它读 Dongfang。",
+                "audio": "audio/mnemonics/full_dongfang_4eead73a.mp3"
+              }
+            },
+            {
+              "text": "Yutong.",
+              "cleanText": "Yutong",
+              "box": {
+                "left": 27.078,
+                "top": 62.44,
+                "width": 7.523,
+                "height": 2.536
+              },
+              "phonetic": "/ˌjuːˈtɒŋ/",
+              "trans": "Yutong（中文名字的拼音）",
+              "audioId": "w_u6_yutong",
+              "mnemonic": {
+                "type": "name",
+                "syllables": [
+                  "Yutong"
+                ],
+                "formula": "Yutong 是Yutong，把名字和人物连起来记。",
+                "breakdown": "Yutong 是中文名字的拼音，和前面的姓氏一起认读，不从拼音猜具体汉字。作为名字首字母大写；拼音名字不用英语普通单词的拼读规则硬拆。",
+                "actionChallenge": "找到课本里对应的人物或名字，指着它读 Yutong。",
+                "audio": "audio/mnemonics/full_yutong_193415ca.mp3"
+              }
+            }
+          ],
+          "id": "p55_s3",
+          "audioId": "s_u6_ddcdf92eee78"
+        },
+        {
+          "text": "Who's this?",
+          "trans": "这是谁？",
+          "box": {
+            "left": 17.553,
+            "top": 65.003,
+            "width": 11.896,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Who's",
+              "cleanText": "Who's",
+              "box": {
+                "left": 17.553,
+                "top": 65.003,
+                "width": 6.307,
+                "height": 2.536
+              },
+              "phonetic": "/huːz/",
+              "trans": "是谁（who is 的缩写）",
+              "audioId": "w_u6_whos",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "who",
+                  "'s"
+                ],
+                "formula": "who 和 is 缩一起，Who's this 问是谁。",
+                "breakdown": "who's 在本课是 who is 的缩写，撇号代替省略的 i；不要与表示谁的的 whose 混淆。",
+                "actionChallenge": "指向课本人物，问 Who's this?",
+                "audio": "audio/mnemonics/full_who_s_9514f4d7.mp3"
+              }
+            },
+            {
+              "text": "this?",
+              "cleanText": "this",
+              "box": {
+                "left": 24.604,
+                "top": 65.003,
+                "width": 3.85,
+                "height": 2.536
+              },
+              "phonetic": "/ðɪs/",
+              "trans": "这",
+              "audioId": "w_this",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "this"
+                ],
+                "formula": "近处这个 this，手指身边的小东西。",
+                "breakdown": "this 表示这、这个，通常指较近的单个事物。this book 是这本书；th 发有声 /ð/，与 thank 的 /θ/ 不同。",
+                "actionChallenge": "指着手边的书，说 this book。",
+                "audio": "audio/mnemonics/full_this_1eb79602.mp3"
+              }
+            }
+          ],
+          "id": "p55_s4",
+          "audioId": "s_u6_f7fb3ce4f833"
+        },
+        {
+          "text": "Hi, Li Shuai. This is my cousin. Her name is Li Luo.",
+          "trans": "你好，李帅。这是我的堂妹／表妹。她叫 Li Luo。",
+          "box": {
+            "left": 40.736,
+            "top": 64.26,
+            "width": 29.044,
+            "height": 5.099
+          },
+          "words": [
+            {
+              "text": "Hi,",
+              "cleanText": "Hi",
+              "box": {
+                "left": 42.887,
+                "top": 64.26,
+                "width": 2.371,
+                "height": 2.536
+              },
+              "phonetic": "/haɪ/",
+              "trans": "嗨",
+              "audioId": "w_hi",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "hi"
+                ],
+                "formula": "见面 hi 嗨一声，轻松问候好朋友。",
+                "breakdown": "hi 是简短的打招呼用语，意思是嗨、你好，发音与 high 相同。",
+                "actionChallenge": "向伙伴挥手说 Hi!",
+                "audio": "audio/mnemonics/full_hi_8f434346.mp3"
+              }
+            },
+            {
+              "text": "Li",
+              "cleanText": "Li",
+              "box": {
+                "left": 46.52,
+                "top": 64.26,
+                "width": 1.836,
+                "height": 2.536
+              },
+              "phonetic": "/liː/",
+              "trans": "李",
+              "audioId": "w_li",
+              "mnemonic": {
+                "type": "name",
+                "syllables": [
+                  "Li"
+                ],
+                "formula": "Li 是李，把名字和人物连起来记。",
+                "breakdown": "Li 是中文姓氏李的拼音。作为名字首字母大写；拼音名字不用英语普通单词的拼读规则硬拆。",
+                "actionChallenge": "找到课本里对应的人物或名字，指着它读 Li。",
+                "audio": "audio/mnemonics/full_li_00a9e425.mp3"
+              }
+            },
+            {
+              "text": "Shuai.",
+              "cleanText": "Shuai",
+              "box": {
+                "left": 49.1,
+                "top": 64.26,
+                "width": 6.133,
+                "height": 2.536
+              },
+              "phonetic": "/ʃwaɪ/",
+              "trans": "帅",
+              "audioId": "w_shuai",
+              "mnemonic": {
+                "type": "name",
+                "syllables": [
+                  "Shuai"
+                ],
+                "formula": "Shuai 是帅，把名字和人物连起来记。",
+                "breakdown": "Shuai 是中文名字帅的拼音。作为名字首字母大写；拼音名字不用英语普通单词的拼读规则硬拆。",
+                "actionChallenge": "找到课本里对应的人物或名字，指着它读 Shuai。",
+                "audio": "audio/mnemonics/full_shuai_81e31d25.mp3"
+              }
+            },
+            {
+              "text": "This",
+              "cleanText": "This",
+              "box": {
+                "left": 56.511,
+                "top": 64.26,
+                "width": 4.605,
+                "height": 2.536
+              },
+              "phonetic": "/ðɪs/",
+              "trans": "这",
+              "audioId": "w_this",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "this"
+                ],
+                "formula": "近处这个 this，手指身边的小东西。",
+                "breakdown": "this 表示这、这个，通常指较近的单个事物。this book 是这本书；th 发有声 /ð/，与 thank 的 /θ/ 不同。",
+                "actionChallenge": "指着手边的书，说 this book。",
+                "audio": "audio/mnemonics/full_this_1eb79602.mp3"
+              }
+            },
+            {
+              "text": "is",
+              "cleanText": "is",
+              "box": {
+                "left": 61.86,
+                "top": 64.26,
+                "width": 1.628,
+                "height": 2.536
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "is"
+                ],
+                "formula": "短小精悍最神奇，它就是一个小词 is！",
+                "breakdown": "字母 i 发短元音 /ɪ/，加 s 发 /z/，又快又干脆！",
+                "actionChallenge": "点点头表示赞同，说 is！",
+                "audio": "audio/mnemonics/is.mp3"
+              }
+            },
+            {
+              "text": "my",
+              "cleanText": "my",
+              "box": {
+                "left": 64.231,
+                "top": 64.26,
+                "width": 3.553,
+                "height": 2.536
+              },
+              "phonetic": "/maɪ/",
+              "trans": "我的",
+              "audioId": "w_my",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "my"
+                ],
+                "formula": "指着自己说 my，我的名字 my name。",
+                "breakdown": "my 表示我的，后面通常接名词。My name 是我的名字，my book 是我的书，y 发 /aɪ/。",
+                "actionChallenge": "指着课本说 my book。",
+                "audio": "audio/mnemonics/full_my_03846851.mp3"
+              }
+            },
+            {
+              "text": "cousin.",
+              "cleanText": "cousin",
+              "box": {
+                "left": 40.736,
+                "top": 66.823,
+                "width": 6.885,
+                "height": 2.536
+              },
+              "phonetic": "/ˈkʌzn/",
+              "trans": "堂兄弟姐妹；表兄弟姐妹",
+              "audioId": "w_u6_cousin",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "cous",
+                  "in"
+                ],
+                "formula": "cousin 堂表都能用，不分年龄和男女。",
+                "breakdown": "cousin 表示堂兄弟姐妹或表兄弟姐妹，不分性别，也不分年长年幼；ou 发 /ʌ/，s 发 /z/。",
+                "actionChallenge": "指向课堂对话的人物，说 This is my cousin。",
+                "audio": "audio/mnemonics/full_cousin_42e20cbe.mp3"
+              }
+            },
+            {
+              "text": "Her",
+              "cleanText": "Her",
+              "box": {
+                "left": 48.917,
+                "top": 66.823,
+                "width": 3.927,
+                "height": 2.536
+              },
+              "phonetic": "/hɜː(r)/",
+              "trans": "她的；她（宾格）",
+              "audioId": "w_u6_her",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "her"
+                ],
+                "formula": "her name 她的名字，认识女孩来介绍。",
+                "breakdown": "her 在 Her name is 中表示她的，后面接 name；her 也可作宾格，表示她，要看句子语境。",
+                "actionChallenge": "指向女性人物，说 Her name is Anna。",
+                "audio": "audio/mnemonics/full_her_354cbfc8.mp3"
+              }
+            },
+            {
+              "text": "name",
+              "cleanText": "name",
+              "box": {
+                "left": 53.588,
+                "top": 66.823,
+                "width": 6.09,
+                "height": 2.536
+              },
+              "phonetic": "/neɪm/",
+              "trans": "名字；说出名称",
+              "audioId": "w_name",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "name"
+                ],
+                "formula": "写上名字挂胸前，我的 name 最耀眼！",
+                "breakdown": "na (那) + me (我)，那个代表我自己的就是 name！",
+                "actionChallenge": "拍拍自己的胸膛，大声说 my name！",
+                "audio": "audio/mnemonics/name.mp3"
+              }
+            },
+            {
+              "text": "is",
+              "cleanText": "is",
+              "box": {
+                "left": 60.421,
+                "top": 66.823,
+                "width": 1.628,
+                "height": 2.536
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "is"
+                ],
+                "formula": "短小精悍最神奇，它就是一个小词 is！",
+                "breakdown": "字母 i 发短元音 /ɪ/，加 s 发 /z/，又快又干脆！",
+                "actionChallenge": "点点头表示赞同，说 is！",
+                "audio": "audio/mnemonics/is.mp3"
+              }
+            },
+            {
+              "text": "Li",
+              "cleanText": "Li",
+              "box": {
+                "left": 62.793,
+                "top": 66.823,
+                "width": 1.836,
+                "height": 2.536
+              },
+              "phonetic": "/liː/",
+              "trans": "李",
+              "audioId": "w_li",
+              "mnemonic": {
+                "type": "name",
+                "syllables": [
+                  "Li"
+                ],
+                "formula": "Li 是李，把名字和人物连起来记。",
+                "breakdown": "Li 是中文姓氏李的拼音。作为名字首字母大写；拼音名字不用英语普通单词的拼读规则硬拆。",
+                "actionChallenge": "找到课本里对应的人物或名字，指着它读 Li。",
+                "audio": "audio/mnemonics/full_li_00a9e425.mp3"
+              }
+            },
+            {
+              "text": "Luo.",
+              "cleanText": "Luo",
+              "box": {
+                "left": 65.373,
+                "top": 66.823,
+                "width": 3.896,
+                "height": 2.536
+              },
+              "phonetic": "/lwɔː/",
+              "trans": "Luo（中文名字的拼音）",
+              "audioId": "w_u6_luo",
+              "mnemonic": {
+                "type": "name",
+                "syllables": [
+                  "Luo"
+                ],
+                "formula": "Luo 是Luo，把名字和人物连起来记。",
+                "breakdown": "Luo 是中文名字的拼音；Li Luo 是课本人物的姓名，不从拼音猜具体汉字。作为名字首字母大写；拼音名字不用英语普通单词的拼读规则硬拆。",
+                "actionChallenge": "找到课本里对应的人物或名字，指着它读 Luo。",
+                "audio": "audio/mnemonics/full_luo_8c13c3e8.mp3"
+              }
+            }
+          ],
+          "id": "p55_s5",
+          "audioId": "s_u6_2dbd5c452565"
+        },
+        {
+          "text": "Hello, Li Luo.",
+          "trans": "你好，Li Luo。",
+          "box": {
+            "left": 12.237,
+            "top": 70.915,
+            "width": 14.679,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Hello,",
+              "cleanText": "Hello",
+              "box": {
+                "left": 12.237,
+                "top": 70.915,
+                "width": 5.706,
+                "height": 2.536
+              },
+              "phonetic": "/həˈləʊ/",
+              "trans": "你好",
+              "audioId": "w_hello",
+              "mnemonic": {
+                "type": "sound",
+                "syllables": [
+                  "hel",
+                  "lo"
+                ],
+                "formula": "挥起小手招招风，热情大喊一声 hello！",
+                "breakdown": "h 像竖起的小木梯，ello 像大家热情招手！",
+                "actionChallenge": "热情向大家用力挥手，大声说 hello！",
+                "audio": "audio/mnemonics/hello.mp3"
+              }
+            },
+            {
+              "text": "Li",
+              "cleanText": "Li",
+              "box": {
+                "left": 19.182,
+                "top": 70.915,
+                "width": 1.836,
+                "height": 2.536
+              },
+              "phonetic": "/liː/",
+              "trans": "李",
+              "audioId": "w_li",
+              "mnemonic": {
+                "type": "name",
+                "syllables": [
+                  "Li"
+                ],
+                "formula": "Li 是李，把名字和人物连起来记。",
+                "breakdown": "Li 是中文姓氏李的拼音。作为名字首字母大写；拼音名字不用英语普通单词的拼读规则硬拆。",
+                "actionChallenge": "找到课本里对应的人物或名字，指着它读 Li。",
+                "audio": "audio/mnemonics/full_li_00a9e425.mp3"
+              }
+            },
+            {
+              "text": "Luo.",
+              "cleanText": "Luo",
+              "box": {
+                "left": 21.762,
+                "top": 70.915,
+                "width": 3.896,
+                "height": 2.536
+              },
+              "phonetic": "/lwɔː/",
+              "trans": "Luo（中文名字的拼音）",
+              "audioId": "w_u6_luo",
+              "mnemonic": {
+                "type": "name",
+                "syllables": [
+                  "Luo"
+                ],
+                "formula": "Luo 是Luo，把名字和人物连起来记。",
+                "breakdown": "Luo 是中文名字的拼音；Li Luo 是课本人物的姓名，不从拼音猜具体汉字。作为名字首字母大写；拼音名字不用英语普通单词的拼读规则硬拆。",
+                "actionChallenge": "找到课本里对应的人物或名字，指着它读 Luo。",
+                "audio": "audio/mnemonics/full_luo_8c13c3e8.mp3"
+              }
+            }
+          ],
+          "id": "p55_s6",
+          "audioId": "s_u6_82864ed967a2"
+        },
+        {
+          "text": "Nice to meet you.",
+          "trans": "很高兴认识你。",
+          "box": {
+            "left": 9.674,
+            "top": 73.478,
+            "width": 19.053,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Nice",
+              "cleanText": "Nice",
+              "box": {
+                "left": 9.674,
+                "top": 73.478,
+                "width": 4.708,
+                "height": 2.536
+              },
+              "phonetic": "/naɪs/",
+              "trans": "好的",
+              "audioId": "w_nice",
+              "mnemonic": {
+                "type": "sound",
+                "syllables": [
+                  "nice"
+                ],
+                "formula": "春风拂面笑开怀，nice 感觉真痛快！",
+                "breakdown": "ni 像一抹微笑，ce 带来清爽微风！",
+                "actionChallenge": "露出八颗牙齿灿烂微笑，大声说 nice！",
+                "audio": "audio/mnemonics/nice.mp3"
+              }
+            },
+            {
+              "text": "to",
+              "cleanText": "to",
+              "box": {
+                "left": 15.126,
+                "top": 73.478,
+                "width": 2.148,
+                "height": 2.536
+              },
+              "phonetic": "/tuː/",
+              "trans": "到；用于动词前",
+              "audioId": "w_to",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "to"
+                ],
+                "formula": "从起点 from 出发，到终点用 to。",
+                "breakdown": "to 可以表示到、向，也用于动词前。Go to school 是去上学；Listen to me 是听我说。",
+                "actionChallenge": "用手指做从一个点移向另一个点的动作，说 to。",
+                "audio": "audio/mnemonics/full_to_663ea1bf.mp3"
+              }
+            },
+            {
+              "text": "meet",
+              "cleanText": "meet",
+              "box": {
+                "left": 18.018,
+                "top": 73.478,
+                "width": 5.335,
+                "height": 2.536
+              },
+              "phonetic": "/miːt/",
+              "trans": "结识",
+              "audioId": "w_meet",
+              "mnemonic": {
+                "type": "action",
+                "syllables": [
+                  "meet"
+                ],
+                "formula": "千里相会来握手，meet 遇见好朋友！",
+                "breakdown": "中间两个 ee 就像两个人紧紧握住的双手！",
+                "actionChallenge": "伸出右手做握手姿势，热情说 meet！",
+                "audio": "audio/mnemonics/meet.mp3"
+              }
+            },
+            {
+              "text": "you.",
+              "cleanText": "you",
+              "box": {
+                "left": 24.096,
+                "top": 73.478,
+                "width": 4.076,
+                "height": 2.536
+              },
+              "phonetic": "/juː/",
+              "trans": "你",
+              "audioId": "w_you",
+              "mnemonic": {
+                "type": "action",
+                "syllables": [
+                  "you"
+                ],
+                "formula": "就是眼前这个小英雄，说的就是 you 你自己！",
+                "breakdown": "y 像指着对方的双手，ou 像大大的拥抱！",
+                "actionChallenge": "指着镜子里的自己，自信地说 you are great!",
+                "audio": "audio/mnemonics/you.mp3"
+              }
+            }
+          ],
+          "id": "p55_s7",
+          "audioId": "s_u6_39954823f73a"
+        },
+        {
+          "text": "Hi, Li Shuai.",
+          "trans": "你好，李帅。",
+          "box": {
+            "left": 75.295,
+            "top": 72.479,
+            "width": 13.624,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Hi,",
+              "cleanText": "Hi",
+              "box": {
+                "left": 75.295,
+                "top": 72.479,
+                "width": 2.371,
+                "height": 2.536
+              },
+              "phonetic": "/haɪ/",
+              "trans": "嗨",
+              "audioId": "w_hi",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "hi"
+                ],
+                "formula": "见面 hi 嗨一声，轻松问候好朋友。",
+                "breakdown": "hi 是简短的打招呼用语，意思是嗨、你好，发音与 high 相同。",
+                "actionChallenge": "向伙伴挥手说 Hi!",
+                "audio": "audio/mnemonics/full_hi_8f434346.mp3"
+              }
+            },
+            {
+              "text": "Li",
+              "cleanText": "Li",
+              "box": {
+                "left": 78.927,
+                "top": 72.479,
+                "width": 1.836,
+                "height": 2.536
+              },
+              "phonetic": "/liː/",
+              "trans": "李",
+              "audioId": "w_li",
+              "mnemonic": {
+                "type": "name",
+                "syllables": [
+                  "Li"
+                ],
+                "formula": "Li 是李，把名字和人物连起来记。",
+                "breakdown": "Li 是中文姓氏李的拼音。作为名字首字母大写；拼音名字不用英语普通单词的拼读规则硬拆。",
+                "actionChallenge": "找到课本里对应的人物或名字，指着它读 Li。",
+                "audio": "audio/mnemonics/full_li_00a9e425.mp3"
+              }
+            },
+            {
+              "text": "Shuai.",
+              "cleanText": "Shuai",
+              "box": {
+                "left": 81.508,
+                "top": 72.479,
+                "width": 6.133,
+                "height": 2.536
+              },
+              "phonetic": "/ʃwaɪ/",
+              "trans": "帅",
+              "audioId": "w_shuai",
+              "mnemonic": {
+                "type": "name",
+                "syllables": [
+                  "Shuai"
+                ],
+                "formula": "Shuai 是帅，把名字和人物连起来记。",
+                "breakdown": "Shuai 是中文名字帅的拼音。作为名字首字母大写；拼音名字不用英语普通单词的拼读规则硬拆。",
+                "actionChallenge": "找到课本里对应的人物或名字，指着它读 Shuai。",
+                "audio": "audio/mnemonics/full_shuai_81e31d25.mp3"
+              }
+            }
+          ],
+          "id": "p55_s8",
+          "audioId": "s_u6_0e077c5bbbd6"
+        },
+        {
+          "text": "Nice to meet you, too.",
+          "trans": "我也很高兴认识你。",
+          "box": {
+            "left": 74.817,
+            "top": 75.042,
+            "width": 14.422,
+            "height": 5.099
+          },
+          "words": [
+            {
+              "text": "Nice",
+              "cleanText": "Nice",
+              "box": {
+                "left": 74.817,
+                "top": 75.042,
+                "width": 4.708,
+                "height": 2.536
+              },
+              "phonetic": "/naɪs/",
+              "trans": "好的",
+              "audioId": "w_nice",
+              "mnemonic": {
+                "type": "sound",
+                "syllables": [
+                  "nice"
+                ],
+                "formula": "春风拂面笑开怀，nice 感觉真痛快！",
+                "breakdown": "ni 像一抹微笑，ce 带来清爽微风！",
+                "actionChallenge": "露出八颗牙齿灿烂微笑，大声说 nice！",
+                "audio": "audio/mnemonics/nice.mp3"
+              }
+            },
+            {
+              "text": "to",
+              "cleanText": "to",
+              "box": {
+                "left": 80.269,
+                "top": 75.042,
+                "width": 2.148,
+                "height": 2.536
+              },
+              "phonetic": "/tuː/",
+              "trans": "到；用于动词前",
+              "audioId": "w_to",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "to"
+                ],
+                "formula": "从起点 from 出发，到终点用 to。",
+                "breakdown": "to 可以表示到、向，也用于动词前。Go to school 是去上学；Listen to me 是听我说。",
+                "actionChallenge": "用手指做从一个点移向另一个点的动作，说 to。",
+                "audio": "audio/mnemonics/full_to_663ea1bf.mp3"
+              }
+            },
+            {
+              "text": "meet",
+              "cleanText": "meet",
+              "box": {
+                "left": 83.161,
+                "top": 75.042,
+                "width": 5.335,
+                "height": 2.536
+              },
+              "phonetic": "/miːt/",
+              "trans": "结识",
+              "audioId": "w_meet",
+              "mnemonic": {
+                "type": "action",
+                "syllables": [
+                  "meet"
+                ],
+                "formula": "千里相会来握手，meet 遇见好朋友！",
+                "breakdown": "中间两个 ee 就像两个人紧紧握住的双手！",
+                "actionChallenge": "伸出右手做握手姿势，热情说 meet！",
+                "audio": "audio/mnemonics/meet.mp3"
+              }
+            },
+            {
+              "text": "you,",
+              "cleanText": "you",
+              "box": {
+                "left": 76.997,
+                "top": 77.605,
+                "width": 4.076,
+                "height": 2.536
+              },
+              "phonetic": "/juː/",
+              "trans": "你",
+              "audioId": "w_you",
+              "mnemonic": {
+                "type": "action",
+                "syllables": [
+                  "you"
+                ],
+                "formula": "就是眼前这个小英雄，说的就是 you 你自己！",
+                "breakdown": "y 像指着对方的双手，ou 像大大的拥抱！",
+                "actionChallenge": "指着镜子里的自己，自信地说 you are great!",
+                "audio": "audio/mnemonics/you.mp3"
+              }
+            },
+            {
+              "text": "too.",
+              "cleanText": "too",
+              "box": {
+                "left": 82.346,
+                "top": 77.605,
+                "width": 3.461,
+                "height": 2.536
+              },
+              "phonetic": "/tuː/",
+              "trans": "也",
+              "audioId": "w_too",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "too"
+                ],
+                "formula": "你喜欢，我 too，too 表示我也如此。",
+                "breakdown": "too 在本课表示也，通常放在句末。Nice to meet you, too 是我也很高兴见到你；发音与 two、to 的强读形式相同。",
+                "actionChallenge": "回应伙伴说 Nice to meet you, too。",
+                "audio": "audio/mnemonics/full_too_94c05f1c.mp3"
+              }
+            }
+          ],
+          "id": "p55_s9",
+          "audioId": "s_u6_e2489b963153"
+        },
+        {
+          "text": "1",
+          "trans": "第一段对话",
+          "box": {
+            "left": 9.097,
+            "top": 61.091,
+            "width": 0.982,
+            "height": 2.095
+          },
+          "words": [
+            {
+              "text": "1",
+              "cleanText": "1",
+              "box": {
+                "left": 9.097,
+                "top": 61.091,
+                "width": 0.982,
+                "height": 2.095
+              },
+              "phonetic": "/wʌn/",
+              "trans": "一",
+              "audioId": "w_one",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "one"
+                ],
+                "formula": "一根手指 one，一个太阳挂天边！",
+                "breakdown": "one 的发音是 /wʌn/，用一根手指把声音和数量连起来。",
+                "actionChallenge": "伸出一根手指，说 one!",
+                "audio": "audio/mnemonics/u3_one.mp3"
+              }
+            }
+          ],
+          "id": "p55_s10",
+          "audioId": "s_u6_6b86b273ff34"
+        },
+        {
+          "text": "2",
+          "trans": "第二段对话",
+          "box": {
+            "left": 39.345,
+            "top": 62.811,
+            "width": 1.311,
+            "height": 2.095
+          },
+          "words": [
+            {
+              "text": "2",
+              "cleanText": "2",
+              "box": {
+                "left": 39.345,
+                "top": 62.811,
+                "width": 1.311,
+                "height": 2.095
+              },
+              "phonetic": "/tuː/",
+              "trans": "二",
+              "audioId": "w_two",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "two"
+                ],
+                "formula": "两只眼睛 two，两只耳朵听一听！",
+                "breakdown": "two 中的 w 不发音，结尾发 /uː/。",
+                "actionChallenge": "伸出两根手指，说 two!",
+                "audio": "audio/mnemonics/u3_two.mp3"
+              }
+            }
+          ],
+          "id": "p55_s11",
+          "audioId": "s_u6_d4735e3a265e"
+        },
+        {
+          "text": "3",
+          "trans": "第三段对话",
+          "box": {
+            "left": 7.363,
+            "top": 69.5,
+            "width": 1.311,
+            "height": 2.095
+          },
+          "words": [
+            {
+              "text": "3",
+              "cleanText": "3",
+              "box": {
+                "left": 7.363,
+                "top": 69.5,
+                "width": 1.311,
+                "height": 2.095
+              },
+              "phonetic": "/θriː/",
+              "trans": "三",
+              "audioId": "w_three",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "three"
+                ],
+                "formula": "三片花瓣 three，小花开得真美丽！",
+                "breakdown": "three 中的 th 发 /θ/，舌尖轻轻放在上下齿之间。",
+                "actionChallenge": "伸出三根手指，说 three!",
+                "audio": "audio/mnemonics/u3_three.mp3"
+              }
+            }
+          ],
+          "id": "p55_s12",
+          "audioId": "s_u6_4e07408562be"
+        },
+        {
+          "text": "4",
+          "trans": "第四段对话",
+          "box": {
+            "left": 72.048,
+            "top": 71.202,
+            "width": 1.311,
+            "height": 2.095
+          },
+          "words": [
+            {
+              "text": "4",
+              "cleanText": "4",
+              "box": {
+                "left": 72.048,
+                "top": 71.202,
+                "width": 1.311,
+                "height": 2.095
+              },
+              "phonetic": "/fɔː(r)/",
+              "trans": "四",
+              "audioId": "w_four",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "four"
+                ],
+                "formula": "桌子四条腿 four，稳稳站在地面上！",
+                "breakdown": "four 的发音是 /fɔː/，开始时上齿轻碰下唇。",
+                "actionChallenge": "数一数桌腿，说 four!",
+                "audio": "audio/mnemonics/u3_four.mp3"
+              }
+            }
+          ],
+          "id": "p55_s13",
+          "audioId": "s_u6_4b227777d4dd"
+        }
+      ]
+    },
+    {
+      "pageNumber": 52,
+      "pageIndex": 56,
+      "title": "Unit 6 - Let's do it!: My family tree",
+      "image": "pages/page_56.png",
+      "sentences": [
+        {
+          "text": "9 Look at the family tree and answer the questions.",
+          "trans": "9 看家谱，回答问题。",
+          "box": {
+            "left": 11.081,
+            "top": 10.265,
+            "width": 66.166,
+            "height": 6.175
+          },
+          "words": [
+            {
+              "text": "9",
+              "cleanText": "9",
+              "box": {
+                "left": 11.081,
+                "top": 10.409,
+                "width": 1.821,
+                "height": 2.909
+              },
+              "phonetic": "/naɪn/",
+              "trans": "九",
+              "audioId": "w_nine",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "nine"
+                ],
+                "formula": "九颗星星 nine，夜空闪闪亮晶晶！",
+                "breakdown": "nine 中 i 发 /aɪ/，末尾 e 不发音。",
+                "actionChallenge": "画九颗星星，说 nine!",
+                "audio": "audio/mnemonics/u3_nine.mp3"
+              }
+            },
+            {
+              "text": "Look",
+              "cleanText": "Look",
+              "box": {
+                "left": 16.215,
+                "top": 10.46,
+                "width": 7.638,
+                "height": 3.091
+              },
+              "phonetic": "/lʊk/",
+              "trans": "看",
+              "audioId": "w_look",
+              "mnemonic": {
+                "type": "shape",
+                "syllables": [
+                  "look"
+                ],
+                "formula": "两只大眼 oo 眨，看到好东西就 look look look！",
+                "breakdown": "中间两个圆圆的字母 oo，就是一双明亮的大眼睛！",
+                "actionChallenge": "双手比出望远镜看远方，大声喊三遍 look！",
+                "audio": "audio/mnemonics/look.mp3"
+              }
+            },
+            {
+              "text": "at",
+              "cleanText": "at",
+              "box": {
+                "left": 24.511,
+                "top": 10.46,
+                "width": 3.452,
+                "height": 3.091
+              },
+              "phonetic": "/æt/",
+              "trans": "在；朝；看（look at）",
+              "audioId": "w_u2_at",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "at"
+                ],
+                "formula": "眼睛朝向一个点，look at 看着它。",
+                "breakdown": "at 常表示在某个点或朝向某处。课本里的 look at 要一起记，表示看着。",
+                "actionChallenge": "指向课本，说 Look at the book。",
+                "audio": "audio/mnemonics/full_at_b1d6b91b.mp3"
+              }
+            },
+            {
+              "text": "the",
+              "cleanText": "the",
+              "box": {
+                "left": 28.621,
+                "top": 10.46,
+                "width": 5.219,
+                "height": 3.091
+              },
+              "phonetic": "/ðə/",
+              "trans": "这；那（定冠词）",
+              "audioId": "w_the",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "the"
+                ],
+                "formula": "大家知道是哪一个，the 来帮你指清楚。",
+                "breakdown": "the 是定冠词，指双方知道或已提到的事物。the song 是这首歌，不是随便一首歌；元音音素前常读 /ði/，辅音音素前常读 /ðə/。",
+                "actionChallenge": "指着正在唱的那首歌，说 the song。",
+                "audio": "audio/mnemonics/full_the_b9776d7d.mp3"
+              }
+            },
+            {
+              "text": "family",
+              "cleanText": "family",
+              "box": {
+                "left": 34.498,
+                "top": 10.46,
+                "width": 10.143,
+                "height": 3.091
+              },
+              "phonetic": "/ˈfæməli/",
+              "trans": "家庭；家人",
+              "audioId": "w_u6_family",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "fam",
+                  "i",
+                  "ly"
+                ],
+                "formula": "family 家人聚一起，相互关心多温暖。",
+                "breakdown": "family 表示家庭、家人，重音在前；Meet my family 是认识我的家人。family tree 是家谱。",
+                "actionChallenge": "指向家人的照片，说 my family。",
+                "audio": "audio/mnemonics/full_family_d34a569a.mp3"
+              }
+            },
+            {
+              "text": "tree",
+              "cleanText": "tree",
+              "box": {
+                "left": 45.3,
+                "top": 10.46,
+                "width": 6.289,
+                "height": 3.091
+              },
+              "phonetic": "/triː/",
+              "trans": "树；family tree 指家谱",
+              "audioId": "w_u6_tree",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "tree"
+                ],
+                "formula": "tree 大树有分枝，family tree 家谱像树枝。",
+                "breakdown": "tree 表示树，ee 发 /iː/；family tree 是家谱，用连线显示家庭成员的关系，不是一棵真的树。",
+                "actionChallenge": "沿着课本家谱连线认人，说 family tree。",
+                "audio": "audio/mnemonics/full_tree_dc9c5edb.mp3"
+              }
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 52.247,
+                "top": 10.46,
+                "width": 6.208,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "and"
+                ],
+                "formula": "你 and 我，好朋友手牵手！",
+                "breakdown": "and 就像两只握在一起的手，把两个好朋友连在一起！",
+                "actionChallenge": "伸出双手握一握，大声说 and！",
+                "audio": "audio/mnemonics/and.mp3"
+              }
+            },
+            {
+              "text": "answer",
+              "cleanText": "answer",
+              "box": {
+                "left": 59.113,
+                "top": 10.46,
+                "width": 11.599,
+                "height": 3.091
+              },
+              "phonetic": "/ˈɑːnsə(r)/",
+              "trans": "回答",
+              "audioId": "w_answer",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "an",
+                  "swer"
+                ],
+                "formula": "你来 ask 我来 answer，一问一答好搭档。",
+                "breakdown": "answer 表示回答，也可以表示答案。字母 w 不发音；Ask and answer 是问一问、答一答。",
+                "actionChallenge": "朋友问 What's your name? 用 I'm 加名字回答。",
+                "audio": "audio/mnemonics/full_answer_0db52f40.mp3"
+              }
+            },
+            {
+              "text": "the",
+              "cleanText": "the",
+              "box": {
+                "left": 71.37,
+                "top": 10.46,
+                "width": 5.219,
+                "height": 3.091
+              },
+              "phonetic": "/ðə/",
+              "trans": "这；那（定冠词）",
+              "audioId": "w_the",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "the"
+                ],
+                "formula": "大家知道是哪一个，the 来帮你指清楚。",
+                "breakdown": "the 是定冠词，指双方知道或已提到的事物。the song 是这首歌，不是随便一首歌；元音音素前常读 /ði/，辅音音素前常读 /ðə/。",
+                "actionChallenge": "指着正在唱的那首歌，说 the song。",
+                "audio": "audio/mnemonics/full_the_b9776d7d.mp3"
+              }
+            },
+            {
+              "text": "questions.",
+              "cleanText": "questions",
+              "box": {
+                "left": 16.215,
+                "top": 13.349,
+                "width": 15.343,
+                "height": 3.091
+              },
+              "phonetic": "/ˈkwestʃənz/",
+              "trans": "问题（复数）",
+              "audioId": "w_u6_questions",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "ques",
+                  "tions"
+                ],
+                "formula": "question 一个问题，questions 多个一起答。",
+                "breakdown": "questions 是 question 的复数，Answer the questions 是回答问题。重音在前，结尾 s 发 /z/。",
+                "actionChallenge": "指向家谱下面的五个问题，说 questions。",
+                "audio": "audio/mnemonics/full_questions_17d5efa6.mp3"
+              }
+            }
+          ],
+          "id": "p56_s0",
+          "audioId": "s_u6_a806226d3ab6"
+        },
+        {
+          "text": "Peter",
+          "trans": "彼得",
+          "box": {
+            "left": 30.537,
+            "top": 22.8,
+            "width": 6.595,
+            "height": 2.636
+          },
+          "words": [
+            {
+              "text": "Peter",
+              "cleanText": "Peter",
+              "box": {
+                "left": 30.537,
+                "top": 22.8,
+                "width": 6.595,
+                "height": 2.636
+              },
+              "phonetic": "/ˈpiːtə(r)/",
+              "trans": "彼得（人名）",
+              "audioId": "w_u6_peter",
+              "mnemonic": {
+                "type": "name",
+                "syllables": [
+                  "Peter"
+                ],
+                "formula": "Peter 是彼得，把名字和人物连起来记。",
+                "breakdown": "Peter 是家谱中的人物名字。作为名字首字母大写；拼音名字不用英语普通单词的拼读规则硬拆。",
+                "actionChallenge": "找到课本里对应的人物或名字，指着它读 Peter。",
+                "audio": "audio/mnemonics/full_peter_026ad9b1.mp3"
+              }
+            }
+          ],
+          "id": "p56_s1",
+          "audioId": "s_u6_ea72c7959429"
+        },
+        {
+          "text": "Anna",
+          "trans": "安娜",
+          "box": {
+            "left": 46.716,
+            "top": 22.517,
+            "width": 6.655,
+            "height": 2.716
+          },
+          "words": [
+            {
+              "text": "Anna",
+              "cleanText": "Anna",
+              "box": {
+                "left": 46.716,
+                "top": 22.517,
+                "width": 6.655,
+                "height": 2.716
+              },
+              "phonetic": "/ˈænə/",
+              "trans": "安娜（人名）",
+              "audioId": "w_u6_anna",
+              "mnemonic": {
+                "type": "name",
+                "syllables": [
+                  "Anna"
+                ],
+                "formula": "Anna 是安娜，把名字和人物连起来记。",
+                "breakdown": "Anna 是家谱中的人物名字。作为名字首字母大写；拼音名字不用英语普通单词的拼读规则硬拆。",
+                "actionChallenge": "找到课本里对应的人物或名字，指着它读 Anna。",
+                "audio": "audio/mnemonics/full_anna_55579b55.mp3"
+              }
+            }
+          ],
+          "id": "p56_s2",
+          "audioId": "s_u6_bf4fccd61625"
+        },
+        {
+          "text": "Lucy",
+          "trans": "露西",
+          "box": {
+            "left": 16.821,
+            "top": 33.395,
+            "width": 5.966,
+            "height": 2.629
+          },
+          "words": [
+            {
+              "text": "Lucy",
+              "cleanText": "Lucy",
+              "box": {
+                "left": 16.821,
+                "top": 33.395,
+                "width": 5.966,
+                "height": 2.629
+              },
+              "phonetic": "/ˈluːsi/",
+              "trans": "露西（人名）",
+              "audioId": "w_u6_lucy",
+              "mnemonic": {
+                "type": "name",
+                "syllables": [
+                  "Lucy"
+                ],
+                "formula": "Lucy 是露西，把名字和人物连起来记。",
+                "breakdown": "Lucy 是家谱中的人物名字。作为名字首字母大写；拼音名字不用英语普通单词的拼读规则硬拆。",
+                "actionChallenge": "找到课本里对应的人物或名字，指着它读 Lucy。",
+                "audio": "audio/mnemonics/full_lucy_dc99e9aa.mp3"
+              }
+            }
+          ],
+          "id": "p56_s3",
+          "audioId": "s_u6_a3fa95a3b95d"
+        },
+        {
+          "text": "Ben",
+          "trans": "本",
+          "box": {
+            "left": 33.273,
+            "top": 33.579,
+            "width": 4.843,
+            "height": 2.615
+          },
+          "words": [
+            {
+              "text": "Ben",
+              "cleanText": "Ben",
+              "box": {
+                "left": 33.273,
+                "top": 33.579,
+                "width": 4.843,
+                "height": 2.615
+              },
+              "phonetic": "/ben/",
+              "trans": "本（人名）",
+              "audioId": "w_u6_ben",
+              "mnemonic": {
+                "type": "name",
+                "syllables": [
+                  "Ben"
+                ],
+                "formula": "Ben 是本，把名字和人物连起来记。",
+                "breakdown": "Ben 是家谱中的人物名字。作为名字首字母大写；拼音名字不用英语普通单词的拼读规则硬拆。",
+                "actionChallenge": "找到课本里对应的人物或名字，指着它读 Ben。",
+                "audio": "audio/mnemonics/full_ben_6700869c.mp3"
+              }
+            }
+          ],
+          "id": "p56_s4",
+          "audioId": "s_u6_030d756286e5"
+        },
+        {
+          "text": "Emma",
+          "trans": "艾玛",
+          "box": {
+            "left": 44.823,
+            "top": 33.536,
+            "width": 7.715,
+            "height": 2.65
+          },
+          "words": [
+            {
+              "text": "Emma",
+              "cleanText": "Emma",
+              "box": {
+                "left": 44.823,
+                "top": 33.536,
+                "width": 7.715,
+                "height": 2.65
+              },
+              "phonetic": "/ˈemə/",
+              "trans": "艾玛（人名）",
+              "audioId": "w_u6_emma",
+              "mnemonic": {
+                "type": "name",
+                "syllables": [
+                  "Emma"
+                ],
+                "formula": "Emma 是艾玛，把名字和人物连起来记。",
+                "breakdown": "Emma 是家谱中的人物名字。作为名字首字母大写；拼音名字不用英语普通单词的拼读规则硬拆。",
+                "actionChallenge": "找到课本里对应的人物或名字，指着它读 Emma。",
+                "audio": "audio/mnemonics/full_emma_f4aa0655.mp3"
+              }
+            }
+          ],
+          "id": "p56_s5",
+          "audioId": "s_u6_d9dacb3ee168"
+        },
+        {
+          "text": "Mike",
+          "trans": "迈克",
+          "box": {
+            "left": 60.361,
+            "top": 33.579,
+            "width": 6.279,
+            "height": 2.633
+          },
+          "words": [
+            {
+              "text": "Mike",
+              "cleanText": "Mike",
+              "box": {
+                "left": 60.361,
+                "top": 33.579,
+                "width": 6.279,
+                "height": 2.633
+              },
+              "phonetic": "/maɪk/",
+              "trans": "迈克（人名）",
+              "audioId": "w_u6_mike",
+              "mnemonic": {
+                "type": "name",
+                "syllables": [
+                  "Mike"
+                ],
+                "formula": "Mike 是迈克，把名字和人物连起来记。",
+                "breakdown": "Mike 是家谱中的人物名字。作为名字首字母大写；拼音名字不用英语普通单词的拼读规则硬拆。",
+                "actionChallenge": "找到课本里对应的人物或名字，指着它读 Mike。",
+                "audio": "audio/mnemonics/full_mike_64b4d0f4.mp3"
+              }
+            }
+          ],
+          "id": "p56_s6",
+          "audioId": "s_u6_9dc415325a95"
+        },
+        {
+          "text": "Lily",
+          "trans": "莉莉",
+          "box": {
+            "left": 25.284,
+            "top": 43.147,
+            "width": 4.527,
+            "height": 2.611
+          },
+          "words": [
+            {
+              "text": "Lily",
+              "cleanText": "Lily",
+              "box": {
+                "left": 25.284,
+                "top": 43.147,
+                "width": 4.527,
+                "height": 2.611
+              },
+              "phonetic": "/ˈlɪli/",
+              "trans": "莉莉（人名）",
+              "audioId": "w_u6_lily",
+              "mnemonic": {
+                "type": "name",
+                "syllables": [
+                  "Lily"
+                ],
+                "formula": "Lily 是莉莉，把名字和人物连起来记。",
+                "breakdown": "Lily 是家谱中的人物名字；这里不译成百合花。作为名字首字母大写；拼音名字不用英语普通单词的拼读规则硬拆。",
+                "actionChallenge": "找到课本里对应的人物或名字，指着它读 Lily。",
+                "audio": "audio/mnemonics/full_lily_40903c59.mp3"
+              }
+            }
+          ],
+          "id": "p56_s7",
+          "audioId": "s_u6_059f727ac7ff"
+        },
+        {
+          "text": "Tom",
+          "trans": "汤姆",
+          "box": {
+            "left": 40.541,
+            "top": 45.613,
+            "width": 5.641,
+            "height": 2.625
+          },
+          "words": [
+            {
+              "text": "Tom",
+              "cleanText": "Tom",
+              "box": {
+                "left": 40.541,
+                "top": 45.613,
+                "width": 5.641,
+                "height": 2.625
+              },
+              "phonetic": "/tɒm/",
+              "trans": "汤姆（人名）",
+              "audioId": "w_u6_tom",
+              "mnemonic": {
+                "type": "name",
+                "syllables": [
+                  "Tom"
+                ],
+                "formula": "Tom 是汤姆，把名字和人物连起来记。",
+                "breakdown": "Tom 是家谱中的人物名字。作为名字首字母大写；拼音名字不用英语普通单词的拼读规则硬拆。",
+                "actionChallenge": "找到课本里对应的人物或名字，指着它读 Tom。",
+                "audio": "audio/mnemonics/full_tom_e1608f75.mp3"
+              }
+            }
+          ],
+          "id": "p56_s8",
+          "audioId": "s_u6_81f3bf42a93c"
+        },
+        {
+          "text": "Sam",
+          "trans": "萨姆",
+          "box": {
+            "left": 56.106,
+            "top": 45.121,
+            "width": 5.325,
+            "height": 2.621
+          },
+          "words": [
+            {
+              "text": "Sam",
+              "cleanText": "Sam",
+              "box": {
+                "left": 56.106,
+                "top": 45.121,
+                "width": 5.325,
+                "height": 2.621
+              },
+              "phonetic": "/sæm/",
+              "trans": "萨姆（人名）",
+              "audioId": "w_u6_sam",
+              "mnemonic": {
+                "type": "name",
+                "syllables": [
+                  "Sam"
+                ],
+                "formula": "Sam 是萨姆，把名字和人物连起来记。",
+                "breakdown": "Sam 是家谱中的人物名字。作为名字首字母大写；拼音名字不用英语普通单词的拼读规则硬拆。",
+                "actionChallenge": "找到课本里对应的人物或名字，指着它读 Sam。",
+                "audio": "audio/mnemonics/full_sam_e96e02d8.mp3"
+              }
+            }
+          ],
+          "id": "p56_s9",
+          "audioId": "s_u6_4ecde249d747"
+        },
+        {
+          "text": "1. Who is Lily's grandma?",
+          "trans": "1. 谁是莉莉的奶奶？",
+          "box": {
+            "left": 20.96,
+            "top": 53.838,
+            "width": 31.905,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "1.",
+              "cleanText": "1",
+              "box": {
+                "left": 20.96,
+                "top": 53.838,
+                "width": 1.199,
+                "height": 2.471
+              },
+              "phonetic": "/wʌn/",
+              "trans": "一",
+              "audioId": "w_one",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "one"
+                ],
+                "formula": "一根手指 one，一个太阳挂天边！",
+                "breakdown": "one 的发音是 /wʌn/，用一根手指把声音和数量连起来。",
+                "actionChallenge": "伸出一根手指，说 one!",
+                "audio": "audio/mnemonics/u3_one.mp3"
+              }
+            },
+            {
+              "text": "Who",
+              "cleanText": "Who",
+              "box": {
+                "left": 24.094,
+                "top": 53.838,
+                "width": 5.873,
+                "height": 2.471
+              },
+              "phonetic": "/huː/",
+              "trans": "谁",
+              "audioId": "w_u6_who",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "who"
+                ],
+                "formula": "问人是谁用 who，看图认人说一说。",
+                "breakdown": "who 表示谁，wh 在这里发 /h/，o 发 /uː/；Who is this? 是这是谁。",
+                "actionChallenge": "指向一个人物图片，问 Who is this?",
+                "audio": "audio/mnemonics/full_who_6ed03371.mp3"
+              }
+            },
+            {
+              "text": "is",
+              "cleanText": "is",
+              "box": {
+                "left": 30.665,
+                "top": 53.838,
+                "width": 1.914,
+                "height": 2.471
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "is"
+                ],
+                "formula": "短小精悍最神奇，它就是一个小词 is！",
+                "breakdown": "字母 i 发短元音 /ɪ/，加 s 发 /z/，又快又干脆！",
+                "actionChallenge": "点点头表示赞同，说 is！",
+                "audio": "audio/mnemonics/is.mp3"
+              }
+            },
+            {
+              "text": "Lily's",
+              "cleanText": "Lily's",
+              "box": {
+                "left": 33.275,
+                "top": 53.838,
+                "width": 5.884,
+                "height": 2.471
+              },
+              "phonetic": "/ˈlɪliz/",
+              "trans": "莉莉的",
+              "audioId": "w_u6_lilys",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "Lily",
+                  "'s"
+                ],
+                "formula": "Lily 加上撇号 s，Lily's grandma 莉莉的奶奶。",
+                "breakdown": "Lily's 在这里表示莉莉的，撇号 s 表示所属关系，不是 is 的缩写。",
+                "actionChallenge": "指出家谱中莉莉的奶奶，说 Lily's grandma。",
+                "audio": "audio/mnemonics/full_lily_s_c2104963.mp3"
+              }
+            },
+            {
+              "text": "grandma?",
+              "cleanText": "grandma",
+              "box": {
+                "left": 39.856,
+                "top": 53.838,
+                "width": 11.728,
+                "height": 2.471
+              },
+              "phonetic": "/ˈɡrænmɑː/",
+              "trans": "奶奶；外婆",
+              "audioId": "w_u6_grandma",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "grand",
+                  "ma"
+                ],
+                "formula": "grand 加 ma，grandma 奶奶或外婆。",
+                "breakdown": "grandma 是对祖母或外祖母的亲切称呼，较正式的词是 grandmother，英语不区分父系和母系。",
+                "actionChallenge": "看着课本中的长辈，说 Grandma。",
+                "audio": "audio/mnemonics/full_grandma_ba8d3e6a.mp3"
+              }
+            }
+          ],
+          "id": "p56_s10",
+          "audioId": "s_u6_892d186a19bf"
+        },
+        {
+          "text": "2. Who is Mike's sister?",
+          "trans": "2. 谁是迈克的姐妹？",
+          "box": {
+            "left": 20.96,
+            "top": 57.073,
+            "width": 28.191,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "2.",
+              "cleanText": "2",
+              "box": {
+                "left": 20.96,
+                "top": 57.073,
+                "width": 1.554,
+                "height": 2.471
+              },
+              "phonetic": "/tuː/",
+              "trans": "二",
+              "audioId": "w_two",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "two"
+                ],
+                "formula": "两只眼睛 two，两只耳朵听一听！",
+                "breakdown": "two 中的 w 不发音，结尾发 /uː/。",
+                "actionChallenge": "伸出两根手指，说 two!",
+                "audio": "audio/mnemonics/u3_two.mp3"
+              }
+            },
+            {
+              "text": "Who",
+              "cleanText": "Who",
+              "box": {
+                "left": 24.094,
+                "top": 57.073,
+                "width": 5.873,
+                "height": 2.471
+              },
+              "phonetic": "/huː/",
+              "trans": "谁",
+              "audioId": "w_u6_who",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "who"
+                ],
+                "formula": "问人是谁用 who，看图认人说一说。",
+                "breakdown": "who 表示谁，wh 在这里发 /h/，o 发 /uː/；Who is this? 是这是谁。",
+                "actionChallenge": "指向一个人物图片，问 Who is this?",
+                "audio": "audio/mnemonics/full_who_6ed03371.mp3"
+              }
+            },
+            {
+              "text": "is",
+              "cleanText": "is",
+              "box": {
+                "left": 30.665,
+                "top": 57.073,
+                "width": 1.914,
+                "height": 2.471
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "is"
+                ],
+                "formula": "短小精悍最神奇，它就是一个小词 is！",
+                "breakdown": "字母 i 发短元音 /ɪ/，加 s 发 /z/，又快又干脆！",
+                "actionChallenge": "点点头表示赞同，说 is！",
+                "audio": "audio/mnemonics/is.mp3"
+              }
+            },
+            {
+              "text": "Mike's",
+              "cleanText": "Mike's",
+              "box": {
+                "left": 33.275,
+                "top": 57.073,
+                "width": 7.408,
+                "height": 2.471
+              },
+              "phonetic": "/maɪks/",
+              "trans": "迈克的",
+              "audioId": "w_u6_mikes",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "Mike",
+                  "'s"
+                ],
+                "formula": "Mike 加上撇号 s，Mike's sister 迈克的姐妹。",
+                "breakdown": "Mike's 表示迈克的，末尾 s 在 k 后读 /s/；不是 Mike is 的缩写。",
+                "actionChallenge": "沿家谱找迈克的姐妹，说 Mike's sister。",
+                "audio": "audio/mnemonics/full_mike_s_c80b5cc0.mp3"
+              }
+            },
+            {
+              "text": "sister?",
+              "cleanText": "sister",
+              "box": {
+                "left": 41.38,
+                "top": 57.073,
+                "width": 6.49,
+                "height": 2.471
+              },
+              "phonetic": "/ˈsɪstə(r)/",
+              "trans": "姐妹",
+              "audioId": "w_u6_sister",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "sis",
+                  "ter"
+                ],
+                "formula": "sister 姐妹是一家，姐姐妹妹都能叫。",
+                "breakdown": "sister 可以指姐姐或妹妹，不区分年龄，重音在前。This is my sister 是这是我的姐妹。",
+                "actionChallenge": "指向课本中的女孩，说 my sister。",
+                "audio": "audio/mnemonics/full_sister_1980d392.mp3"
+              }
+            }
+          ],
+          "id": "p56_s11",
+          "audioId": "s_u6_5d6edd60e560"
+        },
+        {
+          "text": "3. Who is Tom and Sam's mother?",
+          "trans": "3. 谁是汤姆和萨姆的妈妈？",
+          "box": {
+            "left": 20.96,
+            "top": 60.308,
+            "width": 42.343,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "3.",
+              "cleanText": "3",
+              "box": {
+                "left": 20.96,
+                "top": 60.308,
+                "width": 1.554,
+                "height": 2.471
+              },
+              "phonetic": "/θriː/",
+              "trans": "三",
+              "audioId": "w_three",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "three"
+                ],
+                "formula": "三片花瓣 three，小花开得真美丽！",
+                "breakdown": "three 中的 th 发 /θ/，舌尖轻轻放在上下齿之间。",
+                "actionChallenge": "伸出三根手指，说 three!",
+                "audio": "audio/mnemonics/u3_three.mp3"
+              }
+            },
+            {
+              "text": "Who",
+              "cleanText": "Who",
+              "box": {
+                "left": 24.094,
+                "top": 60.308,
+                "width": 5.873,
+                "height": 2.471
+              },
+              "phonetic": "/huː/",
+              "trans": "谁",
+              "audioId": "w_u6_who",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "who"
+                ],
+                "formula": "问人是谁用 who，看图认人说一说。",
+                "breakdown": "who 表示谁，wh 在这里发 /h/，o 发 /uː/；Who is this? 是这是谁。",
+                "actionChallenge": "指向一个人物图片，问 Who is this?",
+                "audio": "audio/mnemonics/full_who_6ed03371.mp3"
+              }
+            },
+            {
+              "text": "is",
+              "cleanText": "is",
+              "box": {
+                "left": 30.665,
+                "top": 60.308,
+                "width": 1.914,
+                "height": 2.471
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "is"
+                ],
+                "formula": "短小精悍最神奇，它就是一个小词 is！",
+                "breakdown": "字母 i 发短元音 /ɪ/，加 s 发 /z/，又快又干脆！",
+                "actionChallenge": "点点头表示赞同，说 is！",
+                "audio": "audio/mnemonics/is.mp3"
+              }
+            },
+            {
+              "text": "Tom",
+              "cleanText": "Tom",
+              "box": {
+                "left": 33.275,
+                "top": 60.308,
+                "width": 5.27,
+                "height": 2.471
+              },
+              "phonetic": "/tɒm/",
+              "trans": "汤姆（人名）",
+              "audioId": "w_u6_tom",
+              "mnemonic": {
+                "type": "name",
+                "syllables": [
+                  "Tom"
+                ],
+                "formula": "Tom 是汤姆，把名字和人物连起来记。",
+                "breakdown": "Tom 是家谱中的人物名字。作为名字首字母大写；拼音名字不用英语普通单词的拼读规则硬拆。",
+                "actionChallenge": "找到课本里对应的人物或名字，指着它读 Tom。",
+                "audio": "audio/mnemonics/full_tom_e1608f75.mp3"
+              }
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 39.242,
+                "top": 60.308,
+                "width": 4.987,
+                "height": 2.471
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "and"
+                ],
+                "formula": "你 and 我，好朋友手牵手！",
+                "breakdown": "and 就像两只握在一起的手，把两个好朋友连在一起！",
+                "actionChallenge": "伸出双手握一握，大声说 and！",
+                "audio": "audio/mnemonics/and.mp3"
+              }
+            },
+            {
+              "text": "Sam's",
+              "cleanText": "Sam's",
+              "box": {
+                "left": 44.926,
+                "top": 60.308,
+                "width": 7.288,
+                "height": 2.471
+              },
+              "phonetic": "/sæmz/",
+              "trans": "萨姆的",
+              "audioId": "w_u6_sams",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "Sam",
+                  "'s"
+                ],
+                "formula": "Sam 加上撇号 s，Tom and Sam's mother 两人的妈妈。",
+                "breakdown": "Sam's 表示萨姆的；Tom and Sam's mother 中最后一个人名加撇号 s，表示两人共同的妈妈。",
+                "actionChallenge": "沿家谱找到汤姆和萨姆共同的妈妈。",
+                "audio": "audio/mnemonics/full_sam_s_312aac9d.mp3"
+              }
+            },
+            {
+              "text": "mother?",
+              "cleanText": "mother",
+              "box": {
+                "left": 52.911,
+                "top": 60.308,
+                "width": 9.112,
+                "height": 2.471
+              },
+              "phonetic": "/ˈmʌðə(r)/",
+              "trans": "母亲",
+              "audioId": "w_u6_mother",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "moth",
+                  "er"
+                ],
+                "formula": "mother 母亲，mum 妈妈，同一个人两种叫法。",
+                "breakdown": "mother 表示母亲，比 mum 正式；th 发有声 /ð/，o 在这里发 /ʌ/。",
+                "actionChallenge": "看着家庭照片，说 my mother。",
+                "audio": "audio/mnemonics/full_mother_cf0622ef.mp3"
+              }
+            }
+          ],
+          "id": "p56_s12",
+          "audioId": "s_u6_e2f4ddfc4536"
+        },
+        {
+          "text": "4. Who is Tom's brother?",
+          "trans": "4. 谁是汤姆的兄弟？",
+          "box": {
+            "left": 20.96,
+            "top": 63.543,
+            "width": 30.389,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "4.",
+              "cleanText": "4",
+              "box": {
+                "left": 20.96,
+                "top": 63.543,
+                "width": 1.554,
+                "height": 2.471
+              },
+              "phonetic": "/fɔː(r)/",
+              "trans": "四",
+              "audioId": "w_four",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "four"
+                ],
+                "formula": "桌子四条腿 four，稳稳站在地面上！",
+                "breakdown": "four 的发音是 /fɔː/，开始时上齿轻碰下唇。",
+                "actionChallenge": "数一数桌腿，说 four!",
+                "audio": "audio/mnemonics/u3_four.mp3"
+              }
+            },
+            {
+              "text": "Who",
+              "cleanText": "Who",
+              "box": {
+                "left": 24.094,
+                "top": 63.543,
+                "width": 5.873,
+                "height": 2.471
+              },
+              "phonetic": "/huː/",
+              "trans": "谁",
+              "audioId": "w_u6_who",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "who"
+                ],
+                "formula": "问人是谁用 who，看图认人说一说。",
+                "breakdown": "who 表示谁，wh 在这里发 /h/，o 发 /uː/；Who is this? 是这是谁。",
+                "actionChallenge": "指向一个人物图片，问 Who is this?",
+                "audio": "audio/mnemonics/full_who_6ed03371.mp3"
+              }
+            },
+            {
+              "text": "is",
+              "cleanText": "is",
+              "box": {
+                "left": 30.665,
+                "top": 63.543,
+                "width": 1.914,
+                "height": 2.471
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "is"
+                ],
+                "formula": "短小精悍最神奇，它就是一个小词 is！",
+                "breakdown": "字母 i 发短元音 /ɪ/，加 s 发 /z/，又快又干脆！",
+                "actionChallenge": "点点头表示赞同，说 is！",
+                "audio": "audio/mnemonics/is.mp3"
+              }
+            },
+            {
+              "text": "Tom's",
+              "cleanText": "Tom's",
+              "box": {
+                "left": 33.275,
+                "top": 63.543,
+                "width": 6.858,
+                "height": 2.471
+              },
+              "phonetic": "/tɒmz/",
+              "trans": "汤姆的",
+              "audioId": "w_u6_toms",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "Tom",
+                  "'s"
+                ],
+                "formula": "Tom 加上撇号 s，Tom's brother 汤姆的兄弟。",
+                "breakdown": "Tom's 表示汤姆的，撇号 s 表示所属，末尾 s 发 /z/；不是 Tom is 的缩写。",
+                "actionChallenge": "沿家谱找到汤姆的兄弟，说 Tom's brother。",
+                "audio": "audio/mnemonics/full_tom_s_86bf36da.mp3"
+              }
+            },
+            {
+              "text": "brother?",
+              "cleanText": "brother",
+              "box": {
+                "left": 40.831,
+                "top": 63.543,
+                "width": 9.237,
+                "height": 2.471
+              },
+              "phonetic": "/ˈbrʌðə(r)/",
+              "trans": "兄弟",
+              "audioId": "w_u6_brother",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "broth",
+                  "er"
+                ],
+                "formula": "brother 兄弟是一家，哥哥弟弟都能叫。",
+                "breakdown": "brother 可以指哥哥或弟弟，不区分年龄；th 发有声 /ð/，不要读成 /s/。",
+                "actionChallenge": "指向课本中的男孩，说 my brother。",
+                "audio": "audio/mnemonics/full_brother_0b4bd77c.mp3"
+              }
+            }
+          ],
+          "id": "p56_s13",
+          "audioId": "s_u6_d376183bbb28"
+        },
+        {
+          "text": "5. Who is Lily's uncle?",
+          "trans": "5. 谁是莉莉的叔叔？",
+          "box": {
+            "left": 20.96,
+            "top": 66.778,
+            "width": 27.142,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "5.",
+              "cleanText": "5",
+              "box": {
+                "left": 20.96,
+                "top": 66.778,
+                "width": 1.554,
+                "height": 2.471
+              },
+              "phonetic": "/faɪv/",
+              "trans": "五",
+              "audioId": "w_five",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "five"
+                ],
+                "formula": "五根手指 five，伸出小手打招呼！",
+                "breakdown": "five 中 i 发 /aɪ/，末尾 e 不发音。",
+                "actionChallenge": "张开五根手指，说 five!",
+                "audio": "audio/mnemonics/u3_five.mp3"
+              }
+            },
+            {
+              "text": "Who",
+              "cleanText": "Who",
+              "box": {
+                "left": 24.094,
+                "top": 66.778,
+                "width": 5.873,
+                "height": 2.471
+              },
+              "phonetic": "/huː/",
+              "trans": "谁",
+              "audioId": "w_u6_who",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "who"
+                ],
+                "formula": "问人是谁用 who，看图认人说一说。",
+                "breakdown": "who 表示谁，wh 在这里发 /h/，o 发 /uː/；Who is this? 是这是谁。",
+                "actionChallenge": "指向一个人物图片，问 Who is this?",
+                "audio": "audio/mnemonics/full_who_6ed03371.mp3"
+              }
+            },
+            {
+              "text": "is",
+              "cleanText": "is",
+              "box": {
+                "left": 30.665,
+                "top": 66.778,
+                "width": 1.914,
+                "height": 2.471
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "is"
+                ],
+                "formula": "短小精悍最神奇，它就是一个小词 is！",
+                "breakdown": "字母 i 发短元音 /ɪ/，加 s 发 /z/，又快又干脆！",
+                "actionChallenge": "点点头表示赞同，说 is！",
+                "audio": "audio/mnemonics/is.mp3"
+              }
+            },
+            {
+              "text": "Lily's",
+              "cleanText": "Lily's",
+              "box": {
+                "left": 33.275,
+                "top": 66.778,
+                "width": 5.884,
+                "height": 2.471
+              },
+              "phonetic": "/ˈlɪliz/",
+              "trans": "莉莉的",
+              "audioId": "w_u6_lilys",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "Lily",
+                  "'s"
+                ],
+                "formula": "Lily 加上撇号 s，Lily's grandma 莉莉的奶奶。",
+                "breakdown": "Lily's 在这里表示莉莉的，撇号 s 表示所属关系，不是 is 的缩写。",
+                "actionChallenge": "指出家谱中莉莉的奶奶，说 Lily's grandma。",
+                "audio": "audio/mnemonics/full_lily_s_c2104963.mp3"
+              }
+            },
+            {
+              "text": "uncle?",
+              "cleanText": "uncle",
+              "box": {
+                "left": 39.856,
+                "top": 66.778,
+                "width": 6.965,
+                "height": 2.471
+              },
+              "phonetic": "/ˈʌŋkl/",
+              "trans": "叔叔；伯伯；舅舅；姑父；姨父",
+              "audioId": "w_u6_uncle",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "un",
+                  "cle"
+                ],
+                "formula": "uncle 男性长辈，叔叔舅舅都能叫。",
+                "breakdown": "uncle 可指父母的兄弟，或父母姐妹的丈夫，英语一个词对应中文多种亲属称呼；u 发 /ʌ/。",
+                "actionChallenge": "找到故事中的男性长辈，说 Uncle。",
+                "audio": "audio/mnemonics/full_uncle_3107ea03.mp3"
+              }
+            }
+          ],
+          "id": "p56_s14",
+          "audioId": "s_u6_fccb3a9ca2ce"
+        },
+        {
+          "text": "10 Draw your family tree. Then work in pairs, point and say.",
+          "trans": "10 画出你的家谱，然后两人一组，指一指，说一说。",
+          "box": {
+            "left": 10.649,
+            "top": 72.269,
+            "width": 71.564,
+            "height": 6.196
+          },
+          "words": [
+            {
+              "text": "10",
+              "cleanText": "10",
+              "box": {
+                "left": 10.649,
+                "top": 72.413,
+                "width": 3.185,
+                "height": 2.909
+              },
+              "phonetic": "/ten/",
+              "trans": "十",
+              "audioId": "w_ten",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "ten"
+                ],
+                "formula": "两只小手 ten，十根手指全展开！",
+                "breakdown": "ten 中 e 发短音 /e/，与 pen 和 red 中的 e 相同。",
+                "actionChallenge": "展开双手十根手指，说 ten!",
+                "audio": "audio/mnemonics/u3_ten.mp3"
+              }
+            },
+            {
+              "text": "Draw",
+              "cleanText": "Draw",
+              "box": {
+                "left": 16.215,
+                "top": 72.676,
+                "width": 8.594,
+                "height": 3.091
+              },
+              "phonetic": "/drɔː/",
+              "trans": "画画",
+              "audioId": "w_draw",
+              "mnemonic": {
+                "type": "action",
+                "syllables": [
+                  "draw"
+                ],
+                "formula": "五彩画笔画天地，draw 出美丽新天地！",
+                "breakdown": "dr 像画笔在纸上沙沙滑行，aw 像画出了漂亮的彩虹！",
+                "actionChallenge": "手中像拿着神笔一样在空中划一道彩虹，喊 draw！",
+                "audio": "audio/mnemonics/draw.mp3"
+              }
+            },
+            {
+              "text": "your",
+              "cleanText": "your",
+              "box": {
+                "left": 25.466,
+                "top": 72.676,
+                "width": 7.106,
+                "height": 3.091
+              },
+              "phonetic": "/jɔː(r)/",
+              "trans": "你的",
+              "audioId": "w_your",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "your"
+                ],
+                "formula": "手指前方指向你，your 就是你的东西！",
+                "breakdown": "you (你) 加上 r，变成‘你的’！",
+                "actionChallenge": "伸出食指亲切指向面前，大声念 your！",
+                "audio": "audio/mnemonics/your.mp3"
+              }
+            },
+            {
+              "text": "family",
+              "cleanText": "family",
+              "box": {
+                "left": 33.23,
+                "top": 72.676,
+                "width": 10.143,
+                "height": 3.091
+              },
+              "phonetic": "/ˈfæməli/",
+              "trans": "家庭；家人",
+              "audioId": "w_u6_family",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "fam",
+                  "i",
+                  "ly"
+                ],
+                "formula": "family 家人聚一起，相互关心多温暖。",
+                "breakdown": "family 表示家庭、家人，重音在前；Meet my family 是认识我的家人。family tree 是家谱。",
+                "actionChallenge": "指向家人的照片，说 my family。",
+                "audio": "audio/mnemonics/full_family_d34a569a.mp3"
+              }
+            },
+            {
+              "text": "tree.",
+              "cleanText": "tree",
+              "box": {
+                "left": 44.032,
+                "top": 72.676,
+                "width": 6.289,
+                "height": 3.091
+              },
+              "phonetic": "/triː/",
+              "trans": "树；family tree 指家谱",
+              "audioId": "w_u6_tree",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "tree"
+                ],
+                "formula": "tree 大树有分枝，family tree 家谱像树枝。",
+                "breakdown": "tree 表示树，ee 发 /iː/；family tree 是家谱，用连线显示家庭成员的关系，不是一棵真的树。",
+                "actionChallenge": "沿着课本家谱连线认人，说 family tree。",
+                "audio": "audio/mnemonics/full_tree_dc9c5edb.mp3"
+              }
+            },
+            {
+              "text": "Then",
+              "cleanText": "Then",
+              "box": {
+                "left": 51.977,
+                "top": 72.676,
+                "width": 7.728,
+                "height": 3.091
+              },
+              "phonetic": "/ðen/",
+              "trans": "然后",
+              "audioId": "w_then",
+              "mnemonic": {
+                "type": "story",
+                "syllables": [
+                  "then"
+                ],
+                "formula": "一步一步往前走，then 接着看下一步！",
+                "breakdown": "th 发咬舌音，en 像排队一个接一个往前走！",
+                "actionChallenge": "用双手做出一步一步前进的走动动作，说 then！",
+                "audio": "audio/mnemonics/then.mp3"
+              }
+            },
+            {
+              "text": "work",
+              "cleanText": "work",
+              "box": {
+                "left": 60.364,
+                "top": 72.676,
+                "width": 8.001,
+                "height": 3.091
+              },
+              "phonetic": "/wɜːk/",
+              "trans": "练习",
+              "audioId": "w_work",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "work"
+                ],
+                "formula": "一起 work 练一练，in pairs 两人相互帮。",
+                "breakdown": "work 可以表示工作、练习。课本的 Work in pairs 是两人一组练习，不是要小朋友去上班。",
+                "actionChallenge": "找个伙伴一起读一句课文，说 Work in pairs。",
+                "audio": "audio/mnemonics/full_work_00e13ed7.mp3"
+              }
+            },
+            {
+              "text": "in",
+              "cleanText": "in",
+              "box": {
+                "left": 69.022,
+                "top": 72.676,
+                "width": 2.931,
+                "height": 3.091
+              },
+              "phonetic": "/ɪn/",
+              "trans": "在……中",
+              "audioId": "w_in",
+              "mnemonic": {
+                "type": "shape",
+                "syllables": [
+                  "in"
+                ],
+                "formula": "小点跳进门，走到 in 里面！",
+                "breakdown": "字母 i 的小圆点，正好装进 n 这个像小拱门一样的空间里！",
+                "actionChallenge": "左手握成小洞，右手手指插进去，说 in！",
+                "audio": "audio/mnemonics/in.mp3"
+              }
+            },
+            {
+              "text": "pairs,",
+              "cleanText": "pairs",
+              "box": {
+                "left": 72.611,
+                "top": 72.676,
+                "width": 7.946,
+                "height": 3.091
+              },
+              "phonetic": "/peəz/",
+              "trans": "搭档",
+              "audioId": "w_pairs",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "pairs"
+                ],
+                "formula": "两个一组 pairs，结成搭档练起来。",
+                "breakdown": "pair 表示一对，pairs 是复数。Work in pairs 是两人一组练习，不能把 pairs 当作单个人。",
+                "actionChallenge": "找一个伙伴，说 Work in pairs。",
+                "audio": "audio/mnemonics/full_pairs_fb095624.mp3"
+              }
+            },
+            {
+              "text": "point",
+              "cleanText": "point",
+              "box": {
+                "left": 16.215,
+                "top": 75.374,
+                "width": 8.39,
+                "height": 3.091
+              },
+              "phonetic": "/pɔɪnt/",
+              "trans": "指",
+              "audioId": "w_point",
+              "mnemonic": {
+                "type": "shape",
+                "syllables": [
+                  "point"
+                ],
+                "formula": "伸出食指指一点，point 瞄准大目标！",
+                "breakdown": "字母 i 头顶上有一个小实心点，正对应伸出的食指尖！",
+                "actionChallenge": "伸出右手食指笔直指向前方，喊出 point！",
+                "audio": "audio/mnemonics/point.mp3"
+              }
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 25.262,
+                "top": 75.374,
+                "width": 6.208,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "and"
+                ],
+                "formula": "你 and 我，好朋友手牵手！",
+                "breakdown": "and 就像两只握在一起的手，把两个好朋友连在一起！",
+                "actionChallenge": "伸出双手握一握，大声说 and！",
+                "audio": "audio/mnemonics/and.mp3"
+              }
+            },
+            {
+              "text": "say.",
+              "cleanText": "say",
+              "box": {
+                "left": 32.128,
+                "top": 75.374,
+                "width": 5.41,
+                "height": 3.091
+              },
+              "phonetic": "/seɪ/",
+              "trans": "说出",
+              "audioId": "w_say",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "say"
+                ],
+                "formula": "把话 say 说出来，ay 发音记起来。",
+                "breakdown": "say 表示说，强调说出的内容。Say hello 是说你好；ay 发 /eɪ/，与 day 的韵尾相同。",
+                "actionChallenge": "说 Hello，再说 Say hello。",
+                "audio": "audio/mnemonics/full_say_a0b967fc.mp3"
+              }
+            }
+          ],
+          "id": "p56_s15",
+          "audioId": "s_u6_903b0fb7ea01"
+        },
+        {
+          "text": "Who's this?",
+          "trans": "这是谁？",
+          "box": {
+            "left": 18.607,
+            "top": 80.208,
+            "width": 11.741,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "Who's",
+              "cleanText": "Who's",
+              "box": {
+                "left": 18.607,
+                "top": 80.208,
+                "width": 6.244,
+                "height": 2.536
+              },
+              "phonetic": "/huːz/",
+              "trans": "是谁（who is 的缩写）",
+              "audioId": "w_u6_whos",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "who",
+                  "'s"
+                ],
+                "formula": "who 和 is 缩一起，Who's this 问是谁。",
+                "breakdown": "who's 在本课是 who is 的缩写，撇号代替省略的 i；不要与表示谁的的 whose 混淆。",
+                "actionChallenge": "指向课本人物，问 Who's this?",
+                "audio": "audio/mnemonics/full_who_s_9514f4d7.mp3"
+              }
+            },
+            {
+              "text": "this?",
+              "cleanText": "this",
+              "box": {
+                "left": 25.562,
+                "top": 80.208,
+                "width": 3.804,
+                "height": 2.536
+              },
+              "phonetic": "/ðɪs/",
+              "trans": "这",
+              "audioId": "w_this",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "this"
+                ],
+                "formula": "近处这个 this，手指身边的小东西。",
+                "breakdown": "this 表示这、这个，通常指较近的单个事物。this book 是这本书；th 发有声 /ð/，与 thank 的 /θ/ 不同。",
+                "actionChallenge": "指着手边的书，说 this book。",
+                "audio": "audio/mnemonics/full_this_1eb79602.mp3"
+              }
+            }
+          ],
+          "id": "p56_s16",
+          "audioId": "s_u6_f7fb3ce4f833"
+        },
+        {
+          "text": "This is my brother.",
+          "trans": "这是我的兄弟。",
+          "box": {
+            "left": 59.161,
+            "top": 81.246,
+            "width": 20.454,
+            "height": 2.536
+          },
+          "words": [
+            {
+              "text": "This",
+              "cleanText": "This",
+              "box": {
+                "left": 59.161,
+                "top": 81.246,
+                "width": 4.608,
+                "height": 2.536
+              },
+              "phonetic": "/ðɪs/",
+              "trans": "这",
+              "audioId": "w_this",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "this"
+                ],
+                "formula": "近处这个 this，手指身边的小东西。",
+                "breakdown": "this 表示这、这个，通常指较近的单个事物。this book 是这本书；th 发有声 /ð/，与 thank 的 /θ/ 不同。",
+                "actionChallenge": "指着手边的书，说 this book。",
+                "audio": "audio/mnemonics/full_this_1eb79602.mp3"
+              }
+            },
+            {
+              "text": "is",
+              "cleanText": "is",
+              "box": {
+                "left": 64.513,
+                "top": 81.246,
+                "width": 1.629,
+                "height": 2.536
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "is"
+                ],
+                "formula": "短小精悍最神奇，它就是一个小词 is！",
+                "breakdown": "字母 i 发短元音 /ɪ/，加 s 发 /z/，又快又干脆！",
+                "actionChallenge": "点点头表示赞同，说 is！",
+                "audio": "audio/mnemonics/is.mp3"
+              }
+            },
+            {
+              "text": "my",
+              "cleanText": "my",
+              "box": {
+                "left": 66.885,
+                "top": 81.246,
+                "width": 3.552,
+                "height": 2.536
+              },
+              "phonetic": "/maɪ/",
+              "trans": "我的",
+              "audioId": "w_my",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "my"
+                ],
+                "formula": "指着自己说 my，我的名字 my name。",
+                "breakdown": "my 表示我的，后面通常接名词。My name 是我的名字，my book 是我的书，y 发 /aɪ/。",
+                "actionChallenge": "指着课本说 my book。",
+                "audio": "audio/mnemonics/full_my_03846851.mp3"
+              }
+            },
+            {
+              "text": "brother.",
+              "cleanText": "brother",
+              "box": {
+                "left": 71.181,
+                "top": 81.246,
+                "width": 8.08,
+                "height": 2.536
+              },
+              "phonetic": "/ˈbrʌðə(r)/",
+              "trans": "兄弟",
+              "audioId": "w_u6_brother",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "broth",
+                  "er"
+                ],
+                "formula": "brother 兄弟是一家，哥哥弟弟都能叫。",
+                "breakdown": "brother 可以指哥哥或弟弟，不区分年龄；th 发有声 /ð/，不要读成 /s/。",
+                "actionChallenge": "指向课本中的男孩，说 my brother。",
+                "audio": "audio/mnemonics/full_brother_0b4bd77c.mp3"
+              }
+            }
+          ],
+          "id": "p56_s17",
+          "audioId": "s_u6_94f4ba5b50e4"
+        }
+      ]
+    },
+    {
+      "pageNumber": 53,
+      "pageIndex": 57,
+      "title": "Unit 6 - Phonics: Letter U & Self-check",
+      "image": "pages/page_57.png",
+      "sentences": [
+        {
+          "text": "11 Listen, point and say.",
+          "trans": "11 听一听，指一指，说一说。",
+          "box": {
+            "left": 12.735,
+            "top": 10.265,
+            "width": 39.473,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "11",
+              "cleanText": "11",
+              "box": {
+                "left": 12.735,
+                "top": 10.409,
+                "width": 2.728,
+                "height": 2.909
+              },
+              "phonetic": "/ɪˈlevn/",
+              "trans": "第十一项",
+              "audioId": "w_u2_11",
+              "mnemonic": {
+                "type": "number",
+                "syllables": [
+                  "e",
+                  "lev",
+                  "en"
+                ],
+                "formula": "十个加一个，eleven 十一个。",
+                "breakdown": "数字 11 英语读 eleven。本页若用于题号，就表示第 11 项任务，不需要逐位读数字。",
+                "actionChallenge": "写下 11，跟着音频读 eleven。",
+                "audio": "audio/mnemonics/full_11_4fc82b26.mp3"
+              }
+            },
+            {
+              "text": "Listen,",
+              "cleanText": "Listen",
+              "box": {
+                "left": 18.377,
+                "top": 10.46,
+                "width": 9.531,
+                "height": 3.091
+              },
+              "phonetic": "/ˈlɪsn/",
+              "trans": "听",
+              "audioId": "w_listen",
+              "mnemonic": {
+                "type": "action",
+                "syllables": [
+                  "lis",
+                  "ten"
+                ],
+                "formula": "竖起耳朵立起来，listen 仔细听！",
+                "breakdown": "开头的 lis 谐音‘立起’耳朵，中间的 t 不发音哦！",
+                "actionChallenge": "双手放在耳边做大耳朵状，轻声说 listen...",
+                "audio": "audio/mnemonics/listen.mp3"
+              }
+            },
+            {
+              "text": "point",
+              "cleanText": "point",
+              "box": {
+                "left": 29.642,
+                "top": 10.46,
+                "width": 8.477,
+                "height": 3.091
+              },
+              "phonetic": "/pɔɪnt/",
+              "trans": "指",
+              "audioId": "w_point",
+              "mnemonic": {
+                "type": "shape",
+                "syllables": [
+                  "point"
+                ],
+                "formula": "伸出食指指一点，point 瞄准大目标！",
+                "breakdown": "字母 i 头顶上有一个小实心点，正对应伸出的食指尖！",
+                "actionChallenge": "伸出右手食指笔直指向前方，喊出 point！",
+                "audio": "audio/mnemonics/point.mp3"
+              }
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 38.842,
+                "top": 10.46,
+                "width": 6.289,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "and"
+                ],
+                "formula": "你 and 我，好朋友手牵手！",
+                "breakdown": "and 就像两只握在一起的手，把两个好朋友连在一起！",
+                "actionChallenge": "伸出双手握一握，大声说 and！",
+                "audio": "audio/mnemonics/and.mp3"
+              }
+            },
+            {
+              "text": "say.",
+              "cleanText": "say",
+              "box": {
+                "left": 45.854,
+                "top": 10.46,
+                "width": 5.498,
+                "height": 3.091
+              },
+              "phonetic": "/seɪ/",
+              "trans": "说出",
+              "audioId": "w_say",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "say"
+                ],
+                "formula": "把话 say 说出来，ay 发音记起来。",
+                "breakdown": "say 表示说，强调说出的内容。Say hello 是说你好；ay 发 /eɪ/，与 day 的韵尾相同。",
+                "actionChallenge": "说 Hello，再说 Say hello。",
+                "audio": "audio/mnemonics/full_say_a0b967fc.mp3"
+              }
+            }
+          ],
+          "id": "p57_s0",
+          "audioId": "s_u6_8793e8808c98"
+        },
+        {
+          "text": "u",
+          "trans": "字母 U",
+          "box": {
+            "left": 15.646,
+            "top": 24.182,
+            "width": 7.866,
+            "height": 12.001
+          },
+          "words": [
+            {
+              "text": "u",
+              "cleanText": "u",
+              "box": {
+                "left": 15.646,
+                "top": 24.182,
+                "width": 7.866,
+                "height": 12.001
+              },
+              "phonetic": "/juː/",
+              "trans": "字母 U",
+              "audioId": "w_u6_letter_u",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "U"
+                ],
+                "formula": "大写 U，小写 u，同一个字母两种样子。",
+                "breakdown": "这是英文字母 U，听的是字母名称，不是它在单词里的发音。练习辨认大写 U 和小写 u。",
+                "actionChallenge": "在空中写出 U 和 u，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_u_4ffa32ca.mp3"
+              }
+            }
+          ],
+          "id": "p57_s1",
+          "audioId": "s_u6_0bfe935e70c3"
+        },
+        {
+          "text": "cute",
+          "trans": "可爱的",
+          "box": {
+            "left": 36.314,
+            "top": 24.468,
+            "width": 5.492,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "cute",
+              "cleanText": "cute",
+              "box": {
+                "left": 36.314,
+                "top": 24.468,
+                "width": 5.492,
+                "height": 2.508
+              },
+              "phonetic": "/kjuːt/",
+              "trans": "可爱的",
+              "audioId": "w_u6_cute",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "cute"
+                ],
+                "formula": "cute 可爱笑眯眯，u 和 e 配合读。",
+                "breakdown": "cute 表示可爱的，u 发 /juː/，末尾 e 不发音；课本用熊猫图片帮助理解。",
+                "actionChallenge": "指向熊猫，说 cute。",
+                "audio": "audio/mnemonics/full_cute_17550e2b.mp3"
+              }
+            }
+          ],
+          "id": "p57_s2",
+          "audioId": "s_u6_17550e2bb9ff"
+        },
+        {
+          "text": "student",
+          "trans": "学生",
+          "box": {
+            "left": 54.426,
+            "top": 24.468,
+            "width": 9.509,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "student",
+              "cleanText": "student",
+              "box": {
+                "left": 54.426,
+                "top": 24.468,
+                "width": 9.509,
+                "height": 2.508
+              },
+              "phonetic": "/ˈstjuːdnt/",
+              "trans": "学生",
+              "audioId": "w_u6_student",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "stu",
+                  "dent"
+                ],
+                "formula": "student 学生背书包，学习知识天天来。",
+                "breakdown": "student 表示学生，重音在前；英式常读 /ˈstjuːdnt/，美式常读 /ˈstuːdnt/，两种声音都可以。",
+                "actionChallenge": "指着自己，说 I'm a student。",
+                "audio": "audio/mnemonics/full_student_264c8c38.mp3"
+              }
+            }
+          ],
+          "id": "p57_s3",
+          "audioId": "s_u6_264c8c381bf1"
+        },
+        {
+          "text": "music",
+          "trans": "音乐",
+          "box": {
+            "left": 74.679,
+            "top": 24.373,
+            "width": 7.486,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "music",
+              "cleanText": "music",
+              "box": {
+                "left": 74.679,
+                "top": 24.373,
+                "width": 7.486,
+                "height": 2.508
+              },
+              "phonetic": "/ˈmjuːzɪk/",
+              "trans": "音乐",
+              "audioId": "w_u6_music",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "mu",
+                  "sic"
+                ],
+                "formula": "music 音乐耳边响，mu 开头长音读。",
+                "breakdown": "music 表示音乐，重音在前，u 发 /juː/，s 发 /z/；通常是不可数名词。",
+                "actionChallenge": "用手轻轻打拍子，说 music。",
+                "audio": "audio/mnemonics/full_music_80f18998.mp3"
+              }
+            }
+          ],
+          "id": "p57_s4",
+          "audioId": "s_u6_80f189984e5c"
+        },
+        {
+          "text": "fun",
+          "trans": "乐趣；有趣的",
+          "box": {
+            "left": 37.34,
+            "top": 40.028,
+            "width": 4.175,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "fun",
+              "cleanText": "fun",
+              "box": {
+                "left": 37.34,
+                "top": 40.028,
+                "width": 4.175,
+                "height": 2.508
+              },
+              "phonetic": "/fʌn/",
+              "trans": "有趣的；乐趣",
+              "audioId": "w_u3_fun",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "fun"
+                ],
+                "formula": "开心游戏有 fun，快乐有趣记心中。",
+                "breakdown": "fun 可以表示乐趣，也可以表示有趣的。Numbers are fun! 表示数字很有趣，u 发短音 /ʌ/。",
+                "actionChallenge": "笑着说 Numbers are fun!",
+                "audio": "audio/mnemonics/full_fun_00c42852.mp3"
+              }
+            }
+          ],
+          "id": "p57_s5",
+          "audioId": "s_u6_00c4285274fc"
+        },
+        {
+          "text": "run",
+          "trans": "跑",
+          "box": {
+            "left": 56.999,
+            "top": 40.028,
+            "width": 4.274,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "run",
+              "cleanText": "run",
+              "box": {
+                "left": 56.999,
+                "top": 40.028,
+                "width": 4.274,
+                "height": 2.508
+              },
+              "phonetic": "/rʌn/",
+              "trans": "跑",
+              "audioId": "w_u6_run",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "run"
+                ],
+                "formula": "run 跑步向前去，短音 u 记清楚。",
+                "breakdown": "run 表示跑，u 发 /ʌ/，与 cute 的 /juː/ 不同；词尾 n 不额外添加元音。",
+                "actionChallenge": "安全地原地踏步，说 run。",
+                "audio": "audio/mnemonics/full_run_acba2551.mp3"
+              }
+            }
+          ],
+          "id": "p57_s6",
+          "audioId": "s_u6_acba25512100"
+        },
+        {
+          "text": "sun",
+          "trans": "太阳",
+          "box": {
+            "left": 76.162,
+            "top": 39.935,
+            "width": 4.541,
+            "height": 2.508
+          },
+          "words": [
+            {
+              "text": "sun",
+              "cleanText": "sun",
+              "box": {
+                "left": 76.162,
+                "top": 39.935,
+                "width": 4.541,
+                "height": 2.508
+              },
+              "phonetic": "/sʌn/",
+              "trans": "太阳",
+              "audioId": "w_u6_sun",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "sun"
+                ],
+                "formula": "sun 太阳亮又暖，短音 u 记中间。",
+                "breakdown": "sun 表示太阳，u 发 /ʌ/，发音与 son 儿子相同，拼写和意思不同。",
+                "actionChallenge": "在纸上画个太阳，说 sun。",
+                "audio": "audio/mnemonics/full_sun_27756f05.mp3"
+              }
+            }
+          ],
+          "id": "p57_s7",
+          "audioId": "s_u6_27756f050e14"
+        },
+        {
+          "text": "12 Listen and point. Then read and write.",
+          "trans": "12 听一听，指一指，然后读一读，写一写。",
+          "box": {
+            "left": 12.622,
+            "top": 46.17,
+            "width": 65.187,
+            "height": 3.286
+          },
+          "words": [
+            {
+              "text": "12",
+              "cleanText": "12",
+              "box": {
+                "left": 12.622,
+                "top": 46.314,
+                "width": 3.185,
+                "height": 2.909
+              },
+              "phonetic": "/twelv/",
+              "trans": "第十二项",
+              "audioId": "w_u2_12",
+              "mnemonic": {
+                "type": "number",
+                "syllables": [
+                  "twelve"
+                ],
+                "formula": "十个加两个，twelve 十二个。",
+                "breakdown": "数字 12 英语读 twelve。本页若用于题号，就表示第 12 项任务，不需要逐位读数字。",
+                "actionChallenge": "写下 12，跟着音频读 twelve。",
+                "audio": "audio/mnemonics/full_12_6b51d431.mp3"
+              }
+            },
+            {
+              "text": "Listen",
+              "cleanText": "Listen",
+              "box": {
+                "left": 18.377,
+                "top": 46.364,
+                "width": 9.476,
+                "height": 3.091
+              },
+              "phonetic": "/ˈlɪsn/",
+              "trans": "听",
+              "audioId": "w_listen",
+              "mnemonic": {
+                "type": "action",
+                "syllables": [
+                  "lis",
+                  "ten"
+                ],
+                "formula": "竖起耳朵立起来，listen 仔细听！",
+                "breakdown": "开头的 lis 谐音‘立起’耳朵，中间的 t 不发音哦！",
+                "actionChallenge": "双手放在耳边做大耳朵状，轻声说 listen...",
+                "audio": "audio/mnemonics/listen.mp3"
+              }
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 28.55,
+                "top": 46.364,
+                "width": 6.263,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "and"
+                ],
+                "formula": "你 and 我，好朋友手牵手！",
+                "breakdown": "and 就像两只握在一起的手，把两个好朋友连在一起！",
+                "actionChallenge": "伸出双手握一握，大声说 and！",
+                "audio": "audio/mnemonics/and.mp3"
+              }
+            },
+            {
+              "text": "point.",
+              "cleanText": "point",
+              "box": {
+                "left": 35.51,
+                "top": 46.364,
+                "width": 8.432,
+                "height": 3.091
+              },
+              "phonetic": "/pɔɪnt/",
+              "trans": "指",
+              "audioId": "w_point",
+              "mnemonic": {
+                "type": "shape",
+                "syllables": [
+                  "point"
+                ],
+                "formula": "伸出食指指一点，point 瞄准大目标！",
+                "breakdown": "字母 i 头顶上有一个小实心点，正对应伸出的食指尖！",
+                "actionChallenge": "伸出右手食指笔直指向前方，喊出 point！",
+                "audio": "audio/mnemonics/point.mp3"
+              }
+            },
+            {
+              "text": "Then",
+              "cleanText": "Then",
+              "box": {
+                "left": 45.614,
+                "top": 46.364,
+                "width": 7.693,
+                "height": 3.091
+              },
+              "phonetic": "/ðen/",
+              "trans": "然后",
+              "audioId": "w_then",
+              "mnemonic": {
+                "type": "story",
+                "syllables": [
+                  "then"
+                ],
+                "formula": "一步一步往前走，then 接着看下一步！",
+                "breakdown": "th 发咬舌音，en 像排队一个接一个往前走！",
+                "actionChallenge": "用双手做出一步一步前进的走动动作，说 then！",
+                "audio": "audio/mnemonics/then.mp3"
+              }
+            },
+            {
+              "text": "read",
+              "cleanText": "read",
+              "box": {
+                "left": 53.939,
+                "top": 46.364,
+                "width": 7.242,
+                "height": 3.091
+              },
+              "phonetic": "/riːd/",
+              "trans": "读",
+              "audioId": "w_read",
+              "mnemonic": {
+                "type": "shape",
+                "syllables": [
+                  "read"
+                ],
+                "formula": "打开书本看仔细，大声跟读 read read read！",
+                "breakdown": "r 像翻开的书角，ead 像一行行排得整整齐齐的文字！",
+                "actionChallenge": "双手捧起做读书状，大声朗诵 read！",
+                "audio": "audio/mnemonics/read.mp3"
+              }
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 61.813,
+                "top": 46.364,
+                "width": 6.185,
+                "height": 3.091
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "and"
+                ],
+                "formula": "你 and 我，好朋友手牵手！",
+                "breakdown": "and 就像两只握在一起的手，把两个好朋友连在一起！",
+                "actionChallenge": "伸出双手握一握，大声说 and！",
+                "audio": "audio/mnemonics/and.mp3"
+              }
+            },
+            {
+              "text": "write.",
+              "cleanText": "write",
+              "box": {
+                "left": 68.631,
+                "top": 46.364,
+                "width": 8.192,
+                "height": 3.091
+              },
+              "phonetic": "/raɪt/",
+              "trans": "写字",
+              "audioId": "w_write",
+              "mnemonic": {
+                "type": "action",
+                "syllables": [
+                  "write"
+                ],
+                "formula": "握紧铅笔沙沙响，write 认真写名字！",
+                "breakdown": "开头的 w 不发音，rite 像笔尖在纸上流利滑过！",
+                "actionChallenge": "用食指在手心里一笔一划写字，大声说 write！",
+                "audio": "audio/mnemonics/write.mp3"
+              }
+            }
+          ],
+          "id": "p57_s8",
+          "audioId": "s_u6_6f0b929356d1"
+        },
+        {
+          "text": "Now I can",
+          "trans": "现在我能",
+          "box": {
+            "left": 15.811,
+            "top": 79.553,
+            "width": 12.676,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "Now",
+              "cleanText": "Now",
+              "box": {
+                "left": 15.811,
+                "top": 79.553,
+                "width": 5.78,
+                "height": 2.471
+              },
+              "phonetic": "/naʊ/",
+              "trans": "现在",
+              "audioId": "w_now",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "now"
+                ],
+                "formula": "现在 now 就开始，别等一会儿再来试。",
+                "breakdown": "now 表示现在。ow 发 /aʊ/，和 how 的韵尾相同；Let's begin now 是我们现在开始吧。",
+                "actionChallenge": "指指想象中的时钟，说 now。",
+                "audio": "audio/mnemonics/full_now_ed5eb9a3.mp3"
+              }
+            },
+            {
+              "text": "I",
+              "cleanText": "I",
+              "box": {
+                "left": 22.287,
+                "top": 79.553,
+                "width": 0.748,
+                "height": 2.471
+              },
+              "phonetic": "/aɪ/",
+              "trans": "我",
+              "audioId": "w_i",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "I"
+                ],
+                "formula": "指着自己说 I，写成大写别忘记。",
+                "breakdown": "I 表示我，在句子里作主语，英语中总要大写。它的发音是 /aɪ/，与字母 I 的名称相同。",
+                "actionChallenge": "指着自己，说 I can draw。",
+                "audio": "audio/mnemonics/full_i_de7d1b72.mp3"
+              }
+            },
+            {
+              "text": "can",
+              "cleanText": "can",
+              "box": {
+                "left": 23.732,
+                "top": 79.553,
+                "width": 4.755,
+                "height": 2.471
+              },
+              "phonetic": "/kæn/",
+              "trans": "能够",
+              "audioId": "w_can",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "can"
+                ],
+                "formula": "我会画画 I can draw，can 给本领来帮忙。",
+                "breakdown": "can 表示能、会，后面用动词原形。I can paint 表示我会涂颜色，不能在 paint 后面加 s。",
+                "actionChallenge": "说 I can draw，再做画画的动作。",
+                "audio": "audio/mnemonics/full_can_9f584196.mp3"
+              }
+            }
+          ],
+          "id": "p57_s9",
+          "audioId": "s_u6_d72c64e46eac"
+        },
+        {
+          "text": "name family members, like father and mother;",
+          "trans": "说出家庭成员的名称，例如父亲和母亲；",
+          "box": {
+            "left": 18.243,
+            "top": 82.249,
+            "width": 44.239,
+            "height": 5.168
+          },
+          "words": [
+            {
+              "text": "name",
+              "cleanText": "name",
+              "box": {
+                "left": 19.637,
+                "top": 82.249,
+                "width": 7.27,
+                "height": 2.471
+              },
+              "phonetic": "/neɪm/",
+              "trans": "名字；说出名称",
+              "audioId": "w_name",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "name"
+                ],
+                "formula": "写上名字挂胸前，我的 name 最耀眼！",
+                "breakdown": "na (那) + me (我)，那个代表我自己的就是 name！",
+                "actionChallenge": "拍拍自己的胸膛，大声说 my name！",
+                "audio": "audio/mnemonics/name.mp3"
+              }
+            },
+            {
+              "text": "family",
+              "cleanText": "family",
+              "box": {
+                "left": 27.603,
+                "top": 82.249,
+                "width": 7.731,
+                "height": 2.471
+              },
+              "phonetic": "/ˈfæməli/",
+              "trans": "家庭；家人",
+              "audioId": "w_u6_family",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "fam",
+                  "i",
+                  "ly"
+                ],
+                "formula": "family 家人聚一起，相互关心多温暖。",
+                "breakdown": "family 表示家庭、家人，重音在前；Meet my family 是认识我的家人。family tree 是家谱。",
+                "actionChallenge": "指向家人的照片，说 my family。",
+                "audio": "audio/mnemonics/full_family_d34a569a.mp3"
+              }
+            },
+            {
+              "text": "members,",
+              "cleanText": "members",
+              "box": {
+                "left": 36.031,
+                "top": 82.249,
+                "width": 11.792,
+                "height": 2.471
+              },
+              "phonetic": "/ˈmembəz/",
+              "trans": "成员（复数）",
+              "audioId": "w_u6_members",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "mem",
+                  "bers"
+                ],
+                "formula": "member 一个成员，members 大家在一起。",
+                "breakdown": "members 是 member 的复数，family members 是家庭成员；结尾 s 发 /z/。",
+                "actionChallenge": "指向家庭照片里的几个人，说 family members。",
+                "audio": "audio/mnemonics/full_members_17373ca1.mp3"
+              }
+            },
+            {
+              "text": "like",
+              "cleanText": "like",
+              "box": {
+                "left": 49.294,
+                "top": 82.249,
+                "width": 4.269,
+                "height": 2.471
+              },
+              "phonetic": "/laɪk/",
+              "trans": "例如；喜欢",
+              "audioId": "w_u2_like",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "like"
+                ],
+                "formula": "I like 我喜欢，like this 像这样。",
+                "breakdown": "like 可以表示喜欢，也可以表示像、例如。I like blue 是我喜欢蓝色；使用时要结合整句话理解。",
+                "actionChallenge": "指出喜欢的颜色，说 I like blue。",
+                "audio": "audio/mnemonics/full_like_cab26448.mp3"
+              }
+            },
+            {
+              "text": "father",
+              "cleanText": "father",
+              "box": {
+                "left": 54.26,
+                "top": 82.249,
+                "width": 7.526,
+                "height": 2.471
+              },
+              "phonetic": "/ˈfɑːðə(r)/",
+              "trans": "父亲",
+              "audioId": "w_u6_father",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "fa",
+                  "ther"
+                ],
+                "formula": "father 父亲，dad 爸爸，同一个人两种叫法。",
+                "breakdown": "father 表示父亲，比 dad 正式；a 发 /ɑː/，th 发有声 /ð/。",
+                "actionChallenge": "看着家庭照片，说 my father。",
+                "audio": "audio/mnemonics/full_father_88a1881f.mp3"
+              }
+            },
+            {
+              "text": "and",
+              "cleanText": "and",
+              "box": {
+                "left": 19.594,
+                "top": 84.947,
+                "width": 4.987,
+                "height": 2.471
+              },
+              "phonetic": "/ænd/",
+              "trans": "和；并且",
+              "audioId": "w_and",
+              "mnemonic": {
+                "type": "rhyme",
+                "syllables": [
+                  "and"
+                ],
+                "formula": "你 and 我，好朋友手牵手！",
+                "breakdown": "and 就像两只握在一起的手，把两个好朋友连在一起！",
+                "actionChallenge": "伸出双手握一握，大声说 and！",
+                "audio": "audio/mnemonics/and.mp3"
+              }
+            },
+            {
+              "text": "mother;",
+              "cleanText": "mother",
+              "box": {
+                "left": 25.278,
+                "top": 84.947,
+                "width": 9.112,
+                "height": 2.471
+              },
+              "phonetic": "/ˈmʌðə(r)/",
+              "trans": "母亲",
+              "audioId": "w_u6_mother",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "moth",
+                  "er"
+                ],
+                "formula": "mother 母亲，mum 妈妈，同一个人两种叫法。",
+                "breakdown": "mother 表示母亲，比 mum 正式；th 发有声 /ð/，o 在这里发 /ʌ/。",
+                "actionChallenge": "看着家庭照片，说 my mother。",
+                "audio": "audio/mnemonics/full_mother_cf0622ef.mp3"
+              }
+            }
+          ],
+          "id": "p57_s10",
+          "audioId": "s_u6_345a7570a84f"
+        },
+        {
+          "text": "use This / That is... to talk about my family;",
+          "trans": "用 This is...／That is... 谈论我的家人；",
+          "box": {
+            "left": 18.243,
+            "top": 87.643,
+            "width": 54.929,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "use",
+              "cleanText": "use",
+              "box": {
+                "left": 19.637,
+                "top": 87.643,
+                "width": 4.362,
+                "height": 2.471
+              },
+              "phonetic": "/juːz/",
+              "trans": "使用",
+              "audioId": "w_u2_use",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "use"
+                ],
+                "formula": "工具拿来 use，使用它来做事情。",
+                "breakdown": "use 在课本中是使用这个动词，发音 /juːz/，末尾 s 发 /z/。Use colours 表示使用颜色。",
+                "actionChallenge": "拿起彩笔，说 Use colours。",
+                "audio": "audio/mnemonics/full_use_a3b142af.mp3"
+              }
+            },
+            {
+              "text": "This /",
+              "cleanText": "This",
+              "box": {
+                "left": 24.696,
+                "top": 87.647,
+                "width": 4.907,
+                "height": 2.467
+              },
+              "phonetic": "/ðɪs/",
+              "trans": "这",
+              "audioId": "w_this",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "this"
+                ],
+                "formula": "近处这个 this，手指身边的小东西。",
+                "breakdown": "this 表示这、这个，通常指较近的单个事物。this book 是这本书；th 发有声 /ð/，与 thank 的 /θ/ 不同。",
+                "actionChallenge": "指着手边的书，说 this book。",
+                "audio": "audio/mnemonics/full_this_1eb79602.mp3"
+              }
+            },
+            {
+              "text": "That",
+              "cleanText": "That",
+              "box": {
+                "left": 32.117,
+                "top": 87.647,
+                "width": 5.561,
+                "height": 2.467
+              },
+              "phonetic": "/ðæt/",
+              "trans": "那；那个",
+              "audioId": "w_u5_that",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "that"
+                ],
+                "formula": "this 近处 that 远处，那一个用 that 指。",
+                "breakdown": "that 表示那、那个；What's that? 是那是什么。th 发有声 /ð/，a 发 /æ/。",
+                "actionChallenge": "指向稍远的一件物品，问 What's that?",
+                "audio": "audio/mnemonics/full_that_8e7fc023.mp3"
+              }
+            },
+            {
+              "text": "is...",
+              "cleanText": "is",
+              "box": {
+                "left": 38.375,
+                "top": 87.647,
+                "width": 1.901,
+                "height": 2.467
+              },
+              "phonetic": "/ɪz/",
+              "trans": "是",
+              "audioId": "w_is",
+              "mnemonic": {
+                "type": "phonics",
+                "syllables": [
+                  "is"
+                ],
+                "formula": "短小精悍最神奇，它就是一个小词 is！",
+                "breakdown": "字母 i 发短元音 /ɪ/，加 s 发 /z/，又快又干脆！",
+                "actionChallenge": "点点头表示赞同，说 is！",
+                "audio": "audio/mnemonics/is.mp3"
+              }
+            },
+            {
+              "text": "to",
+              "cleanText": "to",
+              "box": {
+                "left": 43.295,
+                "top": 87.643,
+                "width": 2.55,
+                "height": 2.471
+              },
+              "phonetic": "/tuː/",
+              "trans": "到；用于动词前",
+              "audioId": "w_to",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "to"
+                ],
+                "formula": "从起点 from 出发，到终点用 to。",
+                "breakdown": "to 可以表示到、向，也用于动词前。Go to school 是去上学；Listen to me 是听我说。",
+                "actionChallenge": "用手指做从一个点移向另一个点的动作，说 to。",
+                "audio": "audio/mnemonics/full_to_663ea1bf.mp3"
+              }
+            },
+            {
+              "text": "talk",
+              "cleanText": "talk",
+              "box": {
+                "left": 46.542,
+                "top": 87.643,
+                "width": 4.723,
+                "height": 2.471
+              },
+              "phonetic": "/tɔːk/",
+              "trans": "谈论；说话",
+              "audioId": "w_u2_talk",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "talk"
+                ],
+                "formula": "talk 聊一聊，talk about 说话题。",
+                "breakdown": "talk 表示谈论、说话。talk about colours 是谈论颜色；字母 l 在这里不发音。",
+                "actionChallenge": "向伙伴说 Let's talk about colours。",
+                "audio": "audio/mnemonics/full_talk_ce7611e7.mp3"
+              }
+            },
+            {
+              "text": "about",
+              "cleanText": "about",
+              "box": {
+                "left": 51.961,
+                "top": 87.643,
+                "width": 7.561,
+                "height": 2.471
+              },
+              "phonetic": "/əˈbaʊt/",
+              "trans": "关于",
+              "audioId": "w_u2_about",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "a",
+                  "bout"
+                ],
+                "formula": "谈谈生活 talk about life，about 帮你引出话题。",
+                "breakdown": "about 表示关于。talk about colours 是谈论颜色，about 后面说出谈论的内容。",
+                "actionChallenge": "说 talk about colours，再指指身边的颜色。",
+                "audio": "audio/mnemonics/full_about_a4262e1c.mp3"
+              }
+            },
+            {
+              "text": "my",
+              "cleanText": "my",
+              "box": {
+                "left": 60.218,
+                "top": 87.643,
+                "width": 3.754,
+                "height": 2.471
+              },
+              "phonetic": "/maɪ/",
+              "trans": "我的",
+              "audioId": "w_my",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "my"
+                ],
+                "formula": "指着自己说 my，我的名字 my name。",
+                "breakdown": "my 表示我的，后面通常接名词。My name 是我的名字，my book 是我的书，y 发 /aɪ/。",
+                "actionChallenge": "指着课本说 my book。",
+                "audio": "audio/mnemonics/full_my_03846851.mp3"
+              }
+            },
+            {
+              "text": "family;",
+              "cleanText": "family",
+              "box": {
+                "left": 64.669,
+                "top": 87.643,
+                "width": 7.731,
+                "height": 2.471
+              },
+              "phonetic": "/ˈfæməli/",
+              "trans": "家庭；家人",
+              "audioId": "w_u6_family",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "fam",
+                  "i",
+                  "ly"
+                ],
+                "formula": "family 家人聚一起，相互关心多温暖。",
+                "breakdown": "family 表示家庭、家人，重音在前；Meet my family 是认识我的家人。family tree 是家谱。",
+                "actionChallenge": "指向家人的照片，说 my family。",
+                "audio": "audio/mnemonics/full_family_d34a569a.mp3"
+              }
+            }
+          ],
+          "id": "p57_s11",
+          "audioId": "s_u6_eaeae148f15c"
+        },
+        {
+          "text": "talk about a happy family.",
+          "trans": "谈论一个幸福的家庭。",
+          "box": {
+            "left": 18.243,
+            "top": 90.339,
+            "width": 34.396,
+            "height": 2.471
+          },
+          "words": [
+            {
+              "text": "talk",
+              "cleanText": "talk",
+              "box": {
+                "left": 19.637,
+                "top": 90.339,
+                "width": 4.723,
+                "height": 2.471
+              },
+              "phonetic": "/tɔːk/",
+              "trans": "谈论；说话",
+              "audioId": "w_u2_talk",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "talk"
+                ],
+                "formula": "talk 聊一聊，talk about 说话题。",
+                "breakdown": "talk 表示谈论、说话。talk about colours 是谈论颜色；字母 l 在这里不发音。",
+                "actionChallenge": "向伙伴说 Let's talk about colours。",
+                "audio": "audio/mnemonics/full_talk_ce7611e7.mp3"
+              }
+            },
+            {
+              "text": "about",
+              "cleanText": "about",
+              "box": {
+                "left": 25.056,
+                "top": 90.339,
+                "width": 7.561,
+                "height": 2.471
+              },
+              "phonetic": "/əˈbaʊt/",
+              "trans": "关于",
+              "audioId": "w_u2_about",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "a",
+                  "bout"
+                ],
+                "formula": "谈谈生活 talk about life，about 帮你引出话题。",
+                "breakdown": "about 表示关于。talk about colours 是谈论颜色，about 后面说出谈论的内容。",
+                "actionChallenge": "说 talk about colours，再指指身边的颜色。",
+                "audio": "audio/mnemonics/full_about_a4262e1c.mp3"
+              }
+            },
+            {
+              "text": "a",
+              "cleanText": "a",
+              "box": {
+                "left": 33.313,
+                "top": 90.339,
+                "width": 1.674,
+                "height": 2.471
+              },
+              "phonetic": "/ə/",
+              "trans": "一个；一位",
+              "audioId": "w_a",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "a"
+                ],
+                "formula": "一只小鸟 a bird，一个伙伴 a friend。",
+                "breakdown": "a 放在单数可数名词前，表示一个、一只等。它用于辅音音素开头的词前；这里不是字母 A 的名称。",
+                "actionChallenge": "指着一只小鸟，说 a bird。",
+                "audio": "audio/mnemonics/full_a_ca978112.mp3"
+              }
+            },
+            {
+              "text": "happy",
+              "cleanText": "happy",
+              "box": {
+                "left": 35.684,
+                "top": 90.339,
+                "width": 7.86,
+                "height": 2.471
+              },
+              "phonetic": "/ˈhæpi/",
+              "trans": "幸福的；开心的",
+              "audioId": "w_happy",
+              "mnemonic": {
+                "type": "sound",
+                "syllables": [
+                  "hap",
+                  "py"
+                ],
+                "formula": "拍拍小手蹦蹦跳，happy 快乐乐淘淘！",
+                "breakdown": "hap 像欢呼声，py 像蹦跳的双脚！",
+                "actionChallenge": "原地快乐地小跳一下，大声喊 happy！",
+                "audio": "audio/mnemonics/happy.mp3"
+              }
+            },
+            {
+              "text": "family.",
+              "cleanText": "family",
+              "box": {
+                "left": 44.24,
+                "top": 90.339,
+                "width": 7.731,
+                "height": 2.471
+              },
+              "phonetic": "/ˈfæməli/",
+              "trans": "家庭；家人",
+              "audioId": "w_u6_family",
+              "mnemonic": {
+                "type": "usage",
+                "syllables": [
+                  "fam",
+                  "i",
+                  "ly"
+                ],
+                "formula": "family 家人聚一起，相互关心多温暖。",
+                "breakdown": "family 表示家庭、家人，重音在前；Meet my family 是认识我的家人。family tree 是家谱。",
+                "actionChallenge": "指向家人的照片，说 my family。",
+                "audio": "audio/mnemonics/full_family_d34a569a.mp3"
+              }
+            }
+          ],
+          "id": "p57_s12",
+          "audioId": "s_u6_236a14b90a88"
+        },
+        {
+          "text": "U u",
+          "trans": "字母 U 的大写和小写",
+          "box": {
+            "left": 19.991,
+            "top": 52.501,
+            "width": 12.935,
+            "height": 4.751
+          },
+          "words": [
+            {
+              "text": "U",
+              "cleanText": "U",
+              "box": {
+                "left": 19.991,
+                "top": 52.501,
+                "width": 4.872,
+                "height": 4.751
+              },
+              "phonetic": "/juː/",
+              "trans": "字母 U",
+              "audioId": "w_u6_letter_u",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "U"
+                ],
+                "formula": "大写 U，小写 u，同一个字母两种样子。",
+                "breakdown": "这是英文字母 U，听的是字母名称，不是它在单词里的发音。练习辨认大写 U 和小写 u。",
+                "actionChallenge": "在空中写出 U 和 u，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_u_4ffa32ca.mp3"
+              }
+            },
+            {
+              "text": "u",
+              "cleanText": "u",
+              "box": {
+                "left": 28.558,
+                "top": 54.877,
+                "width": 4.368,
+                "height": 2.376
+              },
+              "phonetic": "/juː/",
+              "trans": "字母 U",
+              "audioId": "w_u6_letter_u",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "U"
+                ],
+                "formula": "大写 U，小写 u，同一个字母两种样子。",
+                "breakdown": "这是英文字母 U，听的是字母名称，不是它在单词里的发音。练习辨认大写 U 和小写 u。",
+                "actionChallenge": "在空中写出 U 和 u，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_u_4ffa32ca.mp3"
+              }
+            }
+          ],
+          "id": "p57_s13",
+          "audioId": "s_u6_9ceda35f72ab"
+        },
+        {
+          "text": "V v",
+          "trans": "字母 V 的大写和小写",
+          "box": {
+            "left": 47.541,
+            "top": 52.501,
+            "width": 13.271,
+            "height": 4.751
+          },
+          "words": [
+            {
+              "text": "V",
+              "cleanText": "V",
+              "box": {
+                "left": 47.541,
+                "top": 52.501,
+                "width": 4.536,
+                "height": 4.751
+              },
+              "phonetic": "/viː/",
+              "trans": "字母 V",
+              "audioId": "w_u6_letter_v",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "V"
+                ],
+                "formula": "大写 V，小写 v，同一个字母两种样子。",
+                "breakdown": "这是英文字母 V，听的是字母名称，不是它在单词里的发音。练习辨认大写 V 和小写 v。",
+                "actionChallenge": "在空中写出 V 和 v，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_v_984bb481.mp3"
+              }
+            },
+            {
+              "text": "v",
+              "cleanText": "v",
+              "box": {
+                "left": 56.78,
+                "top": 54.877,
+                "width": 4.032,
+                "height": 2.376
+              },
+              "phonetic": "/viː/",
+              "trans": "字母 V",
+              "audioId": "w_u6_letter_v",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "V"
+                ],
+                "formula": "大写 V，小写 v，同一个字母两种样子。",
+                "breakdown": "这是英文字母 V，听的是字母名称，不是它在单词里的发音。练习辨认大写 V 和小写 v。",
+                "actionChallenge": "在空中写出 V 和 v，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_v_984bb481.mp3"
+              }
+            }
+          ],
+          "id": "p57_s14",
+          "audioId": "s_u6_215902bd79e0"
+        },
+        {
+          "text": "W w",
+          "trans": "字母 W 的大写和小写",
+          "box": {
+            "left": 71.899,
+            "top": 52.501,
+            "width": 15.287,
+            "height": 4.751
+          },
+          "words": [
+            {
+              "text": "W",
+              "cleanText": "W",
+              "box": {
+                "left": 71.899,
+                "top": 52.501,
+                "width": 7.056,
+                "height": 4.751
+              },
+              "phonetic": "/ˈdʌbljuː/",
+              "trans": "字母 W",
+              "audioId": "w_u6_letter_w",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "W"
+                ],
+                "formula": "大写 W，小写 w，同一个字母两种样子。",
+                "breakdown": "这是英文字母 W，听的是字母名称，不是它在单词里的发音。练习辨认大写 W 和小写 w。",
+                "actionChallenge": "在空中写出 W 和 w，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_w_83e409e9.mp3"
+              }
+            },
+            {
+              "text": "w",
+              "cleanText": "w",
+              "box": {
+                "left": 81.475,
+                "top": 54.877,
+                "width": 5.712,
+                "height": 2.376
+              },
+              "phonetic": "/ˈdʌbljuː/",
+              "trans": "字母 W",
+              "audioId": "w_u6_letter_w",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "W"
+                ],
+                "formula": "大写 W，小写 w，同一个字母两种样子。",
+                "breakdown": "这是英文字母 W，听的是字母名称，不是它在单词里的发音。练习辨认大写 W 和小写 w。",
+                "actionChallenge": "在空中写出 W 和 w，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_w_83e409e9.mp3"
+              }
+            }
+          ],
+          "id": "p57_s15",
+          "audioId": "s_u6_71f4887318e7"
+        },
+        {
+          "text": "X x",
+          "trans": "字母 X 的大写和小写",
+          "box": {
+            "left": 19.823,
+            "top": 62.478,
+            "width": 13.103,
+            "height": 4.751
+          },
+          "words": [
+            {
+              "text": "X",
+              "cleanText": "X",
+              "box": {
+                "left": 19.823,
+                "top": 62.478,
+                "width": 5.544,
+                "height": 4.751
+              },
+              "phonetic": "/eks/",
+              "trans": "字母 X",
+              "audioId": "w_u6_letter_x",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "X"
+                ],
+                "formula": "大写 X，小写 x，同一个字母两种样子。",
+                "breakdown": "这是英文字母 X，听的是字母名称，不是它在单词里的发音。练习辨认大写 X 和小写 x。",
+                "actionChallenge": "在空中写出 X 和 x，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_x_c914adeb.mp3"
+              }
+            },
+            {
+              "text": "x",
+              "cleanText": "x",
+              "box": {
+                "left": 28.39,
+                "top": 64.854,
+                "width": 4.536,
+                "height": 2.376
+              },
+              "phonetic": "/eks/",
+              "trans": "字母 X",
+              "audioId": "w_u6_letter_x",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "X"
+                ],
+                "formula": "大写 X，小写 x，同一个字母两种样子。",
+                "breakdown": "这是英文字母 X，听的是字母名称，不是它在单词里的发音。练习辨认大写 X 和小写 x。",
+                "actionChallenge": "在空中写出 X 和 x，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_x_c914adeb.mp3"
+              }
+            }
+          ],
+          "id": "p57_s16",
+          "audioId": "s_u6_6a988edf87a4"
+        },
+        {
+          "text": "Y y",
+          "trans": "字母 Y 的大写和小写",
+          "box": {
+            "left": 46.365,
+            "top": 62.478,
+            "width": 14.111,
+            "height": 7.127
+          },
+          "words": [
+            {
+              "text": "Y",
+              "cleanText": "Y",
+              "box": {
+                "left": 46.365,
+                "top": 62.478,
+                "width": 5.88,
+                "height": 4.751
+              },
+              "phonetic": "/waɪ/",
+              "trans": "字母 Y",
+              "audioId": "w_u6_letter_y",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "Y"
+                ],
+                "formula": "大写 Y，小写 y，同一个字母两种样子。",
+                "breakdown": "这是英文字母 Y，听的是字母名称，不是它在单词里的发音。练习辨认大写 Y 和小写 y。",
+                "actionChallenge": "在空中写出 Y 和 y，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_y_c4297a19.mp3"
+              }
+            },
+            {
+              "text": "y",
+              "cleanText": "y",
+              "box": {
+                "left": 56.276,
+                "top": 64.854,
+                "width": 4.2,
+                "height": 4.751
+              },
+              "phonetic": "/waɪ/",
+              "trans": "字母 Y",
+              "audioId": "w_u6_letter_y",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "Y"
+                ],
+                "formula": "大写 Y，小写 y，同一个字母两种样子。",
+                "breakdown": "这是英文字母 Y，听的是字母名称，不是它在单词里的发音。练习辨认大写 Y 和小写 y。",
+                "actionChallenge": "在空中写出 Y 和 y，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_y_c4297a19.mp3"
+              }
+            }
+          ],
+          "id": "p57_s17",
+          "audioId": "s_u6_9af329d17acd"
+        },
+        {
+          "text": "Z z",
+          "trans": "字母 Z 的大写和小写",
+          "box": {
+            "left": 72.235,
+            "top": 62.478,
+            "width": 14.951,
+            "height": 4.751
+          },
+          "words": [
+            {
+              "text": "Z",
+              "cleanText": "Z",
+              "box": {
+                "left": 72.235,
+                "top": 62.478,
+                "width": 5.544,
+                "height": 4.751
+              },
+              "phonetic": "/zed/",
+              "trans": "字母 Z",
+              "audioId": "w_u6_letter_z",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "Z"
+                ],
+                "formula": "大写 Z，小写 z，同一个字母两种样子。",
+                "breakdown": "这是英文字母 Z，听的是字母名称，不是它在单词里的发音。练习辨认大写 Z 和小写 z。",
+                "actionChallenge": "在空中写出 Z 和 z，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_z_2f4b37dd.mp3"
+              }
+            },
+            {
+              "text": "z",
+              "cleanText": "z",
+              "box": {
+                "left": 82.651,
+                "top": 64.854,
+                "width": 4.536,
+                "height": 2.376
+              },
+              "phonetic": "/zed/",
+              "trans": "字母 Z",
+              "audioId": "w_u6_letter_z",
+              "mnemonic": {
+                "type": "letter",
+                "syllables": [
+                  "Z"
+                ],
+                "formula": "大写 Z，小写 z，同一个字母两种样子。",
+                "breakdown": "这是英文字母 Z，听的是字母名称，不是它在单词里的发音。练习辨认大写 Z 和小写 z。",
+                "actionChallenge": "在空中写出 Z 和 z，跟着课本音频读字母名称。",
+                "audio": "audio/mnemonics/full_letter_z_2f4b37dd.mp3"
+              }
+            }
+          ],
+          "id": "p57_s18",
+          "audioId": "s_u6_f805e9431d5c"
+        }
+      ]
     }
   ]
 };
