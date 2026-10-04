@@ -7197,7 +7197,16 @@
       9,  // P26 How many: 美菲拉斯 (140 HP)
       10, // P27 Number puzzles: 金古桥 (160 HP)
       12, // P28 Numbers in life: 泰兰特 (210 HP)
-      13  // P29 Phonics/Boss: 极恶贝利亚 (250 HP)
+      13, // P29 Phonics/Boss: 极恶贝利亚 (250 HP)
+      // Unit 4: school things, with the same per-chapter difficulty curve.
+      2,  // P30 School things
+      3,  // P31 Schoolbag colours
+      4,  // P32 What's this? story 1
+      5,  // P33 What's this? story 2
+      9,  // P34 Practice
+      10, // P35 Take out school things
+      12, // P36 Schoolbag donation
+      13  // P37 Phonics/Boss
     ];
 
     function setMonsterForLesson(pageIdx) {
@@ -8336,11 +8345,11 @@
       currentMnemonicWord = wordObj;
       const cleanW = (wordObj.cleanText || wordObj.text || '').toLowerCase();
       const m = wordObj.mnemonic || {
-        type: 'phonics',
+        type: 'unavailable',
         syllables: [cleanW],
-        breakdown: `观察字母组合 “${wordObj.cleanText || wordObj.text}”，多读多练就能轻松掌握！`,
-        formula: `“巧记单词 ${wordObj.cleanText || wordObj.text}，天天朗读 English is easy！”`,
-        actionChallenge: `挺直胸膛，大声对赛罗念出三遍：${wordObj.text}！`,
+        breakdown: '这个词的助记详情尚未加载完整，请刷新页面后再试。',
+        formula: '详情暂时不可用。',
+        actionChallenge: '刷新页面后，再长按这个词查看详情。',
         audio: null
       };
 
@@ -8382,7 +8391,7 @@
       flashZeroTimer();
 
       // 播放赛罗热血配音助记音频
-      playMnemonicAudio(m.audio, cleanW);
+      playMnemonicAudio(m.audio, cleanW, m);
 
       // 学习词意解释搜集能量 (+5⚡) 并触发粒子飞行动画
       setTimeout(() => {
@@ -8392,9 +8401,11 @@
     }
 
     function closeMnemonicModal() {
+      if (window.speechSynthesis) window.speechSynthesis.cancel();
       if (mnemonicAudioObj) {
         mnemonicAudioObj.pause();
         mnemonicAudioObj.currentTime = 0;
+        mnemonicAudioObj = null;
       }
       const mWave = document.getElementById('mSoundWave');
       if (mWave) mWave.classList.add('idle');
@@ -8416,10 +8427,44 @@
       }
     }
 
-    function playMnemonicAudio(audioSrc, fallbackWord) {
+    function speakMnemonicExplanation(m) {
+      const mWave = document.getElementById('mSoundWave');
+      const mStatus = document.getElementById('mAudioStatusText');
+      if (!m || m.type === 'unavailable' || !m.formula || !m.breakdown || !m.actionChallenge) {
+        if (mWave) mWave.classList.add('idle');
+        if (mStatus) mStatus.innerText = '💡 助记详情尚未加载完整，请刷新后再试。';
+        return;
+      }
+      if (!window.speechSynthesis || typeof SpeechSynthesisUtterance === 'undefined') {
+        if (mWave) mWave.classList.add('idle');
+        if (mStatus) mStatus.innerText = '💡 讲解音频暂不可用，请按页面解释练习或点击重播。';
+        return;
+      }
+      window.speechSynthesis.cancel();
+      const speech = new SpeechSynthesisUtterance(`${m.formula}。${m.breakdown}。${m.actionChallenge}`);
+      speech.lang = 'zh-CN';
+      speech.rate = 1;
+      const voice = window.speechSynthesis.getVoices().find(v => /^zh[-_]/i.test(v.lang));
+      if (voice) speech.voice = voice;
+      if (mWave) mWave.classList.remove('idle');
+      if (mStatus) mStatus.innerText = '🎙️ 正在用备用语音讲解助记...';
+      speech.onend = () => {
+        if (mWave) mWave.classList.add('idle');
+        if (mStatus) mStatus.innerText = '✅ 讲解完毕，快试着自己念一遍！';
+      };
+      speech.onerror = () => {
+        if (mWave) mWave.classList.add('idle');
+        if (mStatus) mStatus.innerText = '💡 请按页面解释练习或点击重播。';
+      };
+      window.speechSynthesis.speak(speech);
+    }
+
+    function playMnemonicAudio(audioSrc, fallbackWord, detail) {
+      if (window.speechSynthesis) window.speechSynthesis.cancel();
       if (mnemonicAudioObj) {
         mnemonicAudioObj.pause();
         mnemonicAudioObj.currentTime = 0;
+        mnemonicAudioObj = null;
       }
 
       const mWave = document.getElementById('mSoundWave');
@@ -8433,23 +8478,22 @@
         mnemonicAudioObj = audio;
 
         audio.onended = () => {
+          if (mnemonicAudioObj !== audio) return;
           if (mWave) mWave.classList.add('idle');
           if (mStatus) mStatus.innerText = '✅ 讲解完毕，快试着自己念一遍！';
         };
 
         audio.onerror = () => {
-          if (mWave) mWave.classList.add('idle');
-          if (mStatus) mStatus.innerText = '💡 点击重播或跟着口诀大声念！';
+          if (mnemonicAudioObj !== audio) return;
+          speakMnemonicExplanation(detail);
         };
 
         audio.play().catch(() => {
-          if (mWave) mWave.classList.add('idle');
-          if (mStatus) mStatus.innerText = '💡 点击重播或跟着口诀大声念！';
+          if (mnemonicAudioObj !== audio) return;
+          speakMnemonicExplanation(detail);
         });
       } else {
-        if (mWave) mWave.classList.add('idle');
-        if (mStatus) mStatus.innerText = '💡 跟着口诀与动作挑战大声念！';
-        speakFallback(fallbackWord, 0.9);
+        speakMnemonicExplanation(detail);
       }
     }
 
@@ -8457,9 +8501,9 @@
       if (!currentMnemonicWord) return;
       const m = currentMnemonicWord.mnemonic;
       if (m && m.audio) {
-        playMnemonicAudio(m.audio, currentMnemonicWord.cleanText || currentMnemonicWord.text);
+        playMnemonicAudio(m.audio, currentMnemonicWord.cleanText || currentMnemonicWord.text, m);
       } else {
-        speakFallback(currentMnemonicWord.cleanText || currentMnemonicWord.text, 0.9);
+        speakMnemonicExplanation(m);
       }
       if (canEarnWordEnergy()) {
         const sourceEl = document.getElementById('mAudioBar') || document.querySelector('.mnemonic-audio-bar') || document.getElementById('mWordBanner');
