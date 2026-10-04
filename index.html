@@ -4604,7 +4604,7 @@
         <div class="mnemonic-section-box section-breakdown">
           <div class="section-title">
             <span class="sec-icon">👀</span>
-            <span>字形/象形魔法拆解</span>
+            <span>词义与记忆方法</span>
           </div>
           <div class="section-body" id="mBreakdownText">
             中间两个圆圆的字母 oo，就像赛罗巡视宇宙的一双大眼睛！
@@ -8526,6 +8526,11 @@
             isPressing = true;
             startX = e.clientX;
             startY = e.clientY;
+            // Keep a held pointer on this word when it crosses the thin hotspot
+            // edge. Actual dragging is still cancelled by the distance check.
+            if (wBox.setPointerCapture && e.pointerId !== undefined) {
+              wBox.setPointerCapture(e.pointerId);
+            }
 
             showChargeRing(startX, startY);
 
@@ -8561,7 +8566,11 @@
 
           wBox.addEventListener('pointerup', cancelLongPress);
           wBox.addEventListener('pointercancel', cancelLongPress);
-          wBox.addEventListener('pointerleave', cancelLongPress);
+          wBox.addEventListener('lostpointercapture', cancelLongPress);
+          wBox.addEventListener('pointerleave', (e) => {
+            if (wBox.hasPointerCapture && wBox.hasPointerCapture(e.pointerId)) return;
+            cancelLongPress();
+          });
 
           wBox.addEventListener('click', (e) => {
             e.stopPropagation();
