@@ -4203,6 +4203,7 @@
       100% { transform: scale(1.05); box-shadow: 0 0 22px rgba(245, 158, 11, 1), 0 0 35px rgba(239, 68, 68, 0.85); }
     }
   </style>
+  <link rel="stylesheet" href="nailong.css" />
 </head>
 <body>
 
@@ -5294,7 +5295,8 @@
       const dur = 550;
 
       function step(now) {
-        const elapsed = now - startTime;
+        if (currentSkinId !== 'ultraman') { ctx.clearRect(0, 0, canvas.width, canvas.height); return; }
+        const elapsed = Math.max(0, now - startTime);
         ctx.clearRect(0, 0, canvas.width, canvas.height);
         if (elapsed < dur) {
           const intensity = Math.sin((elapsed / dur) * Math.PI);
@@ -5348,11 +5350,12 @@
       const dur = 420;
 
       function step(now) {
-        const elapsed = now - startTime;
+        if (currentSkinId !== 'ultraman') { ctx.clearRect(0, 0, canvas.width, canvas.height); return; }
+        const elapsed = Math.max(0, now - startTime);
         ctx.clearRect(0, 0, canvas.width, canvas.height);
         if (elapsed < dur) {
           const p = elapsed / dur;
-          const intensity = Math.sin(p * Math.PI);
+          const intensity = Math.max(0, Math.sin(p * Math.PI));
           ctx.save();
           ctx.translate(centerX, centerY);
           ctx.rotate((p - 0.5) * 1.5);
@@ -6145,6 +6148,7 @@
 
       function animate() {
         requestAnimationFrame(animate);
+        if (!SKINS[currentSkinId].showThreeScene || document.hidden) return;
 
         // 左侧星球自然缓慢自转
         giantPlanet.rotation.y += 0.0016;
@@ -6448,7 +6452,7 @@
           const cpY = Math.min(startY, endY) - arcHeight;
 
           function animateOrb(now) {
-            const elapsed = now - startTime;
+            const elapsed = Math.max(0, now - startTime);
             const t = Math.min(1, elapsed / duration);
             const ease = t < 0.5 ? 2 * t * t : -1 + (4 - 2 * t) * t;
 
@@ -8017,7 +8021,7 @@
       }
 
       function animateBeam(now) {
-        const elapsed = now - startTime;
+        const elapsed = Math.max(0, now - startTime);
         ctx.clearRect(0, 0, canvas.width, canvas.height);
 
         if (elapsed < chargeDuration) {
@@ -8312,7 +8316,8 @@
 
       const startTime = performance.now();
       function step(now) {
-        const elapsed = now - startTime;
+        if (currentSkinId !== 'ultraman') { ctx.clearRect(0, 0, canvas.width, canvas.height); return; }
+        const elapsed = Math.max(0, now - startTime);
         const p = Math.min(1, elapsed / LONG_PRESS_DURATION);
         const offset = 157.08 * (1 - p);
         prog.style.strokeDashoffset = offset.toFixed(2);
@@ -8806,5 +8811,8 @@
       renderPage(parseInt(val, 10));
     }
   </script>
+  <script src="character_voice_data.js"></script>
+  <script src="character_audio.js"></script>
+  <script src="nailong.js"></script>
 </body>
 </html>
