@@ -3433,6 +3433,70 @@
       100% { transform: scale(1.03); box-shadow: 0 0 35px rgba(245, 158, 11, 1), 0 0 60px rgba(239, 68, 68, 0.8); }
     }
 
+    /* 👑 全功能满级演示模式 UI 专属样式 */
+    .unlocked-mode-btn {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.16), rgba(234, 88, 12, 0.22)) !important;
+      border: 1px solid rgba(245, 158, 11, 0.6) !important;
+      color: #b45309 !important;
+      font-weight: 750 !important;
+      box-shadow: 0 2px 8px rgba(245, 158, 11, 0.18) !important;
+      transition: all 0.25s ease !important;
+    }
+    .unlocked-mode-btn:hover {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.28), rgba(234, 88, 12, 0.35)) !important;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 14px rgba(245, 158, 11, 0.3) !important;
+      color: #78350f !important;
+    }
+    .unlocked-mode-btn.is-active {
+      background: linear-gradient(135deg, #f59e0b, #ea580c) !important;
+      color: #ffffff !important;
+      border-color: #f59e0b !important;
+      box-shadow: 0 0 16px rgba(245, 158, 11, 0.65) !important;
+    }
+    .unlocked-control-row {
+      display: flex;
+      gap: 5px;
+      margin-top: 6px;
+      margin-bottom: 2px;
+    }
+    .unlocked-quick-btn {
+      flex: 1;
+      padding: 5px 6px;
+      font-size: 0.70rem;
+      font-weight: 750;
+      border-radius: 999px;
+      border: 1px solid #cbd5e1;
+      background: #ffffff;
+      color: #334155;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+    .unlocked-quick-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+    }
+    .unlocked-quick-btn.refill-btn {
+      background: linear-gradient(135deg, #fef08a, #fde047);
+      border-color: #eab308;
+      color: #854d0e;
+    }
+    .unlocked-quick-btn.album-btn {
+      background: #eff6ff;
+      border-color: #93c5fd;
+      color: #1d4ed8;
+    }
+    .unlocked-quick-btn.reset-btn {
+      background: #f8fafc;
+      border-color: #e2e8f0;
+      color: #64748b;
+    }
+
     /* 5. 跟读打分模块样式 */
     .score-slot-interactive {
       background: #f0fdf4;
@@ -4242,6 +4306,11 @@
     </div>
 
     <div class="controls-cluster">
+      <!-- 👑 满级演示 / 全功能解锁模式按钮 -->
+      <button class="apple-btn unlocked-mode-btn" id="unlockedModeBtn" onclick="toggleUnlockedMode()" title="全功能满级演示模式：一键体验满级能量、终极光线、100张卡册、全角色伙伴与贴纸">
+        <span>👑</span> <span id="unlockedModeLabel">满级演示</span>
+      </button>
+
       <div class="skin-switcher" id="skinSwitcher">
         <button class="apple-btn skin-trigger" id="skinTrigger" type="button" onclick="toggleSkinMenu()" aria-expanded="false" aria-controls="skinMenu" title="切换背景与伴读角色">
           <span>换肤</span>
@@ -4473,6 +4542,19 @@
         <button class="ultimate-beam-btn" id="ultimateBeamBtn" style="display: none;" onclick="triggerUltimateBeam()">
           <span>⚡</span> <span>终极广域射线就绪！点击发射！</span>
         </button>
+
+        <!-- 👑 满级演示专属快捷控制栏 -->
+        <div id="unlockedControlRow" class="unlocked-control-row" style="display: none;">
+          <button class="unlocked-quick-btn refill-btn" type="button" onclick="rechargeFullEnergy()" title="瞬间补满 100% 光之能量，再次发射必杀大招">
+            ⚡ 补满能量 (100%)
+          </button>
+          <button class="unlocked-quick-btn album-btn" type="button" onclick="openCardAlbum()" title="查看 100 张全景卡册图鉴">
+            🎴 100张卡册
+          </button>
+          <button class="unlocked-quick-btn reset-btn" type="button" onclick="resetAllFeatures()" title="恢复新手练习生状态">
+            ↺ 恢复新手
+          </button>
+        </div>
 
         <div class="stats-grid">
           <div class="stat-item">
@@ -5581,6 +5663,11 @@
       updateVoiceDisplay();
       renderStats();
       checkFormEvolution();
+      if (typeof isUnlockedRequested === 'function' && isUnlockedRequested()) {
+        setTimeout(() => {
+          if (typeof unlockAllFeatures === 'function') unlockAllFeatures(true);
+        }, 150);
+      }
     });
 
     /* =========================================================================
@@ -7702,7 +7789,7 @@
       if (preview) {
         preview.innerHTML = `
           <span class="ultra-card-rarity ${card.badgeClass}" style="position: static; font-size: 0.8rem; padding: 2px 10px;">${card.rarity}</span>
-          <div style="width: 80px; height: 80px; margin: 4px 0;">${getHeroSvg(card.id)}</div>
+          <div style="width: 96px; height: 110px; margin: 4px 0; display:flex; align-items:center; justify-content:center;">${card.img ? `<img src="${card.img}" style="width: 96px; height: 110px; object-fit: contain; filter: drop-shadow(0 8px 16px rgba(0,0,0,0.5));" alt="${card.name}" />` : `<div class="ultra-card-emblem-text" style="width: 80px; height: 80px; font-size: 1.1rem;">${card.iconText || card.name.slice(0, 2)}</div>`}</div>
           <div style="font-size: 1rem; font-weight: 800; color: #f1f5f9;">${card.name}</div>
           <div style="font-size: 0.72rem; color: #fbbf24;">${card.form}</div>
         `;
@@ -8177,6 +8264,12 @@
 
           // 胜利庆祝：轻快胜利跳跃，发出专属胜利台词
           triggerVictoryFlightLoop();
+          if (typeof isUnlockedModeActive !== 'undefined' && isUnlockedModeActive) {
+            setTimeout(() => {
+              setZeroQuote('💥 怪兽已被终极光线彻底消灭！右侧已为你准备【⚡ 补满能量】按钮，随时可再次发射！');
+              flashZeroTimer();
+            }, 1800);
+          }
         }
       }
 
@@ -8809,6 +8902,165 @@
 
     function onSelectPage(val) {
       renderPage(parseInt(val, 10));
+    }
+
+    // =========================================================================
+    // 👑 全功能满级演示模式 (Full Unlocked Showcase Mode)
+    // =========================================================================
+    let isUnlockedModeActive = false;
+
+    function isUnlockedRequested() {
+      if (window.IS_UNLOCKED_EDITION) return true;
+      try {
+        const p = new URLSearchParams(window.location.search);
+        return p.get('unlocked') === '1' || p.get('mode') === 'demo' || p.get('mode') === 'unlocked' || localStorage.getItem('joinin_unlocked_mode_flag') === '1';
+      } catch (e) {
+        return false;
+      }
+    }
+
+    function unlockAllFeatures(silent = false) {
+      isUnlockedModeActive = true;
+      try { localStorage.setItem('joinin_unlocked_mode_flag', '1'); } catch (e) {}
+
+      // 1. 解锁全部 100 张奥特英雄全景卡牌
+      if (window.ULTRA_100_CARDS) {
+        window.ULTRA_100_CARDS.forEach(c => { c.unlocked = true; });
+        try {
+          const ids = window.ULTRA_100_CARDS.map(c => c.id);
+          localStorage.setItem('joinin_unlocked_cards', JSON.stringify(ids));
+          localStorage.setItem('joinin_cards_reset_stamp', '20260924_reset_cards');
+        } catch (e) {}
+      }
+
+      // 2. 披风加冕与里程碑全部激活
+      isRoyalCapeUnlocked = true;
+      const cape = document.getElementById('zeroRoyalCape');
+      const pet = document.getElementById('zeroPet');
+      if (cape) cape.style.display = 'block';
+      if (pet) {
+        pet.classList.remove('zero-form-corona', 'zero-form-luna');
+        pet.classList.add('zero-form-royal-cape');
+      }
+
+      // 3. 伴读英雄全部解锁
+      if (typeof renderCompanionPicker === 'function') {
+        renderCompanionPicker();
+      }
+
+      // 4. 统计数据与 100% 满能量充能
+      stats.wordsLearned = Math.max(stats.wordsLearned || 0, 148);
+      stats.sentencesLearned = Math.max(stats.sentencesLearned || 0, 52);
+      stats.energy = 100;
+      stats.totalEnergyEarned = Math.max(stats.totalEnergyEarned || 0, 2600);
+      stats.monstersDefeated = Math.max(stats.monstersDefeated || 0, 28);
+      stats.currentCombo = 5;
+      stats.maxCombo = 12;
+      stats.rank = '👑 宇宙传奇奥特战士';
+      renderStats();
+      checkFormEvolution();
+
+      // 5. 满能量终极大招就绪高能闪烁按钮
+      const beamBtn = document.getElementById('ultimateBeamBtn');
+      if (beamBtn) {
+        beamBtn.style.display = 'flex';
+        const comp = getCompanionData(currentCompanionId);
+        const ultName = comp.ultimateName || (comp.action1 ? comp.action1.name : '终极必杀光线');
+        beamBtn.innerHTML = `<span>⚡</span> <span>${ultName}就绪！点击发射！</span>`;
+      }
+
+      // 6. 奶龙乐园全解锁 (100能量、6枚学习贴纸全开、35条原声馆)
+      try {
+        const nState = JSON.parse(localStorage.getItem('englishBookNailongState.v1') || '{}');
+        nState.energy = 100;
+        nState.earned = Math.max(nState.earned || 0, 100);
+        nState.stickers = 6;
+        nState.bombSeen = true;
+        localStorage.setItem('englishBookNailongState.v1', JSON.stringify(nState));
+      } catch (e) {}
+      if (typeof window.__nailongUnlockMax === 'function') {
+        window.__nailongUnlockMax();
+      }
+
+      // 7. 更新顶部按钮与快捷控制条
+      const btn = document.getElementById('unlockedModeBtn');
+      if (btn) {
+        btn.classList.add('is-active');
+        const label = document.getElementById('unlockedModeLabel');
+        if (label) label.textContent = '👑 满级模式(开)';
+      }
+      const ctrlRow = document.getElementById('unlockedControlRow');
+      if (ctrlRow) ctrlRow.style.display = 'flex';
+
+      if (!silent) {
+        setZeroQuote('👑 全功能满级演示模式已激活！100% 终极光线就绪，100 张卡册全开，所有奥特伙伴已解锁！');
+        flashZeroTimer();
+      }
+    }
+
+    function rechargeFullEnergy() {
+      stats.energy = 100;
+      renderStats();
+      const beamBtn = document.getElementById('ultimateBeamBtn');
+      if (beamBtn) {
+        beamBtn.style.display = 'flex';
+        const comp = getCompanionData(currentCompanionId);
+        const ultName = comp.ultimateName || (comp.action1 ? comp.action1.name : '终极必杀光线');
+        beamBtn.innerHTML = `<span>⚡</span> <span>${ultName}就绪！点击发射！</span>`;
+      }
+      if (typeof window.__nailongUnlockMax === 'function') {
+        window.__nailongUnlockMax();
+      }
+      setZeroQuote('⚡ 光之能量已瞬间补满 100%！终极必杀光线已再次就绪！');
+      flashZeroTimer();
+    }
+
+    function resetAllFeatures() {
+      if (!confirm('确定要恢复为初始新手练习生状态吗？（卡片重置为0张，能量归零）')) return;
+      isUnlockedModeActive = false;
+      try { localStorage.removeItem('joinin_unlocked_mode_flag'); } catch (e) {}
+
+      resetAllCards(false);
+      stats.wordsLearned = 0;
+      stats.sentencesLearned = 0;
+      stats.energy = 0;
+      stats.totalEnergyEarned = 0;
+      stats.monstersDefeated = 0;
+      stats.currentCombo = 0;
+      stats.maxCombo = 0;
+      stats.rank = '🥉 光之练习生';
+      renderStats();
+      checkFormEvolution();
+
+      try {
+        localStorage.removeItem('englishBookNailongState.v1');
+      } catch (e) {}
+      if (typeof window.__nailongResetState === 'function') {
+        window.__nailongResetState();
+      }
+
+      const btn = document.getElementById('unlockedModeBtn');
+      if (btn) {
+        btn.classList.remove('is-active');
+        const label = document.getElementById('unlockedModeLabel');
+        if (label) label.textContent = '满级演示';
+      }
+      const ctrlRow = document.getElementById('unlockedControlRow');
+      if (ctrlRow) ctrlRow.style.display = 'none';
+
+      setZeroQuote('已恢复为初始练习生模式，大声跟读单词开始升级之旅！');
+      flashZeroTimer();
+    }
+
+    function toggleUnlockedMode() {
+      if (!isUnlockedModeActive) {
+        unlockAllFeatures(false);
+      } else {
+        const choice = confirm('当前已处于【全功能满级演示模式】！\n\n- 点击【确定】：瞬间补满 100% 能量（再次发射终极光线）\n- 点击【取消】：继续浏览当前页面\n\n（如需恢复新手练习生状态，请点击右侧能量站下方的“恢复新手”按钮）');
+        if (choice) {
+          rechargeFullEnergy();
+        }
+      }
     }
   </script>
   <script src="character_voice_data.js"></script>

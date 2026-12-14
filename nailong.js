@@ -38,6 +38,19 @@
       localStorage.setItem(COMMON_KEY,JSON.stringify({wordsLearned:stats.wordsLearned,sentencesLearned:stats.sentencesLearned}));
     } catch (_) { storageFailed = true; }
   }
+  window.__nailongUnlockMax = () => {
+    state.energy = 100;
+    state.earned = Math.max(state.earned, 100);
+    state.stickers = 6;
+    state.bombSeen = true;
+    save();
+    if (typeof renderDragon === 'function') renderDragon();
+  };
+  window.__nailongResetState = () => {
+    state = empty();
+    save();
+    if (typeof renderDragon === 'function') renderDragon();
+  };
   function rollDay() { if (state.day !== localDay()) { state.day = localDay(); state.rewarded = []; } }
   function quote(text) { if ($('nailongQuote')) $('nailongQuote').textContent = text; }
   function sprite(action = 'idle',duration = 0) {
